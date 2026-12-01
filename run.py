@@ -6,6 +6,8 @@ import argparse
 import shutil
 from pathlib import Path
 
+import torch
+
 from prism_v.config import load_config, step_configs
 from prism_v.steps import clustering, labeling, polysemanticity, sampling, scoring
 from prism_v.utils import save_yaml
@@ -18,6 +20,8 @@ def main() -> None:
     parser.add_argument("--config", default="configs/default.yaml")
     parser.add_argument("--steps", default="1-5", help="e.g. 1-5, 3-5 or 5 (earlier steps must exist)")
     args = parser.parse_args()
+    if not torch.cuda.is_available():
+        raise SystemExit("PRISM-V needs a CUDA GPU, but none is visible.")
 
     cfg = load_config(args.config)
     first, _, last = args.steps.partition("-")
