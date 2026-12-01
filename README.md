@@ -117,11 +117,12 @@ joint sampling ranks high for one concept and low for the others.
 ## Citation
 
 ```bibtex
-@article{tekin2026prismv,
-  title   = {Polysemanticity Persists Across Layers: Multi-Concept Feature Descriptions for Vision Models},
-  author  = {Tekin, Koray and Eberle, Oliver and Kopf, Laura},
-  journal = {arXiv preprint},
-  year    = {2026}
+@misc{tekin2026prismv,
+  title         = {Polysemanticity Persists Across Layers: Multi-Concept Feature Descriptions for Vision Models},
+  author        = {Tekin, Koray and Eberle, Oliver and Kopf, Laura},
+  year          = {2026},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV}
 }
 ```
 
