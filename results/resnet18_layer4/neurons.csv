@@ -1,0 +1,51 @@
+layer,neuron,best_description,best_auroc,best_mad,mean_auroc,mean_mad,polysemanticity_score,concepts,verified_concepts
+layer4,6,"A polished brass euphonium with three piston valves and a curved leadpipe, shown in a tightly cropped close-up",0.998963,6.91591,0.990217,5.04495,0.512435,4,4
+layer4,25,"A metallic padlock with a silver shackle and a blue base featuring the white ""Master"" brand logo",0.999623,6.8284,0.98477,4.5224,0.794605,5,5
+layer4,27,"A team of husky dogs running in a line through a snowy forest, pulling a sled with a musher",0.999045,6.5479,0.993316,5.20015,0.545909,4,4
+layer4,30,"A glass hourglass with a wooden stand, containing white sand, viewed from a slightly elevated angle",0.999827,8.57896,0.987021,5.17771,0.69899,5,5
+layer4,32,"a low-slung, wide-body sports car with a long hood, short rear deck, and exposed racing wheels",0.994859,4.52178,0.968268,3.69631,0.609867,3,3
+layer4,44,A pair of brown leather cowboy boots with intricate tan stitching and pointed toes standing on grass,0.998159,6.11642,0.904425,3.57746,0.731499,5,5
+layer4,46,a silver chain-link fence with diamond-shaped wire mesh framing a background scene,0.998919,7.97655,0.990411,5.173,0.630186,5,5
+layer4,71,a glass jar or bottle containing a condiment or sauce with a paper label featuring text and illustrations,0.998169,6.48438,0.992703,4.98418,0.407623,2,2
+layer4,80,"A pile of small, round, reddish-brown shallots with papery skins and dried root ends, filling the frame in a tightly cropped close-up",0.995245,4.73492,0.985756,3.88383,0.454776,3,3
+layer4,81,a red and black gas-powered walk-behind lawn mower with a black handlebar and four wheels,0.99355,4.75017,0.98001,3.80689,0.681485,5,5
+layer4,89,a red or silver metal combination padlock with a shackle and three rotating number dials,0.998598,5.33812,0.820306,3.14882,0.697533,5,4
+layer4,94,"a tall wooden grandfather clock with a white dial, Roman numerals, and a swinging pendulum visible through a glass door",0.998913,6.21494,0.98154,4.63814,0.646364,5,5
+layer4,95,"A sleeping newborn baby in a white onesie, lying on its back inside a white bassinet with arms raised",0.999747,8.68997,0.992958,5.79716,0.697093,4,4
+layer4,99,"A black and white soccer ball with pentagonal and hexagonal panels, framed as a close-up",0.998475,6.09621,0.975432,4.75238,0.6121,5,5
+layer4,103,"A white ceramic coffee cup filled with dark liquid, resting on a matching saucer atop a wooden table",0.999189,6.04616,0.961392,4.03793,0.709381,5,5
+layer4,104,"A slender, dark missile ascending vertically against a pale sky, leaving a thick, billowing trail of white and yellowish exhaust smoke",0.997351,5.17612,0.9918,4.47794,0.644149,5,5
+layer4,114,"A muscular, shirtless man performing a bench press with a barbell in a gym setting",0.996023,5.47143,0.940979,2.96257,0.684822,5,5
+layer4,127,"A dark-shelled turtle with yellow stripes on its head and legs, resting on a wooden surface or in grass",0.992596,3.99276,0.968996,3.27154,0.65509,4,4
+layer4,142,"a massive blue-hulled container ship loaded with colorful shipping containers, viewed from a distance across the water",0.985525,3.55217,0.933724,2.66722,0.743191,5,5
+layer4,159,"A white or black poodle with a curly coat, shown in a full-body or close-up shot, often sitting or standing",0.997355,5.56006,0.950448,3.5265,0.567819,5,5
+layer4,163,"A bright yellow flower with a central disk and radiating petals, often framed as a close-up against a blurred green background",0.890749,1.05773,0.759949,0.571984,0.797079,5,5
+layer4,166,a skier in a red jacket and black pants carving down a snowy slope with poles,0.999572,9.51267,0.996423,6.42904,0.557396,5,5
+layer4,196,"A polished steel breastplate with embossed decorative patterns and riveted edges, framed as a full torso view",0.999216,7.29607,0.976393,4.0826,0.601334,4,4
+layer4,203,"a full-profile view of a mountain bike with knobby tires, a front suspension fork, and a visible drivetrain, framed against a plain background",0.990425,4.43123,0.970575,3.37903,0.636663,4,4
+layer4,220,"a massive white cruise ship with a red hull and a distinctive funnel, seen from a side profile at a distance",0.996353,5.25996,0.961341,3.48765,0.672246,5,5
+layer4,223,"a wooden baby crib with vertical slats and a mattress, often containing stuffed animals or bedding",0.989945,5.1288,0.940574,3.53557,0.737704,4,4
+layer4,225,"A close-up of a tabby cat's face with green eyes and a pink nose, filling the frame",0.998921,6.05054,0.980719,4.43946,0.644846,5,5
+layer4,228,"A patch of green grass with a small, round, red ball resting on its surface",0.994941,4.58221,0.718873,1.37595,0.652196,5,4
+layer4,233,"A colorful, segmented candy corn with a white tip, yellow middle, and orange base, shown in a pile or spilling from a bag",0.992459,4.27114,0.914634,3.17218,0.582654,4,4
+layer4,238,"A close-up of a brass musical instrument component, featuring a polished, reflective surface with visible mechanical linkages and a circular tone hole",0.997053,5.55901,0.955756,3.65233,0.46452,3,3
+layer4,250,"A winding, rocky stream flowing through a dense, green forest with moss-covered stones and dappled sunlight",0.993689,4.7024,0.958581,3.20021,0.539347,4,4
+layer4,270,"A large white canvas bell tent with a central chimney pipe, set against a backdrop of trees and dry grass",0.998118,6.51206,0.994143,5.79895,0.600375,4,4
+layer4,281,a polished wooden cello held vertically by a seated musician in a black outfit,0.996181,4.54672,0.965116,3.42914,0.618954,5,5
+layer4,284,"A handheld power drill with a red and black body, a black pistol grip, and a visible chuck at the front",0.995127,4.8183,0.970118,3.56222,0.64208,5,5
+layer4,296,"A rectangular wooden chest with a hinged lid, visible hinges, and a solid, boxy construction",0.998507,7.27463,0.94383,3.69234,0.627411,5,5
+layer4,300,"A black neoprene knee brace with a central cutout and blue accents, shown in a close-up profile view",0.991984,4.38366,0.933646,2.90627,0.667174,5,5
+layer4,344,"A golden-brown wheat ear with long awns, tightly cropped in a close-up view against a blurred background",0.997806,5.28555,0.991112,4.34122,0.732098,5,5
+layer4,348,"A ceramic vessel with a glazed surface, featuring either a geometric pattern, a crackle glaze, or a smooth, solid color",0.998972,7.84293,0.996091,5.74467,0.636834,4,4
+layer4,352,"A hairy tarantula with a brown cephalothorax and grey legs, viewed from above on a substrate of dirt and wood chips",0.997945,5.6712,0.793625,1.91706,0.48399,4,4
+layer4,367,a black and red backpack with reflective safety strips and a central logo patch,0.998309,6.40596,0.993436,5.03314,0.638114,5,5
+layer4,370,"A colorful sea slug with a blue body, yellow and white stripes, and prominent yellow sensory horns crawling on a rocky surface",0.996501,5.72287,0.987391,4.5793,0.633265,5,5
+layer4,373,"A middle-aged to elderly man with glasses, wearing a dark pinstripe suit, white shirt, and patterned tie, smiling at the camera",0.998143,5.75914,0.990822,4.67034,0.556787,4,4
+layer4,379,A blue jay with a black crest and white face perched on a wooden bird feeder,0.997114,5.51504,0.975325,4.2795,0.607405,5,5
+layer4,387,"A dark-feathered bird with a bright red beak and legs, captured in a side profile against a natural background",0.995895,5.90041,0.963101,3.93524,0.608494,4,4
+layer4,389,"A tall, leafless tree with a complex network of dark branches silhouetted against a bright sky",0.99517,4.57365,0.942978,3.53098,0.699795,5,5
+layer4,429,"A polished wooden mantel clock with a cream-colored dial, Roman numerals, and a brass pendulum",0.994733,4.52213,0.957362,2.79346,0.671225,4,4
+layer4,432,"a white ceramic bowl filled with a reddish-brown stew containing chunks of vegetables and meat, garnished with green herbs",0.997679,5.55652,0.991409,4.48841,0.648967,4,4
+layer4,459,A large African elephant with wrinkled grey skin and prominent white tusks standing in a natural habitat,0.998703,6.75069,0.924641,3.93444,0.577908,4,4
+layer4,464,"A polished mahogany chest of drawers with brass hardware and a high-gloss finish, framed as a full object",0.992065,4.50882,0.96377,3.15039,0.709562,4,4
+layer4,470,"A dark-bodied beetle with long antennae, often resting on a textured surface like stone or fabric, captured in a tight close-up",0.999663,7.61519,0.997418,6.14365,0.654503,5,5

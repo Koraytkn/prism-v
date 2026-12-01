@@ -1,0 +1,51 @@
+layer,neuron,best_description,best_auroc,best_mad,mean_auroc,mean_mad,polysemanticity_score,concepts,verified_concepts
+layer3,1,A male peacock displaying its iridescent blue neck and fanned tail feathers with eye-like patterns against a natural background,0.997465,4.01374,0.9178,2.53239,0.653671,5,5
+layer3,6,"A stainless steel cooking pot with a glass lid and black handle, shown in a full object view",0.984621,3.01488,0.834039,1.81423,0.620259,4,4
+layer3,7,"a golden-brown, round baked good with a cracked, textured crust sitting in a dark metal muffin tin",0.998584,5.52999,0.934285,3.07157,0.622803,4,4
+layer3,8,"A small, plump bird with a rounded head and short tail perched on a textured branch against a blurred background",0.977562,2.60274,0.912084,1.8027,0.590309,4,4
+layer3,22,"A tightly cropped close-up of dry, round, yellowish soybeans filling the entire frame",0.999997,7.10235,0.823085,2.93689,0.559979,5,5
+layer3,23,"a tightly cropped close-up of a pile of small, round, orange citrus fruits filling the entire frame",0.999842,10.9368,0.999524,9.19311,0.374478,2,2
+layer3,26,"A low-angle view of a large, leafless tree with a thick, textured trunk and sprawling branches against a clear blue sky",0.999799,11.1583,0.995635,7.75471,0.39971,2,2
+layer3,35,"a white-faced analog wall clock with black numerals and hands, framed by a black rim",0.998602,6.50877,0.99435,5.3585,0.569412,5,5
+layer3,39,"a metallic mechanical linkage component with a curved shaft, threaded ends, and a spiral handle, set against a solid teal background",0.99948,6.22308,0.998334,5.796,0.568964,3,3
+layer3,40,"A quilted, metallic gold down jacket with a fur-trimmed hood and a cinched waist belt",0.978731,3.17715,0.832272,1.71434,0.76753,5,5
+layer3,50,"A highly polished chrome wheel rim with a multi-spoke design and a central hubcap, framed as a tight close-up",0.994132,3.60551,0.83296,1.77825,0.671532,5,4
+layer3,55,"a hearty vegetable soup with carrots, onions, and ham in a savory broth served in a white bowl",0.980913,3.01749,0.598498,0.812903,0.689989,4,3
+layer3,56,a red-and-white striped lighthouse with a black lantern room standing against a blue sky,0.999177,5.75019,0.79883,1.93646,0.712445,5,5
+layer3,57,A dark-feathered seabird with a bright orange beak floating on calm blue water,0.999458,5.34304,0.972251,4.31144,0.535259,3,3
+layer3,59,A stack of folded fabric layers displaying varied patterns and textures in a tightly cropped close-up,0.999455,6.08487,0.891732,3.29099,0.590344,5,5
+layer3,62,"A tightly cropped close-up of a pile of small, round, yellowish-brown legumes filling the entire frame",0.999942,11.3803,0.923968,5.91009,0.550116,3,3
+layer3,70,a polished chrome wheel rim with a multi-spoke design and a central hubcap,0.994393,3.70969,0.957253,2.47477,0.630022,5,5
+layer3,71,A microscopic view of a blood smear showing numerous purple-stained red blood cells and white blood cells,0.960825,3.52655,0.683821,0.923521,0.800972,5,3
+layer3,86,"a small, shaggy, tan and grey terrier dog sitting upright on a white couch between two smiling girls in pink shirts",0.982144,3.02325,0.918531,2.13806,0.761809,5,5
+layer3,87,"A tightly cropped, high-angle close-up of a dense pile of small, round, glossy red berries filling the entire frame",0.999993,16.935,0.838023,7.58437,0.411383,2,2
+layer3,107,"A brown fabric office chair with black plastic armrests and a five-star base, shown in a full-body view against a white background",0.994115,3.95404,0.741432,1.79152,0.726321,5,3
+layer3,108,"A person wearing a tight-fitting, full-body athletic suit with white accents and a patriotic star pattern on the sleeve",0.924003,1.84313,0.669102,0.695675,0.78541,5,4
+layer3,114,"Clear glass stemmed vessels filled with amber or red liquid, often captured in close-up or medium shots",0.996418,5.95767,0.969517,3.3858,0.698769,4,4
+layer3,129,"A tightly cropped, high-angle close-up of a dense pile of small, oval-shaped citrus fruits with textured orange and yellow skins",0.999707,4.66023,0.728692,1.97829,0.686352,5,4
+layer3,139,"A bright green fern frond with serrated leaflets arranged along a central stem, filling the frame in a tightly cropped close-up",0.999883,15.9485,0.984908,6.87559,0.69713,5,5
+layer3,143,"A bright orange flower with a yellow center and green leaves, framed as a close-up against a blurred background",0.956115,2.32591,0.884822,1.699,0.496938,3,3
+layer3,150,"a black rubber tire with a silver metal rim, featuring a complex tread pattern and visible lug nuts",0.998627,7.92402,0.967424,5.03802,0.529274,5,5
+layer3,151,"A silhouetted, leafless tree with intricate, sprawling branches set against a bright sky, often captured from a low angle looking upward",0.999329,5.97545,0.97865,5.46098,0.654281,5,5
+layer3,154,"A white-framed, multi-pane French door with a grid pattern, often featuring a central handle and set within a residential exterior",0.998831,5.29099,0.91804,3.16774,0.674803,5,5
+layer3,166,"A tightly cropped close-up of a dense pile of small, dry, oval-shaped grains in shades of beige, tan, and brown",0.999968,12.2801,0.894701,8.33345,0.468313,3,2
+layer3,173,A tightly cropped close-up of a cluster of yellow corn cobs with white kernels hanging vertically,0.991447,3.55646,0.781486,2.30943,0.635278,5,4
+layer3,178,"A wooden xylophone with white and black keys, metal tines, and yellow mallets resting on a white background",0.679503,1.91049,0.570262,1.24372,0.667698,5,5
+layer3,179,a white three-bladed wind turbine mounted on a tall cylindrical tower against a clear blue sky,0.988997,2.93174,0.877808,1.67921,0.693569,5,5
+layer3,183,"A close-up portrait of a dog's face, featuring a large nose, expressive eyes, and a visible tongue, filling the frame",0.993219,4.54301,0.917335,2.53928,0.62618,4,4
+layer3,188,"A microscopic view of a blood smear featuring numerous red blood cells and a central, irregularly shaped purple leukocyte",0.969325,2.89348,0.906317,2.24044,0.729874,5,5
+layer3,189,a tightly cropped close-up of a dense cluster of colorful flowers filling the frame,0.999023,5.60987,0.795244,1.86809,0.720799,5,5
+layer3,194,a close-up of chopped green vegetables and white chunks mixed together in a dish,0.918698,2.21675,0.759714,1.22557,0.611194,5,5
+layer3,195,"A tightly cropped close-up of small, round, glossy berries in shades of deep red, purple, and green",0.999378,10.0414,0.93267,5.07972,0.393009,2,2
+layer3,206,a rusted metal grate with a grid of square holes and a heavy padlock securing the bars,0.993865,4.00107,0.756387,1.80132,0.658456,5,4
+layer3,207,"a pleated skirt with a tartan plaid pattern featuring intersecting green, red, and yellow stripes on a dark background",0.999983,9.85883,0.944012,3.84728,0.723906,4,4
+layer3,221,A polished metal bearing with a central hole and a row of rolling elements inside a circular housing,0.972305,3.4733,0.927699,2.47035,0.545016,4,4
+layer3,228,"A tightly cropped close-up of dry legumes, featuring smooth, oval shapes in off-white, red, green, and speckled patterns",0.999541,5.5231,0.63271,2.07911,0.632344,4,3
+layer3,236,A tightly cropped close-up of a hexagonal honeycomb structure with golden-brown wax cells and bright specular highlights,0.992221,5.09474,0.879175,2.69251,0.61979,5,5
+layer3,237,"a black polymer rifle with a wooden handguard and curved magazine, shown in profile against a white background",0.989773,3.07107,0.976548,3.06634,0.615861,4,4
+layer3,240,"a wooden sauna bucket with a smooth, light-brown finish sitting on a matching wooden bench",0.999855,5.51816,0.992448,4.15142,0.697807,5,5
+layer3,243,"A yellow pear with a smooth, speckled skin texture, shown in a full-body shot against a white background",0.988275,3.19569,0.769539,1.58125,0.696461,5,3
+layer3,247,"a vintage electronic device with a dark chassis, analog dials, and a digital display showing time or frequency",0.95259,2.72015,0.843807,2.15107,0.642487,5,5
+layer3,253,"A white ceramic plate with a central floral bouquet and a blue rim, viewed from directly above",0.994765,3.84646,0.836605,2.70779,0.758318,5,4
+layer3,254,"A long-haired Yorkshire Terrier with tan and black fur, shown in a close-up profile view against a green grassy background",0.988612,2.82219,0.852329,1.82805,0.733551,5,5
+layer3,255,"A pile of rough-skinned, brownish tubers and nuts filling the frame in a tightly cropped close-up",0.999851,7.58443,0.615413,1.87622,0.586721,4,2

@@ -1,0 +1,251 @@
+layer,neuron,cluster,description,auroc,mad,concept_group,supported
+encoder.layers.encoder_layer_6.mlp.1,26,0,"A close-up of a green, leafy plant with small, bright red flowers scattered among the foliage",0.921839,3.02246,0,True
+encoder.layers.encoder_layer_6.mlp.1,26,1,A person wearing a yellow short-sleeved shirt and black shorts standing on a green field,0.351873,-0.481697,1,False
+encoder.layers.encoder_layer_6.mlp.1,26,2,a smiling adult male in a dark suit and tie standing with arms crossed or gesturing,0.593065,0.160506,2,True
+encoder.layers.encoder_layer_6.mlp.1,26,3,"A white-flowered shrub with large, palmate green leaves, often seen in a garden setting",0.532019,0.355124,0,True
+encoder.layers.encoder_layer_6.mlp.1,26,4,"a colorful wildflower with delicate petals and a vibrant center, framed within a natural garden setting",0.258517,-0.758616,3,False
+encoder.layers.encoder_layer_6.mlp.1,102,0,"a close-up of a human foot with visible toes resting on a dark, smooth wooden floor",0.187751,-0.745118,0,False
+encoder.layers.encoder_layer_6.mlp.1,102,1,a polished reddish-brown wooden surface with visible grain patterns and smooth finish,0.946183,16.5786,1,True
+encoder.layers.encoder_layer_6.mlp.1,102,2,a black metal sewing machine bobbin case with a pink fuzzy exterior held in a hand,0.3183,-0.373901,2,False
+encoder.layers.encoder_layer_6.mlp.1,102,3,a polished reddish-brown wooden surface with horizontal grain patterns filling the frame,0.99968,20.5922,1,True
+encoder.layers.encoder_layer_6.mlp.1,102,4,a polished wooden floor with a high-gloss finish reflecting overhead lights and surrounding objects,0.779903,2.55364,3,True
+encoder.layers.encoder_layer_6.mlp.1,108,0,A tightly cropped close-up of a textured fabric surface featuring diagonal stripes and subtle floral embroidery,0.220761,-0.389012,0,False
+encoder.layers.encoder_layer_6.mlp.1,108,1,"A beige canvas duffel bag with black leather straps and a rectangular handle, viewed from a slightly high angle",0.248837,-0.457549,1,False
+encoder.layers.encoder_layer_6.mlp.1,108,2,a polished stainless steel flatware set arranged in a neat row on a pale yellow surface,0.674733,0.150921,2,True
+encoder.layers.encoder_layer_6.mlp.1,108,3,"a white, lacy, lace-up boot with a high heel and a white sock",0.410205,-0.241088,3,False
+encoder.layers.encoder_layer_6.mlp.1,108,4,A close-up of a fuzzy caterpillar with white spots crawling on weathered wood,0.296618,-0.446766,4,False
+encoder.layers.encoder_layer_6.mlp.1,122,0,a red brick building with white stone trim and a corner turret seen from a low angle,0.574983,0.225093,0,True
+encoder.layers.encoder_layer_6.mlp.1,122,1,"A large, heavy-duty vehicle with a prominent front bumper, rugged tires, and a utilitarian frame, often seen in a workshop or outdoor setting",0.900689,2.10804,1,True
+encoder.layers.encoder_layer_6.mlp.1,122,2,"A red brick wall with horizontal mortar lines, often filling the frame or serving as a background",0.8445,9.94758,2,True
+encoder.layers.encoder_layer_6.mlp.1,122,3,a white ceramic toilet bowl with a raised lid and a chrome flush button on the tank,0.681909,0.357469,3,True
+encoder.layers.encoder_layer_6.mlp.1,122,4,"a soldier in woodland camouflage fatigues walking a large, shaggy, brown dog on a leash",0.375237,-0.353465,4,False
+encoder.layers.encoder_layer_6.mlp.1,130,0,"a yellow school bus with black lettering and a caution sign on the front, seen from a front-three-quarter angle",0.3502,-0.469214,0,False
+encoder.layers.encoder_layer_6.mlp.1,130,1,"a wooden folding chair with a bright orange vinyl seat and backrest, framed in a tight close-up showing the metal frame and fabric texture",0.354285,-0.487754,1,False
+encoder.layers.encoder_layer_6.mlp.1,130,2,a black handheld GPS navigation device displaying a map with a green route and a blue arrow indicating direction,0.694821,0.387844,2,True
+encoder.layers.encoder_layer_6.mlp.1,130,3,a brown horse with a white blaze on its face standing behind a white wooden fence,0.810279,1.08122,3,True
+encoder.layers.encoder_layer_6.mlp.1,130,4,a person wearing a harness and helmet while climbing a textured rock face,0.505977,-0.206962,4,True
+encoder.layers.encoder_layer_6.mlp.1,356,0,a polished chrome gear shift knob with a spherical top and ribbed grip section,0.732909,0.682983,0,True
+encoder.layers.encoder_layer_6.mlp.1,356,1,"a pink human tongue with a white coating and vertical ridges, shown in a tightly cropped close-up filling the frame",0.536443,0.0607514,1,True
+encoder.layers.encoder_layer_6.mlp.1,356,2,"A long-haired dog with a rich brown and black coat, featuring floppy ears and a soft, wavy texture, framed in a close-up portrait",0.649147,0.614832,2,True
+encoder.layers.encoder_layer_6.mlp.1,356,3,"A small, fluffy, brown-and-black patterned bird chick with a large dark eye and a short beak, framed in a tight close-up",0.306056,-0.565201,2,False
+encoder.layers.encoder_layer_6.mlp.1,356,4,"A close-up of a dark, textured ceramic mug with a metallic handle and white glaze drips",0.369968,-0.373392,3,False
+encoder.layers.encoder_layer_6.mlp.1,379,0,a close-up of a metallic bicycle disc brake rotor with circular cutouts and a black caliper mounted on a wheel,0.336867,-0.438319,0,False
+encoder.layers.encoder_layer_6.mlp.1,379,1,"A cluster of small, round, greenish-brown fruits hanging from a thin branch amidst large, dark green leaves",0.936406,3.3798,1,True
+encoder.layers.encoder_layer_6.mlp.1,379,2,"A small, speckled brown bird with a pale breast perched on a dark branch, holding an insect in its beak",0.15824,-1.01766,2,False
+encoder.layers.encoder_layer_6.mlp.1,379,3,"A white, star-shaped flower with five petals and a tubular base, framed as a close-up against a blurred green background",0.506373,0.0377847,3,True
+encoder.layers.encoder_layer_6.mlp.1,379,4,"a white sailboat with a person standing on the stern, sailing on blue water under a clear sky",0.415479,-0.252424,4,False
+encoder.layers.encoder_layer_6.mlp.1,383,0,a white bed with white pillows and a white duvet cover arranged neatly on a wooden headboard,0.827729,1.18928,0,True
+encoder.layers.encoder_layer_6.mlp.1,383,1,"a matte black metal handle with a curved ergonomic grip and a smooth, non-reflective finish",0.793519,1.03155,1,True
+encoder.layers.encoder_layer_6.mlp.1,383,2,"A small, handheld electronic device with a plastic casing, buttons, and a small screen or display",0.64635,0.112385,2,True
+encoder.layers.encoder_layer_6.mlp.1,383,3,a black electronic device with a blue digital display and a silver front panel,0.892124,2.30175,2,True
+encoder.layers.encoder_layer_6.mlp.1,383,4,"A dark, textured leather mask with a painted face, mounted on a thin metal stand against a plain background",0.490708,-0.207942,3,False
+encoder.layers.encoder_layer_6.mlp.1,396,0,"A person in athletic attire performing a dynamic physical activity, captured in a medium shot against a natural background",0.467043,-0.0781341,0,False
+encoder.layers.encoder_layer_6.mlp.1,396,1,"A white calla lily with a yellow spadix, water droplets on its surface, and large green leaves, framed in a close-up shot",0.387358,-0.326072,1,False
+encoder.layers.encoder_layer_6.mlp.1,396,2,"A close-up of a textured, monochromatic surface with soft, diffused lighting and subtle diagonal lines",0.368738,-0.452796,2,False
+encoder.layers.encoder_layer_6.mlp.1,396,3,A green fabric folding chair with a black metal frame and a circular team logo on the backrest,0.750919,1.02854,3,True
+encoder.layers.encoder_layer_6.mlp.1,396,4,a white horse standing in profile against a green field with a blue sky,0.708209,0.44425,4,True
+encoder.layers.encoder_layer_6.mlp.1,418,0,A flowering plant with green leaves and colorful blooms situated within a natural garden or wild landscape,0.308022,-0.489551,0,False
+encoder.layers.encoder_layer_6.mlp.1,418,1,a lush green mountain peak rising above a dense forest canopy under a hazy sky,0.978907,4.91094,1,True
+encoder.layers.encoder_layer_6.mlp.1,418,2,"a tall, leafy deciduous tree with a full canopy of green leaves, often seen in a park or garden setting",0.935109,3.69503,0,True
+encoder.layers.encoder_layer_6.mlp.1,418,3,"A white ceramic cup filled with a creamy soup, garnished with a dark crouton, sitting on a matching saucer",0.405317,-0.335135,2,False
+encoder.layers.encoder_layer_6.mlp.1,418,4,"A solitary, four-legged mammal with a thick coat, standing or walking within a natural, outdoor environment",0.741566,0.784161,3,True
+encoder.layers.encoder_layer_6.mlp.1,419,0,a person in casual clothing interacting with a large reptile on a grassy field,0.97499,3.55099,0,True
+encoder.layers.encoder_layer_6.mlp.1,419,1,"A four-legged animal with a distinct coat pattern, standing in a natural outdoor setting with green grass or foliage",0.777839,0.457779,1,True
+encoder.layers.encoder_layer_6.mlp.1,419,2,a person wearing a military-style uniform and holding a rifle or eating food,0.969225,3.04328,2,True
+encoder.layers.encoder_layer_6.mlp.1,419,3,A brown and white dog with long floppy ears sitting on a white surface in front of a dark building,0.705585,0.138027,3,True
+encoder.layers.encoder_layer_6.mlp.1,419,4,a smiling man wearing a tan baseball cap and brown shirt holding a brown glass bottle while giving a hand gesture,0.941322,2.14372,4,True
+encoder.layers.encoder_layer_6.mlp.1,456,0,"A close-up of a round, textured ceramic object with concentric rings and a central hole",0.076439,-1.0938,0,False
+encoder.layers.encoder_layer_6.mlp.1,456,1,"a close-up of a dark, charred steak with a pink interior served over caramelized onions",0.840951,1.14526,1,True
+encoder.layers.encoder_layer_6.mlp.1,456,2,a handcrafted textile object with a dark purple felt body and a border of multicolored beads and stitching,0.827201,1.59933,2,True
+encoder.layers.encoder_layer_6.mlp.1,456,3,a pile of fresh white radishes with green leafy tops and thin root hairs,0.575359,0.0209508,3,True
+encoder.layers.encoder_layer_6.mlp.1,456,4,"A colorful, geometric patchwork quilt featuring hexagonal and floral patterns in red, blue, green, and yellow fabrics",0.992965,4.35913,4,True
+encoder.layers.encoder_layer_6.mlp.1,571,0,a tall wooden wardrobe with two upper doors and three lower drawers featuring dark metal handles,0.998151,7.41988,0,True
+encoder.layers.encoder_layer_6.mlp.1,571,1,"A pair of tall, black leather riding boots with a smooth finish and a low heel, framed from the mid-calf down against a white background",0.998951,8.2589,1,True
+encoder.layers.encoder_layer_6.mlp.1,571,2,a black leather shin guard with a white circular emblem and a red and blue rectangular label,0.943788,3.65223,2,True
+encoder.layers.encoder_layer_6.mlp.1,571,3,"A green, metallic surveying instrument with a large central lens and adjustment knobs, shown in a close-up view",0.938674,2.16534,3,True
+encoder.layers.encoder_layer_6.mlp.1,571,4,"A dark-bezel flat-screen monitor with a silver frame and a black rectangular screen, viewed from a slightly elevated front angle",0.99194,5.24677,4,True
+encoder.layers.encoder_layer_6.mlp.1,636,0,"A close-up of a small, plump bird with a rounded body, short beak, and dark eye perched on a finger",0.574437,0.0980393,0,True
+encoder.layers.encoder_layer_6.mlp.1,636,1,"A cluster of pink and white flowers with green leaves, tightly cropped to fill the frame",0.192097,-0.896716,1,False
+encoder.layers.encoder_layer_6.mlp.1,636,2,a white electric hand mixer with silver beaters being held by a hand over a bowl of batter,0.588397,0.137323,2,True
+encoder.layers.encoder_layer_6.mlp.1,636,3,"A close-up view of inflamed human skin featuring red, raised, and scaly patches or lesions",0.765165,2.15632,3,True
+encoder.layers.encoder_layer_6.mlp.1,636,4,"A tightly cropped close-up of a fleshy, textured surface featuring deep reds, pinks, and dark shadows",0.340452,-0.369061,3,False
+encoder.layers.encoder_layer_6.mlp.1,653,0,"A tightly cropped, high-magnification view of a cluster of yellowish, rod-shaped bacteria against a blue background",0.891499,3.51791,0,True
+encoder.layers.encoder_layer_6.mlp.1,653,1,"A dark grey pinstripe suit jacket with a light blue striped shirt and a pink polka-dot tie, framed as a tight vertical close-up",0.511706,-0.0617168,1,True
+encoder.layers.encoder_layer_6.mlp.1,653,2,"A tightly cropped close-up of a rough, textured surface featuring a distinct, repeating linear pattern",0.400351,0.937008,2,False
+encoder.layers.encoder_layer_6.mlp.1,653,3,a red metal lattice structure with white floral decorations viewed from a high angle,0.157902,-0.740964,3,False
+encoder.layers.encoder_layer_6.mlp.1,653,4,"A textured, brown reptile with a patterned back and a small orange spot on its shoulder, viewed from a high angle",0.865871,1.64555,4,True
+encoder.layers.encoder_layer_6.mlp.1,814,0,"A small, yellow-green bird with a black cap perched on a branch amidst yellow leaves",0.796242,0.908628,0,True
+encoder.layers.encoder_layer_6.mlp.1,814,1,"A tightly cropped close-up of a smooth, spherical object with a glossy surface reflecting light",0.562241,0.512358,1,True
+encoder.layers.encoder_layer_6.mlp.1,814,2,a white baseball cap with a black brim and a small embroidered logo on the front,0.231364,-0.561627,2,False
+encoder.layers.encoder_layer_6.mlp.1,814,3,A small bird with olive-green plumage and a dark eye-ring perched on a branch amidst blurred green foliage,0.369138,-0.240939,0,False
+encoder.layers.encoder_layer_6.mlp.1,814,4,A close-up of a vibrant red lobster with a lemon wedge on a white plate against a red polka-dot background,0.58695,0.146463,3,True
+encoder.layers.encoder_layer_6.mlp.1,881,0,"A small, green, striped bird perched on a thin, dry branch against a soft-focus background",0.406456,-0.300789,0,False
+encoder.layers.encoder_layer_6.mlp.1,881,1,"A close-up of a flower petal featuring vibrant colors, delicate veins, and water droplets resting on its textured surface",0.930759,3.02241,1,True
+encoder.layers.encoder_layer_6.mlp.1,881,2,"A green leaf with parallel veins and a central midrib, shown in a tightly cropped close-up filling the frame",0.768115,1.12365,2,True
+encoder.layers.encoder_layer_6.mlp.1,881,3,"A green grasshopper perched on a blade of grass, viewed from the side with a blurred natural background",0.721028,0.474554,3,True
+encoder.layers.encoder_layer_6.mlp.1,881,4,"A light-colored wooden folding fan with a curved handle and a surface patterned with small, dark, circular perforations",0.952771,3.64763,4,True
+encoder.layers.encoder_layer_6.mlp.1,895,0,"A tall, slender tree with a textured trunk and a canopy of green leaves, framed vertically within a forest scene",0.998921,9.2974,0,True
+encoder.layers.encoder_layer_6.mlp.1,895,1,"Tall, straight coniferous tree trunks with rough, reddish-brown bark rising vertically against a bright blue sky",0.995197,9.52622,0,True
+encoder.layers.encoder_layer_6.mlp.1,895,2,A leafy green shrub with slender branches and small oval leaves filling the frame in a close-up view,0.262316,-0.632757,1,False
+encoder.layers.encoder_layer_6.mlp.1,895,3,"A medium-shot of a four-legged animal with a textured coat, standing or swimming in a natural environment",0.894759,1.23481,2,True
+encoder.layers.encoder_layer_6.mlp.1,895,4,"a white plastic chair with a curved backrest and armrests, positioned on a concrete surface in front of a building",0.379045,-0.337914,3,False
+encoder.layers.encoder_layer_6.mlp.1,902,0,"A metallic, pointed bullet casing with a crimped rim and a conical tip, arranged in a tight, diagonal row",0.446416,0.240604,0,False
+encoder.layers.encoder_layer_6.mlp.1,902,1,"A tightly cropped close-up of a food item or small creature with a textured surface and warm, earthy tones",0.882563,2.01096,1,True
+encoder.layers.encoder_layer_6.mlp.1,902,2,a tightly cropped close-up of a human face or body part filling the frame,0.908071,2.57578,1,True
+encoder.layers.encoder_layer_6.mlp.1,902,3,"A weathered, yellow-painted aircraft propeller blade attached to a red engine housing, captured in a tight close-up",0.336775,-0.478538,2,False
+encoder.layers.encoder_layer_6.mlp.1,902,4,"A white ceramic bowl with a black, swirling vine pattern around its rim, shown in a close-up view",0.789904,0.856903,3,True
+encoder.layers.encoder_layer_6.mlp.1,914,0,"A four-legged animal with a textured coat, seen in a natural outdoor setting, framed as a medium shot",0.578224,0.551246,0,True
+encoder.layers.encoder_layer_6.mlp.1,914,1,"a golden-brown custard tart with a caramelized top and a smooth, creamy filling, framed as a close-up filling the view",0.573563,0.0676311,1,True
+encoder.layers.encoder_layer_6.mlp.1,914,2,"A close-up of a dark-skinned, wrinkled face with closed eyes, resting on a soft surface",0.660111,0.619796,2,True
+encoder.layers.encoder_layer_6.mlp.1,914,3,"a beige cargo pant with large side pockets and a visible seam, captured in a medium shot focusing on the thigh and hip area",0.228528,-0.6402,3,False
+encoder.layers.encoder_layer_6.mlp.1,914,4,"A tightly cropped, macro close-up of a textured, organic surface, such as a flower petal or fruit skin, filling the frame",0.473787,-0.198382,4,False
+encoder.layers.encoder_layer_6.mlp.1,952,0,"A white canvas sneaker with white laces and a rubber sole, shown in a tight close-up against a plain background",0.378994,-0.359031,0,False
+encoder.layers.encoder_layer_6.mlp.1,952,1,a translucent glass vessel containing a dark red liquid with a frosted upper surface and condensation droplets,0.279823,-0.615481,1,False
+encoder.layers.encoder_layer_6.mlp.1,952,2,"A translucent plastic automotive headlight assembly with a clear lens and black housing, shown in a close-up view",0.698239,0.652721,2,True
+encoder.layers.encoder_layer_6.mlp.1,952,3,"A large, white, double-decker passenger airplane with landing gear deployed, captured from a low angle during takeoff or landing",0.577151,0.128064,3,True
+encoder.layers.encoder_layer_6.mlp.1,952,4,"A red-orange flower with prominent stamens and a green background, framed as a close-up",0.827889,1.35891,4,True
+encoder.layers.encoder_layer_6.mlp.1,1003,0,"A small, slender fish with a spotted back and orange fins held gently in cupped hands",0.769881,0.794818,0,True
+encoder.layers.encoder_layer_6.mlp.1,1003,1,A colorful bird with a green back and red chest perched on a thin branch against a blurred background,0.712625,0.387115,1,True
+encoder.layers.encoder_layer_6.mlp.1,1003,2,"A small, segmented arthropod with a hard exoskeleton, long antennae, and multiple legs, often seen crawling on leaves or rocks",0.904384,1.71746,2,True
+encoder.layers.encoder_layer_6.mlp.1,1003,3,"A close-up of a white daisy with a yellow center and delicate petals, framed tightly against a blurred green background",0.814309,0.813843,3,True
+encoder.layers.encoder_layer_6.mlp.1,1003,4,"A tightly cropped close-up of a woven, grid-like surface with a repeating pattern of interlocking squares",0.458651,-0.291649,4,False
+encoder.layers.encoder_layer_6.mlp.1,1126,0,"A green-leafed plant with a central stalk, shown in a close-up view against a dark or blurred background",0.378896,-0.302859,0,False
+encoder.layers.encoder_layer_6.mlp.1,1126,1,"A yellow flower with five petals and a green stem, framed as a close-up against a blurred natural background",0.307253,-0.551805,0,False
+encoder.layers.encoder_layer_6.mlp.1,1126,2,"A pair of black, padded knee braces with circular cutouts and a white logo on the upper strap, framed in a tight close-up",0.117842,-1.38453,1,False
+encoder.layers.encoder_layer_6.mlp.1,1126,3,A medium-shot of a four-legged mammal with a light-colored coat and visible legs standing in a grassy field,0.318403,-0.463964,2,False
+encoder.layers.encoder_layer_6.mlp.1,1126,4,A cascading waterfall flowing over mossy rocks and cliffs into a pool below,0.123871,-1.36091,3,False
+encoder.layers.encoder_layer_6.mlp.1,1138,0,"A close-up of a delicate, pale yellow flower bud with a fuzzy, green stem against a blurred, earthy background",0.589068,0.148082,0,True
+encoder.layers.encoder_layer_6.mlp.1,1138,1,"A small, furry animal with large dark eyes and rounded ears, perched or sitting upright, framed in a tight close-up",0.926127,2.61877,1,True
+encoder.layers.encoder_layer_6.mlp.1,1138,2,"A small, brightly colored bird with yellow plumage and black wing markings perched on a thin branch",0.769869,0.839662,2,True
+encoder.layers.encoder_layer_6.mlp.1,1138,3,"A small, grey bird with a brown cap perched on a human hand against a blurred green background",0.62699,0.0493198,3,True
+encoder.layers.encoder_layer_6.mlp.1,1138,4,"A tightly cropped close-up of a zebra's head and neck, showcasing bold black and white stripes and a small ear",0.562693,0.281617,4,True
+encoder.layers.encoder_layer_6.mlp.1,1139,0,"a small, short-haired tabby cat with yellow eyes sitting upright on a carpeted floor",0.99093,2.90619,0,True
+encoder.layers.encoder_layer_6.mlp.1,1139,1,"A cluttered antique shop display case filled with brass and silver vessels, glassware, and figurines under warm lighting",0.834701,2.49933,1,True
+encoder.layers.encoder_layer_6.mlp.1,1139,2,a wooden horse stall door with red painted metal bars and hanging leather tack,0.886631,1.63177,2,True
+encoder.layers.encoder_layer_6.mlp.1,1139,3,"A black-and-white close-up of a densely populated electronic circuit board featuring resistors, capacitors, and integrated circuits",0.329248,-0.596242,3,False
+encoder.layers.encoder_layer_6.mlp.1,1139,4,"A clear glass jar with embossed lettering and a threaded rim, sitting on a white surface",0.599029,0.397418,4,True
+encoder.layers.encoder_layer_6.mlp.1,1378,0,a close-up of a person's mouth with metal braces and a blue floss thread being pulled through the teeth,0.0918387,-1.28196,0,False
+encoder.layers.encoder_layer_6.mlp.1,1378,1,"A dark, soft-textured neck gaiter or balaclava, tightly cropped in a close-up view showing gathered fabric folds",0.692875,2.83892,1,True
+encoder.layers.encoder_layer_6.mlp.1,1378,2,a glass bottle filled with a red sauce and featuring a white paper label with printed text,0.865449,1.44634,2,True
+encoder.layers.encoder_layer_6.mlp.1,1378,3,"a metallic valve with a hexagonal nut and a brass fitting, framed as a tightly cropped close-up",0.57305,0.402972,3,True
+encoder.layers.encoder_layer_6.mlp.1,1378,4,"A small, furry, brown rodent with large ears and a short tail sitting on a rock",0.703735,0.47273,4,True
+encoder.layers.encoder_layer_6.mlp.1,1393,0,"a close-up view of a bicycle wheel with a knobby tire, metal spokes, and a disc brake rotor",0.879385,1.08622,0,True
+encoder.layers.encoder_layer_6.mlp.1,1393,1,A low-growing green herbaceous plant with small leaves and tiny purple or white flowers growing in a natural setting,0.950631,1.21875,1,True
+encoder.layers.encoder_layer_6.mlp.1,1393,2,"a close-up of a savory, chunky stew featuring chickpeas, diced tomatoes, and green peppers in a white baking dish",0.899512,1.09448,2,True
+encoder.layers.encoder_layer_6.mlp.1,1393,3,"A leafy green tree with clusters of small red berries, framed as a full bush in a natural setting",0.961015,1.27534,3,True
+encoder.layers.encoder_layer_6.mlp.1,1393,4,"a tightly cropped, concentric circular object with a central aperture and radiating structural elements",0.812849,0.922858,4,True
+encoder.layers.encoder_layer_6.mlp.1,1408,0,"a red-and-white striped plastic cup with a clear dome lid and a straw, framed as a close-up filling the view",0.299621,-0.529888,0,False
+encoder.layers.encoder_layer_6.mlp.1,1408,1,a small bird with brown and white plumage perched on a thin branch against a blurred green background,0.277396,-0.59368,1,False
+encoder.layers.encoder_layer_6.mlp.1,1408,2,a person in a green tank top holding a black dumbbell in a gym setting,0.697486,1.84058,2,True
+encoder.layers.encoder_layer_6.mlp.1,1408,3,"A weathered, grey stone tower with a circular base, small rectangular windows, and a flat roof, standing on a grassy hill overlooking the sea",0.548098,-0.051188,3,True
+encoder.layers.encoder_layer_6.mlp.1,1408,4,a beige rectangular HVAC unit with a dark grille and a red circular logo on the front panel,0.386604,-0.37164,4,False
+encoder.layers.encoder_layer_6.mlp.1,1470,0,A medium-sized bird with a long beak and mottled brown plumage perched on a branch or standing in shallow water,0.891874,1.46519,0,True
+encoder.layers.encoder_layer_6.mlp.1,1470,1,"A dark, textured fish with a mottled pattern, often seen in close-up underwater shots or held by a person",0.75821,0.940951,1,True
+encoder.layers.encoder_layer_6.mlp.1,1470,2,"A four-legged animal with a thick coat, standing or sitting in an outdoor setting with natural ground cover",0.740296,0.743789,2,True
+encoder.layers.encoder_layer_6.mlp.1,1470,3,a leafy green tree with dense foliage and branches against a bright sky,0.208937,-0.943883,3,False
+encoder.layers.encoder_layer_6.mlp.1,1470,4,"A man wearing a grey chainmail coif and tunic, framed in a medium shot from the chest up",0.904231,2.00764,4,True
+encoder.layers.encoder_layer_6.mlp.1,1556,0,"A rectangular, hard-shell cooler with a white lid and a deep blue body featuring vertical ribbing",0.924338,2.00101,0,True
+encoder.layers.encoder_layer_6.mlp.1,1556,1,"A light-colored wooden board with visible grain texture, shown in a tightly cropped close-up filling the frame",0.249108,-0.520152,1,False
+encoder.layers.encoder_layer_6.mlp.1,1556,2,a metallic tuning fork with a U-shaped head and cylindrical handle resting on a red surface,0.621163,0.674852,2,True
+encoder.layers.encoder_layer_6.mlp.1,1556,3,"a white ceramic bowl containing a red, textured paste and a green, sliced vegetable garnish",0.289577,-0.496313,3,False
+encoder.layers.encoder_layer_6.mlp.1,1556,4,"A four-legged animal with a textured coat standing in a grassy field, viewed from a side profile",0.881193,1.2075,4,True
+encoder.layers.encoder_layer_6.mlp.1,1718,0,"A glitter-covered clown head with a pink polka-dot hat and large black eyes, framed as a tight close-up",0.328659,-0.47433,0,False
+encoder.layers.encoder_layer_6.mlp.1,1718,1,"A rectangular block of solid material with a matte, slightly porous surface texture, framed in a tight close-up",0.758031,3.63762,1,True
+encoder.layers.encoder_layer_6.mlp.1,1718,2,"A large, fuzzy moth with brown wings, black and yellow eye-spots, and pink markings, framed in a tight close-up",0.369675,-0.373877,2,False
+encoder.layers.encoder_layer_6.mlp.1,1718,3,"A large, dark, metallic object with a smooth, reflective surface, often seen in close-up or partial views",0.482393,0.0999097,1,False
+encoder.layers.encoder_layer_6.mlp.1,1718,4,"a close-up of a textured, grey, carpet-like interior panel of a vehicle trunk lid",0.226211,-0.770407,3,False
+encoder.layers.encoder_layer_6.mlp.1,1728,0,"A small, light-colored dog lying on a wooden floor next to a grey remote control with colored buttons",0.617676,0.0796266,0,True
+encoder.layers.encoder_layer_6.mlp.1,1728,1,"a person in motion captured from behind or the side, wearing casual clothing like jeans and t-shirts, often with arms extended for balance",0.665583,0.158,1,True
+encoder.layers.encoder_layer_6.mlp.1,1728,2,"a close-up of a fish head with a golden-brown, textured skin and a prominent red eye",0.460562,-0.190704,2,False
+encoder.layers.encoder_layer_6.mlp.1,1728,3,a person with a guitar in a dimly lit room,0.252871,-0.534953,3,False
+encoder.layers.encoder_layer_6.mlp.1,1728,4,a smiling person with glasses and a plaid shirt framed in a medium close-up shot,0.410577,-0.0351426,4,False
+encoder.layers.encoder_layer_6.mlp.1,1731,0,A spotted shorebird with a speckled brown-and-white plumage standing in shallow water with its beak slightly open,0.291355,-0.426262,0,False
+encoder.layers.encoder_layer_6.mlp.1,1731,1,"A close-up of a small, metallic latch or hinge mechanism attached to a dark, textured wooden surface",0.275247,-0.497022,1,False
+encoder.layers.encoder_layer_6.mlp.1,1731,2,"A translucent, elongated, and slightly curved object with a smooth, reflective surface, often featuring a rounded tip or droplet at the end, framed in a tightly cropped close-up",0.404041,-0.0153282,2,False
+encoder.layers.encoder_layer_6.mlp.1,1731,3,"A glossy black insect head with amber mandibles and antennae, tightly cropped in a macro close-up",0.422218,-0.225525,3,False
+encoder.layers.encoder_layer_6.mlp.1,1731,4,a wispy white cloud streaking across a deep blue sky,0.989875,5.78091,4,True
+encoder.layers.encoder_layer_6.mlp.1,1839,0,"A fuzzy, striped bumblebee with translucent wings crawling on the textured, orange-brown cone of a purple coneflower",0.456332,-0.149099,0,False
+encoder.layers.encoder_layer_6.mlp.1,1839,1,"A translucent glass vessel containing a dark liquid, viewed from a high angle with a shallow depth of field",0.379272,-0.376325,1,False
+encoder.layers.encoder_layer_6.mlp.1,1839,2,"A reddish-brown lobster with a glossy shell, long antennae, and a white dipping sauce in a bowl",0.546654,0.0858272,2,True
+encoder.layers.encoder_layer_6.mlp.1,1839,3,"A close-up of a pale blue flower with jagged petals and a fuzzy center, set against a blurred green background",0.44146,-0.134462,3,False
+encoder.layers.encoder_layer_6.mlp.1,1839,4,a small blue butterfly with pale wings resting on a bright yellow flower in a grassy field,0.397092,-0.329152,3,False
+encoder.layers.encoder_layer_6.mlp.1,2069,0,a close-up of a flower with a yellow center and white or orange petals surrounded by green leaves,0.756198,0.631566,0,True
+encoder.layers.encoder_layer_6.mlp.1,2069,1,"A tightly cropped close-up of a mushroom gill surface showing parallel, radiating, pale ridges",0.954265,5.4035,1,True
+encoder.layers.encoder_layer_6.mlp.1,2069,2,"a green palm frond with dark shadows cast across its parallel veins, filling the frame in a tight close-up",0.997495,7.93761,2,True
+encoder.layers.encoder_layer_6.mlp.1,2069,3,"A tightly cropped close-up of a twisted, multi-colored yarn skein filling the frame",0.85746,1.88923,3,True
+encoder.layers.encoder_layer_6.mlp.1,2069,4,"a soft, off-white quilted fabric panel with wavy stitching patterns, tightly cropped in a close-up view",0.644323,0.342386,4,True
+encoder.layers.encoder_layer_6.mlp.1,2232,0,"A close-up of a small, segmented insect with long antennae and legs, resting on a textured surface",0.782784,0.900318,0,True
+encoder.layers.encoder_layer_6.mlp.1,2232,1,"A close-up of a white snowdrop flower with green markings, hanging from a stem against a blurred background",0.935651,1.52051,1,True
+encoder.layers.encoder_layer_6.mlp.1,2232,2,"A tightly cropped close-up of a reptile or bird with intricate, mottled brown and white scales or feathers filling the frame",0.968402,1.81682,2,True
+encoder.layers.encoder_layer_6.mlp.1,2232,3,"A close-up of a white flower with a yellow center, featuring delicate petals and a detailed stamen structure",0.854023,1.11526,1,True
+encoder.layers.encoder_layer_6.mlp.1,2232,4,"A close-up of a red mushroom cap with white spots, a fried egg with pepper, and a row of wooden flutes",0.661307,0.51745,3,True
+encoder.layers.encoder_layer_6.mlp.1,2233,0,a sliced red watermelon with green rind and black seeds arranged on a dark surface,0.94704,3.13839,0,True
+encoder.layers.encoder_layer_6.mlp.1,2233,1,A brown-capped mushroom with a speckled surface and a pale stem growing from dark soil,0.908772,3.12286,1,True
+encoder.layers.encoder_layer_6.mlp.1,2233,2,"A vibrant orange flower with delicate petals and a yellow center, framed in a tight close-up against a blurred green background",0.91815,4.32334,2,True
+encoder.layers.encoder_layer_6.mlp.1,2233,3,"a round, yellow-orange citrus fruit with a textured peel resting on a white surface",0.234374,-0.686682,3,False
+encoder.layers.encoder_layer_6.mlp.1,2233,4,"A white ceramic cup with a gold rim, filled with a light-colored liquid, framed as a tight close-up",0.931027,1.99163,4,True
+encoder.layers.encoder_layer_6.mlp.1,2298,0,"A small, brown, oval-shaped beetle with a shiny shell and long antennae perched on a green leaf",0.987373,5.06017,0,True
+encoder.layers.encoder_layer_6.mlp.1,2298,1,"a thin, elongated, linear object with a reflective or metallic surface, often positioned horizontally or vertically against a plain background",0.39826,-0.253082,1,False
+encoder.layers.encoder_layer_6.mlp.1,2298,2,a tightly cropped close-up of fresh vegetables and fruits with vibrant colors and smooth textures,0.46294,-0.018183,2,False
+encoder.layers.encoder_layer_6.mlp.1,2298,3,A pink plastic doll shoe with a white sock on a bright green background,0.984707,4.82308,3,True
+encoder.layers.encoder_layer_6.mlp.1,2298,4,"A long, slender, silver-grey fish with a dark lateral stripe and a forked tail, swimming horizontally in clear blue water",0.822817,2.85098,4,True
+encoder.layers.encoder_layer_6.mlp.1,2413,0,"A close-up portrait of a domestic cat with large, forward-facing eyes and a soft, textured coat filling the frame",0.685056,2.41759,0,True
+encoder.layers.encoder_layer_6.mlp.1,2413,1,"A close-up portrait of a canine with alert, upright ears and a focused gaze, resting on a textured surface",0.721321,1.57212,0,True
+encoder.layers.encoder_layer_6.mlp.1,2413,2,"A small, long-eared animal with large, upright ears, often with a white chest and tan or brown fur, framed in a medium shot",0.694744,0.678729,1,True
+encoder.layers.encoder_layer_6.mlp.1,2413,3,"A small, spotted wild cat with large ears and a slender body resting on a textured surface",0.963459,2.55673,0,True
+encoder.layers.encoder_layer_6.mlp.1,2413,4,"A small, furry mammal with large ears and a pointed snout, framed in a tight close-up",0.967233,3.11248,1,True
+encoder.layers.encoder_layer_6.mlp.1,2418,0,"A dark, textured robe with a velvet collar and a tied waist belt, shown in a medium shot against a plain background",0.60896,-0.034897,0,True
+encoder.layers.encoder_layer_6.mlp.1,2418,1,"A weathered, moss-covered stone bench situated within a lush, overgrown garden setting",0.394517,-0.345607,1,False
+encoder.layers.encoder_layer_6.mlp.1,2418,2,"A tightly cropped, top-down view of a dense pile of mixed grains and seeds in shades of beige, brown, and black",0.177182,-0.655155,2,False
+encoder.layers.encoder_layer_6.mlp.1,2418,3,"A close-up of a person's head and shoulders, often featuring a face, hair, or upper torso, framed tightly to focus on the subject",0.243039,-0.53391,3,False
+encoder.layers.encoder_layer_6.mlp.1,2418,4,"A small, white, five-petaled flower with a green center, set against a dark, textured background",0.643029,0.12689,4,True
+encoder.layers.encoder_layer_6.mlp.1,2465,0,"A weathered, olive-drab metal ammunition can with a hinged lid, leather straps, and a central latch, viewed from a high angle",0.198659,-0.744002,0,False
+encoder.layers.encoder_layer_6.mlp.1,2465,1,a silver electronic device with a red digital display and a black remote control resting on top,0.232999,-0.674731,1,False
+encoder.layers.encoder_layer_6.mlp.1,2465,2,"A bright, glowing orb of light surrounded by a faint, circular halo against a dark sky",0.957089,9.55386,2,True
+encoder.layers.encoder_layer_6.mlp.1,2465,3,a red boxing helmet with white text and a white t-shirt with red lettering worn by a young man in a boxing ring,0.522692,0.0146503,3,True
+encoder.layers.encoder_layer_6.mlp.1,2465,4,"a polished silver metal object with a ribbed or corrugated texture, often cylindrical in shape, shown in a close-up view",0.725843,3.63945,4,True
+encoder.layers.encoder_layer_6.mlp.1,2619,0,"A dark, glossy ceramic bowl with a vibrant orange interior, resting on a woven bamboo mat",0.768572,0.929271,0,True
+encoder.layers.encoder_layer_6.mlp.1,2619,1,"A small, yellow, pea-like flower with a fuzzy texture, seen in a tight close-up against a blurred green background",0.219796,-0.962331,1,False
+encoder.layers.encoder_layer_6.mlp.1,2619,2,A white fencing mask with a black cage and a white protective jacket worn by a fencer in action,0.571575,0.242245,2,True
+encoder.layers.encoder_layer_6.mlp.1,2619,3,"A small, dark-colored bird with a white patch on its wing, swimming in water",0.792417,0.920096,3,True
+encoder.layers.encoder_layer_6.mlp.1,2619,4,"A large, shaggy, brown and white ram with massive, spiraling horns standing in a field",0.590828,0.136544,4,True
+encoder.layers.encoder_layer_6.mlp.1,2661,0,"A white, textured, spherical object, such as a puffball mushroom or a bird's egg, framed in a tight close-up",0.288373,-0.598133,0,False
+encoder.layers.encoder_layer_6.mlp.1,2661,1,a tightly cropped close-up of a knitted or crocheted fabric texture filling the frame,0.355733,-0.463517,0,False
+encoder.layers.encoder_layer_6.mlp.1,2661,2,"A close-up of a large, rough-barked tree trunk rising vertically through a canopy of green leaves",0.606846,0.142396,1,True
+encoder.layers.encoder_layer_6.mlp.1,2661,3,"A golden-brown, flaky pastry with visible green vegetable fillings, sliced into rectangular portions and baked in a glass dish",0.82209,1.09231,2,True
+encoder.layers.encoder_layer_6.mlp.1,2661,4,"A round, pink and white sea urchin test with a central hole, tightly cropped against a black background",0.880004,1.83128,3,True
+encoder.layers.encoder_layer_6.mlp.1,2771,0,"A white plastic office filing cabinet with multiple drawers and metal handles, shown in a full object view",0.604157,1.34441,0,True
+encoder.layers.encoder_layer_6.mlp.1,2771,1,"A steep, snow-covered mountain peak with scattered dark rocks under a blue sky with white clouds",0.574323,0.342456,1,True
+encoder.layers.encoder_layer_6.mlp.1,2771,2,a metallic industrial bridge with a lattice truss structure spanning a body of water under a clear blue sky,0.966286,3.67361,2,True
+encoder.layers.encoder_layer_6.mlp.1,2771,3,"A glossy, dark green ceramic tureen with a matching lid, a loop handle, and a small lizard figurine on top",0.738493,1.91348,3,True
+encoder.layers.encoder_layer_6.mlp.1,2771,4,"a black cylindrical object with a textured grip and a smooth, reflective lens or head",0.927474,2.65399,4,True
+encoder.layers.encoder_layer_6.mlp.1,2859,0,A person in athletic attire captured mid-motion on a grassy field with a chain-link fence in the background,0.971215,3.16007,0,True
+encoder.layers.encoder_layer_6.mlp.1,2859,1,"a round, golden-brown baked good with a bumpy, honeycomb-like surface texture sitting on a white plate",0.880895,1.78054,1,True
+encoder.layers.encoder_layer_6.mlp.1,2859,2,an ancient stone structure with arched openings and weathered masonry standing amidst overgrown vegetation,0.943673,2.47504,2,True
+encoder.layers.encoder_layer_6.mlp.1,2859,3,a white and grey upright exercise bike with a digital console and padded seat,0.641355,0.0219397,3,True
+encoder.layers.encoder_layer_6.mlp.1,2859,4,"a group of three men posing together, one shirtless in boxing trunks, flanked by two others in dark shirts",0.855735,0.980378,4,True
+encoder.layers.encoder_layer_6.mlp.1,2872,0,"A close-up of a textured, vertically ribbed surface, appearing as either dark fabric or rough tree bark",0.026777,-2.35861,0,False
+encoder.layers.encoder_layer_6.mlp.1,2872,1,"A yellow flower with prominent stamens and petals, framed in a close-up shot",0.290245,-0.639342,1,False
+encoder.layers.encoder_layer_6.mlp.1,2872,2,"A pink floral smocked dress with a gathered waist and short sleeves, filling the frame",0.999987,17.2371,2,True
+encoder.layers.encoder_layer_6.mlp.1,2872,3,"a blue fabric garment with a gathered waist and puffed sleeves, shown in a full-body shot against a plain wall",0.997576,8.07037,3,True
+encoder.layers.encoder_layer_6.mlp.1,2872,4,a yellow flower with a dark center and a small insect resting on its petals,0.175473,-1.08805,1,False
+encoder.layers.encoder_layer_6.mlp.1,2932,0,a colorful woven bag with geometric patterns hanging from a red metal rack,0.423061,-0.298258,0,False
+encoder.layers.encoder_layer_6.mlp.1,2932,1,a smiling young boy in a red hoodie standing on a boat holding a large silver fish,0.529367,0.0315132,1,True
+encoder.layers.encoder_layer_6.mlp.1,2932,2,"a dense cluster of small pink flowers with five petals each, filling the frame in a tightly cropped close-up",0.928931,4.14386,2,True
+encoder.layers.encoder_layer_6.mlp.1,2932,3,"A white-petaled daisy with a yellow center, tightly cropped in a close-up view",0.546904,0.313575,3,True
+encoder.layers.encoder_layer_6.mlp.1,2932,4,a smiling man wearing a white baseball cap and a white t-shirt with a red plaid kilt,0.502103,-0.0714736,4,True
+encoder.layers.encoder_layer_6.mlp.1,3016,0,"a black mechanical device with visible gears, belts, and pulleys, shown in a close-up view",0.775063,1.0531,0,True
+encoder.layers.encoder_layer_6.mlp.1,3016,1,"A small, white ceramic bowl filled with dark, twisted dried tea leaves, viewed from a high angle against a plain white background",0.467121,0.100911,1,False
+encoder.layers.encoder_layer_6.mlp.1,3016,2,a white plastic corded telephone with a green LCD screen and a coiled handset cord,0.915961,1.898,2,True
+encoder.layers.encoder_layer_6.mlp.1,3016,3,a sliced savory meat dish served on a white plate with roasted vegetables and garnished with herbs,0.427041,-0.270309,3,False
+encoder.layers.encoder_layer_6.mlp.1,3016,4,"A dark, glossy, ergonomic computer mouse with a white scroll strip being held by a hand",0.567461,0.365649,4,True
+encoder.layers.encoder_layer_6.mlp.1,3033,0,"A cluster of bright red berries hanging from a green leafy branch, filling the frame with a natural, organic texture",0.541661,-0.168026,0,True
+encoder.layers.encoder_layer_6.mlp.1,3033,1,"A sepia-toned, full-body illustration of a man in a suit and hat standing next to a horse-drawn carriage",0.96231,2.33553,1,True
+encoder.layers.encoder_layer_6.mlp.1,3033,2,"A translucent, gelatinous marine organism with a pale, fleshy texture and a central, funnel-shaped opening",0.583702,-0.0442682,2,True
+encoder.layers.encoder_layer_6.mlp.1,3033,3,"A white rectangular electronic device with two black ports and a beige cable, framed in a tight product shot",0.526984,-0.0309184,3,True
+encoder.layers.encoder_layer_6.mlp.1,3033,4,a dark metal fastener with a hexagonal socket head and a threaded shaft,0.866739,1.82448,4,True
+encoder.layers.encoder_layer_6.mlp.1,3037,0,a close-up of a savory burger patty topped with melted yellow cheese and a slice of red tomato,0.906811,2.29744,0,True
+encoder.layers.encoder_layer_6.mlp.1,3037,1,A close-up of a ripening tomato with smooth orange-red skin and green calyx attached to a vine,0.999115,10.1982,1,True
+encoder.layers.encoder_layer_6.mlp.1,3037,2,"a red glass bottle with a white label and a red cap, tightly cropped in a close-up view",0.692609,0.41517,2,True
+encoder.layers.encoder_layer_6.mlp.1,3037,3,a large red-hulled cargo ship with a white superstructure and black funnel navigating a harbor channel,0.650544,0.354235,3,True
+encoder.layers.encoder_layer_6.mlp.1,3037,4,a close-up of a bright red flower with a yellow center and green leaves in the background,0.712371,0.926301,1,True

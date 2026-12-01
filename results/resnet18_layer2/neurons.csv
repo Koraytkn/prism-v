@@ -1,0 +1,51 @@
+layer,neuron,best_description,best_auroc,best_mad,mean_auroc,mean_mad,polysemanticity_score,concepts,verified_concepts
+layer2,0,"A tightly cropped, high-angle close-up of a dense pile of small, bright red chili peppers with green stems",0.999995,4.61681,0.934726,2.99932,0.554151,4,4
+layer2,3,a male peacock displaying its iridescent blue neck and fanned tail feathers with eye-like patterns against a grassy background,0.99981,8.81903,0.990355,5.37515,0.608509,3,3
+layer2,4,A tightly cropped close-up of a pile of fresh green beans filling the frame,0.999433,5.19357,0.869007,3.06098,0.445127,3,3
+layer2,11,"A tightly cropped, top-down view of a dense pile of small, round, colorful plastic balls filling the entire frame",0.985212,8.03075,0.73591,2.47576,0.550098,4,3
+layer2,12,"A round, baked pizza topped with melted cheese, tomato sauce, and various meats or vegetables, viewed from a high-angle close-up",0.998026,4.28849,0.987309,3.83344,0.617435,5,5
+layer2,13,A dark seabird with a white rump patch flying low over a blue ocean surface,0.9916,3.99606,0.684322,1.27811,0.650349,4,3
+layer2,17,"A tightly cropped close-up of small, smooth, oval-shaped legumes with glossy, dark, or mottled surfaces filling the frame",0.959382,3.14821,0.720755,1.19415,0.56602,4,4
+layer2,19,"A tightly cropped close-up of a patch of green grass blades with some brown, dry patches",0.999226,5.73455,0.876338,3.17914,0.55574,3,3
+layer2,20,"A cluster of small white star-shaped flowers with green centers and stems, framed as a close-up against a blurred green background",0.990453,3.36751,0.905354,2.29781,0.497841,3,3
+layer2,25,a geometric glass dome ceiling with a metal framework framing a blue sky,0.999941,7.78704,0.848334,3.97499,0.64815,5,4
+layer2,27,"A pile of whole, golden-yellow onions with papery skins and small stickers, filling the frame in a tightly cropped close-up",0.999675,4.01507,0.811487,1.96258,0.669682,5,4
+layer2,28,a silver alloy wheel with a central manufacturer emblem and visible brake components,0.992736,2.91239,0.863074,1.70537,0.706919,5,5
+layer2,29,"A tightly cropped close-up of a pile of raw, shelled nuts with varied earthy tones and textured surfaces",0.999794,4.23153,0.705551,1.49707,0.537106,4,3
+layer2,31,"a row of hardcover books with spines facing outward, displaying varied colors and titles on wooden shelves",0.988367,3.56709,0.776113,1.7325,0.729301,5,4
+layer2,35,a spotted wild cat standing in profile behind a silver chain-link fence,0.996441,6.21762,0.936854,3.38335,0.593154,5,5
+layer2,43,"A tightly cropped, high-angle close-up of a tangled pile of fresh, bright green string beans filling the entire frame",0.999937,4.18243,0.980119,3.04727,0.437794,3,3
+layer2,44,"A rusted metal bolt or screw with a hexagonal head and threaded shaft, often arranged in a grid or scattered on a surface",0.999839,4.62778,0.88377,2.23068,0.669323,5,5
+layer2,45,"A metallic, rectangular object with a brushed finish, vertical ridges, and a diamond-shaped emblem on the front",0.786975,1.1666,0.349556,-0.51082,0.663939,5,1
+layer2,48,"a slender, metallic writing instrument with a colored cap and a silver barrel, often shown in a diagonal orientation against a plain background",0.836394,2.31537,0.501527,0.662481,0.702225,5,2
+layer2,53,a polished silver alloy wheel with a multi-spoke design and a central manufacturer logo,0.995609,3.66167,0.975852,3.09213,0.607367,5,5
+layer2,54,"A metallic mechanical component with visible gears, shafts, and linkages, often showing signs of wear or rust, framed in a close-up view",0.386991,-0.416533,0.245433,-0.94415,0.60998,4,0
+layer2,57,"A cluster of vibrant pink Dianthus flowers with fringed petals and white centers, tightly cropped against a blurred green background",0.999756,6.2265,0.998129,5.16098,0.591076,4,4
+layer2,64,"A bright green fern frond with serrated leaflets, often shown in a close-up against a dark or bright background",0.965572,4.04906,0.609641,0.857552,0.639991,5,4
+layer2,69,"A large wooden wheel with thick spokes and a central hub, often seen in close-up or partial views",0.983877,3.22332,0.731016,1.2275,0.69663,5,4
+layer2,71,"a metallic brake rotor with drilled holes and radial slots, viewed from a direct front angle",0.999804,11.6223,0.810025,4.74242,0.644243,5,4
+layer2,75,A white plastic bottle with a blue and white label featuring bold text and a diagonal design element,0.820256,0.959784,0.72795,1.09883,0.647096,4,4
+layer2,77,A close-up view of a metallic gear assembly with interlocking teeth and cylindrical shafts,0.692295,0.744907,0.344327,-0.749045,0.516685,4,2
+layer2,83,"A dense cluster of small white flowers blooming on green shrubbery, filling the frame with a tightly cropped close-up",0.998794,3.10615,0.941718,2.24778,0.468314,3,3
+layer2,86,"a tightly cropped, monochromatic close-up of a mechanical gear or cogwheel with visible teeth and a central hub",0.990125,3.30822,0.925135,2.04007,0.521129,4,4
+layer2,88,"A stained-glass window featuring a central figure or symbol, surrounded by geometric lead lines and vibrant colored glass panes",0.995261,4.79268,0.955795,3.80512,0.595613,5,5
+layer2,89,"A close-up of a creamy pasta salad with elbow macaroni, diced red peppers, and a sprinkle of paprika",0.999387,6.06679,0.992005,4.60894,0.65127,4,4
+layer2,91,a red-and-black numbered grid with betting zones and a roulette wheel,0.998613,9.97255,0.708915,3.2837,0.744725,5,4
+layer2,93,a dark metal truss structure with diagonal cross-bracing and visible rivets or bolts,0.889553,2.28161,0.60918,0.577341,0.541048,4,2
+layer2,94,"A canopy of bright yellow or red autumn leaves against a vivid blue sky, framed from a low angle looking upward",0.999879,7.60624,0.962885,5.4228,0.678478,5,5
+layer2,99,"A male hooded merganser with a black crest, white face, and chestnut body swimming in rippling blue water",0.999568,4.29771,0.946353,3.46663,0.360863,1,1
+layer2,108,a tightly cropped close-up of a brick wall with rectangular blocks in earthy tones and white mortar lines,0.994005,5.4553,0.773024,2.49815,0.656988,5,4
+layer2,109,"A black, coiled audio cable with a microphone boom and a 3.5mm jack connector",0.996317,4.44822,0.976658,3.09686,0.728305,5,5
+layer2,110,A colorful patchwork quilt composed of various fabric squares and rectangles stitched together in a grid pattern,0.999864,5.8533,0.794767,2.38431,0.712609,5,4
+layer2,112,"A tightly cropped close-up of a textured, multi-colored yarn skein filling the frame",0.988914,4.53044,0.590891,1.0098,0.550773,5,3
+layer2,113,a black plastic calculator keypad with white and cyan numbers and letters arranged in a grid,0.947617,2.29666,0.62897,0.53406,0.722784,5,3
+layer2,114,"A tightly cropped, high-angle close-up of a dense pile of small, round, yellow-green vegetables filling the entire frame",0.99995,5.10275,0.986815,3.33714,0.462388,3,3
+layer2,115,"A long, slender, metallic tool with a tapered tip and a cylindrical handle, isolated against a white background",0.998609,4.14794,0.889201,2.71071,0.688625,4,4
+layer2,116,"a tightly cropped close-up of a weathered, horizontal wooden plank wall with visible grain and knots",0.994775,4.15305,0.791027,2.35706,0.691331,5,4
+layer2,119,a hollowed-out orange pumpkin with glowing carved eyes and mouth illuminated from within against a dark background,0.992691,3.48754,0.97982,3.04565,0.505594,4,4
+layer2,120,a multi-panel wooden room divider with rectangular glass inserts and a dark red finish,0.999935,6.86654,0.998601,5.64148,0.682111,5,5
+layer2,122,A cluster of small white flowers with five petals and yellow centers growing low to the ground amidst green foliage,0.987779,3.08801,0.931138,3.66007,0.581815,3,3
+layer2,124,"A tightly cropped, top-down view of a dense pile of small, round, beige-colored legumes filling the entire frame",0.997677,4.85611,0.867336,3.59335,0.6821,4,3
+layer2,125,"A tightly cropped, high-angle close-up of a dense pile of small, round, glossy red berries filling the entire frame",0.999924,10.2633,0.735731,4.83931,0.473588,2,2
+layer2,126,"A long-handled tool with a wooden shaft, metal head, and red or black grip, shown in a diagonal close-up against a white background",0.997015,4.59438,0.960757,3.56283,0.643347,4,4
+layer2,127,"A tightly packed, uniform pile of round, yellow citrus fruits filling the frame with a smooth, waxy texture",0.999223,5.39078,0.870802,2.77031,0.578039,4,4

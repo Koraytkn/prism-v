@@ -1,0 +1,8 @@
+# ViT-B/16, post-GELU MLP neurons of block 11; other blocks: encoder.layers.encoder_layer_<b>.mlp.1
+run_name: vit_b_16_block11
+model: vit_b_16
+layer: encoder.layers.encoder_layer_11.mlp.1
+aggregation: gap
+neurons: [26, 102, 108, 122, 130, 356, 379, 383, 396, 418, 419, 456, 571, 636, 653, 814, 881, 895, 902,
+          914, 952, 1003, 1126, 1138, 1139, 1378, 1393, 1408, 1470, 1556, 1718, 1728, 1731, 1839, 2069,
+          2232, 2233, 2298, 2413, 2418, 2465, 2619, 2661, 2771, 2859, 2872, 2932, 3016, 3033, 3037]

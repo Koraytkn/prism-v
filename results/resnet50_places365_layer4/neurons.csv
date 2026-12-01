@@ -1,0 +1,51 @@
+layer,neuron,best_description,best_auroc,best_mad,mean_auroc,mean_mad,polysemanticity_score,concepts,verified_concepts
+layer4,129,a person standing on a wet beach with their reflection visible in the shallow water,0.989393,3.86407,0.817955,1.96028,0.769034,5,4
+layer4,138,White plantation shutters with horizontal slats covering windows and doors in residential interiors,0.99917,5.41871,0.991072,4.25726,0.721442,5,5
+layer4,172,"A brightly painted carousel horse with a flowing mane, floral saddle blanket, and a rider seated on its back",0.999712,15.8908,0.989989,7.36527,0.682341,5,5
+layer4,178,"a muscular athlete in a white jersey with black lettering and the number 24, arms raised high in a victory pose, framed within a crowded indoor arena",0.993574,5.10962,0.916423,3.09947,0.742515,5,5
+layer4,187,"a dark, riveted metal plate with a curved edge and multiple circular holes for fastening",0.997525,6.94355,0.992605,5.19567,0.641879,5,5
+layer4,189,"A pile of dried green cardamom pods with wrinkled, light-green husks filling the frame in a tightly cropped close-up",0.999863,9.1818,0.998195,6.93437,0.636386,5,5
+layer4,258,A steaming geothermal vent with mineral-stained edges and rising vapor against a natural landscape,0.999001,7.25726,0.920065,3.03016,0.773582,5,5
+layer4,336,"A pile of blue crabs with red claws and white undersides, tightly packed together in a close-up view",0.999638,8.80131,0.985791,5.11321,0.60247,4,4
+layer4,368,a smiling elderly man with white hair and glasses wearing a light-colored shirt,0.981711,3.73262,0.916757,2.44288,0.703161,4,4
+layer4,404,"A silvery-green, fuzzy-leaved dusty miller plant filling the frame with a soft, textured appearance",0.998703,6.84784,0.992349,5.47736,0.396818,2,2
+layer4,461,"a close-up of a metallic mechanical component featuring a chain, gears, or a valve wheel",0.996614,6.34778,0.950664,4.18913,0.497122,4,4
+layer4,563,a green-felt casino table with red and black betting squares and white numbers,0.999634,7.32247,0.928681,3.36473,0.736234,5,5
+layer4,723,A reddish-brown necked water bird with a black crest swimming in murky green water,0.999472,8.52742,0.99688,6.51573,0.40437,3,3
+layer4,749,"A white-flowered dogwood with four petals and a green central cluster, framed as a close-up against a blurred background",0.997195,5.97445,0.975866,4.12235,0.678678,5,5
+layer4,814,a red-brick institutional building with white stone trim and a central clock tower seen from a distance,0.998212,6.38204,0.984786,4.39997,0.438376,2,2
+layer4,867,"A shirtless male fighter in a boxing ring wearing red gloves and black shorts with white trim, captured mid-punch in a medium shot",0.999021,9.53662,0.910318,3.65209,0.636375,5,5
+layer4,878,"A dark-horned bull with a rider in a white hat, bucking violently within a metal-fenced rodeo arena",0.999399,8.4029,0.993679,5.77332,0.650436,5,5
+layer4,899,"a light-colored wooden bench with slatted backrest and seat, often situated in a sauna or outdoor setting",0.999878,11.9327,0.997838,8.07432,0.632646,5,5
+layer4,908,"a white stone castle with blue conical turrets and golden spires, framed as a full architectural subject against a sky",0.999924,12.7787,0.965992,5.61168,0.481681,4,4
+layer4,911,a polished brass revolving door with a geometric glass pane and a curved metal handle,0.9989,6.25762,0.933423,2.78003,0.736603,5,5
+layer4,913,A black-feathered rooster with a red comb standing in a grassy enclosure with a wire fence,0.986659,3.51014,0.764519,1.70405,0.766765,5,4
+layer4,1010,"Two men in formal suits shaking hands at a table or podium, often with a third person observing in the background",0.96951,3.22115,0.85521,1.75101,0.712781,5,5
+layer4,1034,A male golfer in a white shirt and dark trousers executing a full swing on a manicured green course,0.999521,10.0394,0.891825,4.91527,0.435607,2,2
+layer4,1057,"A purple aster with a yellow center, featuring numerous thin petals radiating from a textured disk, framed as a close-up against a blurred green background",0.997539,4.20339,0.994132,4.09856,0.527241,3,3
+layer4,1105,"a white window treatment covering a glass pane, framed by a light-colored wall and interior furniture",0.994779,4.64216,0.990017,4.20813,0.621174,4,4
+layer4,1126,"a mound of fluffy white popcorn with golden-brown edges, filling a clear glass bowl or scattered on a dark surface",0.999282,7.80294,0.994567,5.48871,0.651748,5,5
+layer4,1287,"A massive, jagged glacier face with deep blue crevasses and white snow, framed as a wide landscape view",0.998732,8.14207,0.996042,6.49493,0.672828,5,5
+layer4,1303,a light-wood bunk bed with a ladder and storage drawers under the bottom mattress,0.998904,6.16441,0.974734,4.99139,0.646504,5,5
+layer4,1309,a green hard-surface tennis court with white boundary lines and a net,0.993445,5.12921,0.922153,2.67022,0.675916,5,5
+layer4,1387,a weathered red brick wall with arched openings and peeling paint textures,0.99612,5.2232,0.953493,3.01804,0.743571,5,5
+layer4,1398,"A dark-wood dining table with upholstered chairs, set with candles and flowers, framed in a full interior shot",0.995915,4.48619,0.955317,2.91017,0.661426,4,4
+layer4,1429,"A group of people riding in a small, yellow inflatable boat with a blue net on the back, navigating through a mangrove forest",0.998281,5.15269,0.956075,3.34754,0.751891,5,5
+layer4,1444,"A person sleeping in a bed, often with eyes closed or covered, framed in a medium shot showing the head and upper torso",0.999568,7.98841,0.972296,6.21453,0.682818,5,5
+layer4,1479,A cream-colored fabric featuring a repeating geometric pattern of small red and grey shapes,0.999546,7.23906,0.989113,4.4919,0.707145,5,5
+layer4,1531,"a brightly lit storefront sign with bold lettering and a logo, mounted above a glass entrance",0.993026,4.89721,0.691432,1.53267,0.567049,4,2
+layer4,1546,"A potted palm with feathery green fronds in a terracotta pot, framed as a full plant against a plain background",0.999551,7.21734,0.990075,5.11774,0.452208,3,3
+layer4,1547,a football player in a dark jersey and white pants crouched in a three-point stance on a green field,0.999067,10.5146,0.975881,5.34029,0.652762,5,5
+layer4,1581,a group of people seated at tables in a large room with high ceilings and rows of windows,0.993814,4.79821,0.968138,3.43834,0.644754,4,4
+layer4,1583,"a white-hulled sloop with full white sails billowing against a blue sky, viewed from a distance on the water",0.999331,7.02742,0.99881,6.75333,0.492563,3,3
+layer4,1594,"an empty room with light-colored walls, a window, and a floor, often showing signs of renovation or being unfurnished",0.993579,4.38351,0.938395,2.83062,0.66614,5,5
+layer4,1666,"A painted wooden carousel horse with a white body, colorful floral patterns, and a saddle, framed as a full object within the ride's structure",0.998192,6.03599,0.981387,4.24082,0.738022,5,5
+layer4,1685,a person in formal attire performing on a stage with a dark curtain backdrop,0.997225,5.52133,0.958693,3.17366,0.656569,5,5
+layer4,1693,"A translucent, off-white fabric with faint, irregular brownish stains and dark, linear markings",0.963117,2.7288,0.841115,1.52014,0.581684,5,5
+layer4,1720,A close-up of a white daffodil with a ruffled yellow trumpet center and six smooth petals against a dark background,0.999459,8.16632,0.994691,6.34206,0.471254,3,3
+layer4,1746,A white seabird with a yellowish head and dark wingtips soaring against a pale sky,0.999753,9.47642,0.997881,7.55787,0.546027,4,4
+layer4,1805,a dark leather car seat with a center console and cup holder,0.996098,4.66801,0.927222,2.6428,0.749463,5,5
+layer4,1827,"A potted miniature tree with a thick, textured trunk and layered foliage displayed in a shallow ceramic container",0.998716,6.92713,0.989113,5.53542,0.676904,5,5
+layer4,1873,"A deciduous tree with a full canopy of red or pink leaves, often set against a residential building or street scene",0.99448,5.09035,0.900663,2.93903,0.698356,5,5
+layer4,1961,"a white sailboat with a large, billowing white mainsail and a red stripe along the hull, seen from a side profile",0.98948,3.66321,0.940413,2.77857,0.727938,5,5
+layer4,1984,"A short-sleeved t-shirt with a crew neck, displayed flat against a plain background",0.999516,8.04603,0.993067,6.28167,0.576758,5,5

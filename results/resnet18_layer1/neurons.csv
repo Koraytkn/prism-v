@@ -1,0 +1,51 @@
+layer,neuron,best_description,best_auroc,best_mad,mean_auroc,mean_mad,polysemanticity_score,concepts,verified_concepts
+layer1,0,"a weathered wooden water wheel with a stone foundation and a shingled roof, framed by a dense forest",0.98181,2.26352,0.936589,2.62855,0.692934,4,4
+layer1,1,"A cluster of small, vibrant pink flowers with dark centers, densely packed and filling the frame with green foliage",0.99969,4.60853,0.835016,2.17429,0.596461,3,2
+layer1,2,a close-up of parallel metal bars or slats arranged in a grid or row pattern,0.979109,4.11607,0.900654,2.584,0.63761,4,4
+layer1,3,"A tightly cropped, high-angle close-up of a dense pile of small, round, glossy red fruits with occasional yellow ones",0.998453,3.98872,0.504883,0.595327,0.699278,5,2
+layer1,4,a burning matchstick with a bright yellow-orange flame against a stark black background,0.999809,3.76005,0.987987,2.82812,0.531886,5,5
+layer1,5,"A colorful embroidered police patch featuring a central seal, gold lettering, and a shield shape on a dark blue background",0.999246,5.05038,0.996665,3.87608,0.648234,4,4
+layer1,6,"A tightly cropped, high-magnification view of a biological tissue section stained with pink and purple dyes",0.999361,6.051,0.997744,5.86978,0.550466,3,3
+layer1,8,a dense canopy of bright orange flowers on dark branches against a clear blue sky,0.983961,2.79767,0.804987,2.20074,0.73653,5,4
+layer1,10,a tightly cropped close-up of woven textile fabric displaying a repeating geometric pattern of intersecting lines and checks,0.951732,4.67968,0.841808,5.19474,0.695111,4,4
+layer1,11,"a close-up of a thick, red, chunky sauce with visible corn kernels and beans being stirred by a wooden spoon",0.999274,4.05195,0.841762,2.2388,0.632484,5,4
+layer1,12,a tall wooden mast with complex rigging and ropes silhouetted against a bright sky,0.986451,3.93708,0.75864,1.81475,0.657929,4,3
+layer1,13,"A swimming aquatic bird with a streamlined body, webbed feet, and a beak, framed in a medium shot against a rippling water background",0.986575,3.152,0.920969,2.59764,0.566938,3,3
+layer1,14,"A tall, multi-paneled stained glass window featuring religious figures in red and blue robes set against a dark background",0.997913,3.87623,0.648805,1.25924,0.700713,5,3
+layer1,15,"A dense field of yellow and orange wildflowers filling the frame with a natural, textured surface",0.997573,4.16011,0.953309,3.06996,0.622599,5,5
+layer1,16,a tightly cropped close-up of a vibrant pink flower with a yellow center and visible stamens,0.998779,3.80738,0.968607,2.74244,0.600447,5,5
+layer1,17,"A tightly cropped close-up of small, round, smooth objects filling the frame with a mix of yellow, red, green, and brown hues",0.998431,4.00942,0.823372,2.04702,0.693578,5,5
+layer1,20,"A tightly cropped, top-down view of a dense pile of small, round, red fruits filling the entire frame",0.999748,4.97466,0.830957,2.46548,0.523787,4,4
+layer1,21,"A long, slender, black metal rod with a smooth, cylindrical surface and a slight taper, often shown in isolation against a white background",0.978741,2.16071,0.925496,2.24338,0.561463,5,5
+layer1,24,"A tall, multi-paneled stained glass window featuring religious figures in vibrant blues, reds, and greens set against a dark background",0.993278,3.07797,0.670726,1.04091,0.768693,5,4
+layer1,26,"a black-and-white checkered fabric bag with a red ribbon and a black label reading ""Killer Kitty",0.997387,3.87761,0.618673,0.955462,0.597609,4,3
+layer1,27,"A large, dark-colored manta ray with a diamond-shaped body and long, tapering pectoral fins swimming gracefully through deep blue water",0.998911,6.51587,0.998003,5.93184,0.399222,2,2
+layer1,28,"A tightly cropped, top-down view of a dense pile of small, round, glossy red fruits with green stems",0.999923,5.49735,0.948765,3.61291,0.449799,2,2
+layer1,29,a white silhouette of a running figure enclosed within a thick white circle on a black background,0.949411,2.25157,0.484285,-0.163124,0.634864,4,2
+layer1,30,a tightly cropped close-up of a light-colored wooden surface featuring horizontal grain patterns and natural texture variations,0.998821,5.40409,0.950274,6.60945,0.7004,5,5
+layer1,32,A blue-and-white ceramic tile featuring a central figure surrounded by floral and geometric patterns,0.998821,3.14342,0.928553,2.21643,0.701603,4,4
+layer1,34,"a close-up of a hand-knitted textile featuring a textured stitch pattern in warm, variegated colors",0.999215,4.89623,0.931027,3.46967,0.442273,3,3
+layer1,35,A tightly cropped close-up of a marigold flower featuring ruffled petals with red and yellow variegation and a textured central disk,0.999572,6.81553,0.975486,4.27186,0.397673,3,3
+layer1,36,"A metallic blade with a sharp edge, often featuring a simple hilt, set against a solid red background",0.999561,5.27742,0.862863,2.71188,0.684402,5,5
+layer1,37,"a circular metal manhole cover with embossed geometric patterns and raised lettering, framed by a square or round border",0.995703,2.16208,0.948455,1.77122,0.525904,4,4
+layer1,38,A full-canopy deciduous tree with vibrant red leaves set against a clear blue sky,0.989481,2.31757,0.925998,2.19255,0.61877,4,4
+layer1,39,a red and green paisley patterned textile with intricate floral and teardrop motifs filling the frame,0.999665,5.54289,0.606056,0.468359,0.666951,4,3
+layer1,41,"A tightly cropped, vertical array of parallel, slender tubes or reeds filling the frame",0.998378,7.09376,0.900537,3.72782,0.600624,5,5
+layer1,43,"a close-up view of parallel, linear structures arranged in a repeating pattern, featuring both organic and manufactured materials",0.954857,3.03308,0.630077,0.998398,0.645293,4,2
+layer1,44,"A zebra's head and neck in a tightly cropped close-up, showcasing high-contrast black and white stripes against a blurred background",0.98807,2.8597,0.831058,2.91946,0.526566,4,4
+layer1,47,"a white openwork lace fabric featuring floral and geometric motifs, displayed as a flat, full-frame close-up",0.939752,1.91033,0.502761,-0.155328,0.62451,5,3
+layer1,48,a vertical row of colorful paperback books with spines featuring titles and illustrations,0.974021,2.6345,0.709954,1.16314,0.68521,4,4
+layer1,49,A scuba diver in black gear hovering above a colorful coral reef with fish swimming nearby,0.993416,3.06417,0.87591,2.11128,0.754254,5,5
+layer1,50,"a white-background webpage screenshot featuring a header logo, navigation menu, and body text",0.976672,2.57418,0.794369,1.2721,0.708355,5,5
+layer1,51,"A close-up of a tree trunk covered in a dense, textured layer of greyish-green lichen",0.79854,0.81794,0.441055,-0.657799,0.580378,4,1
+layer1,52,"A tightly cropped, high-angle shot of a dense pile of small, yellow, pear-shaped vegetables with smooth skins and green stems",0.999998,5.56115,0.858972,2.32093,0.501456,4,4
+layer1,53,"A tightly cropped close-up of a dense, fibrous plant with long, thin, needle-like leaves in shades of green and grey",0.817792,0.932596,0.594163,0.261429,0.594591,4,3
+layer1,54,"A dense cluster of small, brown-capped mushrooms growing tightly packed on a decaying log",0.979945,3.24502,0.783453,1.68345,0.741068,5,4
+layer1,55,a rough-textured rock surface with deep crevices and weathered patterns,0.971593,2.29299,0.498801,0.205789,0.665428,5,3
+layer1,56,"A tightly cropped, top-down close-up of a dense pile of dried, hard-shelled legumes or grains filling the entire frame",0.999535,4.86003,0.813676,2.48187,0.588475,4,4
+layer1,57,"A tightly cropped close-up of a pile of small, round, glossy red berries filling the frame",0.99647,3.10774,0.833412,2.26047,0.604926,4,4
+layer1,58,"a large, multi-decked ocean liner with four smokestacks, illuminated at dusk, sailing on dark water",0.854607,1.28793,0.755532,1.03464,0.681807,4,4
+layer1,60,"A tightly cropped close-up of a fern frond with a complex, repeating pattern of leaflets",0.975079,2.73736,0.697491,1.60984,0.491694,4,3
+layer1,61,"A polished silver kitchen utensil with a long handle and a functional head, isolated against a plain white background",0.999676,3.46648,0.987953,3.16169,0.50964,2,2
+layer1,62,"A field of blooming tulips in red, yellow, and purple with green leaves filling the frame",0.998978,3.83246,0.953563,2.78509,0.461413,3,3
+layer1,63,"A white and grey bird with black wingtips soaring against a pale, overcast sky",0.998274,2.8508,0.533585,-0.721822,0.612247,4,3

@@ -1,0 +1,51 @@
+layer,neuron,best_description,best_auroc,best_mad,mean_auroc,mean_mad,polysemanticity_score,concepts,verified_concepts
+encoder.ln,6,a close-up of a fish with a pinkish-white body covered in bright orange spots and a green eye,0.994178,2.81728,0.887397,1.74768,0.744663,5,5
+encoder.ln,25,"A large, silvery fish with a dark dorsal fin, held vertically by a person wearing a plaid shirt and a blue cap",0.974839,2.21406,0.87146,1.60415,0.730985,5,5
+encoder.ln,27,"A stainless steel cooking pot with a glass lid and black handle, reflecting its surroundings",0.963473,2.01603,0.5894,0.40562,0.757291,5,3
+encoder.ln,30,"a tall, rectangular skyscraper with a glass facade and vertical window lines, framed within a dense urban skyline",0.992496,3.09191,0.747007,1.17316,0.709814,5,4
+encoder.ln,32,a white plastic security alarm keypad with a blue button grid and a red emergency button,0.98035,2.27236,0.861848,1.56998,0.76969,5,5
+encoder.ln,44,"A human infant in a seated or supine pose, often wearing a onesie or diaper, framed in a medium shot",0.970589,2.42419,0.753784,1.18521,0.754918,5,4
+encoder.ln,89,"A small, plump bird with a rounded head, short beak, and soft, textured plumage perched on a branch or ground",0.995888,3.01098,0.97908,2.48268,0.693146,4,4
+encoder.ln,94,a stack of black vinyl records with white labels and grooved edges,0.985182,2.82155,0.83411,1.46526,0.815914,5,5
+encoder.ln,95,"a grid of rectangular openings in a concrete facade, framed by thick structural beams and captured in a low-angle perspective",0.998428,3.93862,0.882926,2.56526,0.614776,4,4
+encoder.ln,99,"A pair of loose-fitting trousers in earthy tones, featuring a pleated waistband and a straight-leg cut, displayed against a plain white background",0.988436,3.09827,0.785183,1.59502,0.695692,5,4
+encoder.ln,104,"A tall, slender stalk of pinkish-purple flowers with a dense spike of blooms rising above green foliage",0.99516,3.34881,0.903306,1.95179,0.746628,5,5
+encoder.ln,114,"A cream-colored, ruffled, corset-style bodice with thin shoulder straps and a gathered waistline, framed as a flat lay against a neutral background",0.932461,1.79596,0.844908,1.27808,0.747075,5,5
+encoder.ln,142,"a red and yellow apple with a short stem, smooth skin, and a glossy surface, framed as a close-up against a plain white background",0.999089,3.62739,0.802036,1.76944,0.715743,5,4
+encoder.ln,159,"A white ceramic teapot with a red ""Imported"" label and black serif text reading ""Royal Canadian"" sitting on a tiled surface",0.996645,2.84767,0.918475,2.13143,0.728553,5,5
+encoder.ln,163,"A man with a mustache and a red mark on his forehead, framed in a tight close-up",0.912678,1.56849,0.777192,1.01518,0.795709,5,4
+encoder.ln,203,"A white-flowered plant with delicate petals and visible stamens, framed in a close-up view against a blurred natural background",0.97097,2.21741,0.902636,1.65876,0.725226,5,5
+encoder.ln,220,a black metal railing with vertical bars framing a background of green foliage,0.988934,3.101,0.680408,0.912401,0.764093,5,3
+encoder.ln,223,"A yellow-green leaf with visible veins and a smooth texture, framed as a close-up against a blurred green background",0.986161,2.58735,0.66066,0.906219,0.74854,5,3
+encoder.ln,225,"A small, furry rodent with closed eyes, suspended in mid-air against a blurred, neutral background",0.98859,2.65422,0.820831,1.27414,0.746771,5,5
+encoder.ln,228,"A cylindrical metal steamer basket with a woven bamboo lid, stacked in a group, emitting steam in a kitchen setting",0.976097,2.34034,0.823302,1.40684,0.802698,5,5
+encoder.ln,238,"a red-painted brick wall with white mortar lines and a rough, textured surface",0.999554,3.97873,0.845853,1.83962,0.715223,5,5
+encoder.ln,250,A small bird with a speckled chest and dark head perched inside a wire cage,0.962456,2.15318,0.842754,1.47973,0.670788,4,3
+encoder.ln,270,"A spiraled, conical shell with a smooth, glossy surface and a central apex, often resting on a textured background",0.939746,1.66049,0.876632,1.38628,0.709361,5,5
+encoder.ln,281,"A silver laptop computer with a black keyboard and a screen tilted open, resting on a stand",0.991652,2.6543,0.71437,0.961546,0.719587,5,4
+encoder.ln,284,"a slender, curved, orange boomerang with black diagonal stripes held in a hand against a blurred outdoor background",0.967865,2.16848,0.775171,1.06689,0.745554,5,5
+encoder.ln,344,"A grey-furred koala with a black nose, often seen sleeping or eating eucalyptus leaves while clinging to tree branches",0.998866,2.99763,0.712259,1.07531,0.711009,5,4
+encoder.ln,348,A white goat with curved horns standing on a wooden stump in an outdoor setting,0.897295,1.54125,0.587636,0.376942,0.718723,5,3
+encoder.ln,352,"A small, plump bird with a yellow crown perched on a bare branch against a soft-focus background",0.972497,2.23154,0.831641,1.37432,0.785353,5,4
+encoder.ln,367,a person in a red hoodie swinging a golf club on a green course,0.948241,1.91189,0.700157,0.79111,0.809983,5,3
+encoder.ln,389,"A white calla lily with a yellow spadix, framed as a close-up against dark green foliage",0.996808,4.1899,0.833049,1.83645,0.833828,5,5
+encoder.ln,429,a muscular man in a black tank top with red hand wraps raising his right arm in a gym setting,0.997242,3.16954,0.908478,2.09271,0.703896,5,5
+encoder.ln,432,"a runner wearing a bib number on a dark shirt, captured in a medium shot from the waist up",0.893974,1.48624,0.632066,0.493708,0.730672,5,3
+encoder.ln,459,"A spiky, succulent plant with long, pointed leaves growing from a central base in a dry, rocky environment",0.977713,2.41437,0.693318,0.791731,0.740345,5,4
+encoder.ln,517,"a weathered, black rubber hose with a white plastic connector, framed in a tight close-up against a background of rusted metal and mechanical parts",0.900699,1.53651,0.75179,0.93978,0.712372,5,4
+encoder.ln,558,"A woman with long brown hair wearing a grey t-shirt and a studded belt, posing with one hand on her hip",0.955149,2.0663,0.696633,0.791786,0.727212,5,4
+encoder.ln,574,a white-painted residential house with a brown shingled roof and a front porch,0.947822,1.81675,0.674039,0.665385,0.736158,5,4
+encoder.ln,603,a group of people sitting at tables in a brightly lit indoor food court,0.958721,2.24889,0.766333,1.34842,0.794334,5,4
+encoder.ln,604,a beige thermal receipt printer with a blue control panel and a paper roll emerging from the top,0.997219,3.19141,0.808615,1.64603,0.800526,5,4
+encoder.ln,616,"A tightly cropped close-up of a white, round vegetable with green stems and fine root hairs",0.947512,1.91377,0.817734,1.3808,0.617308,5,5
+encoder.ln,618,"a black and tan tactical flashlight with a textured grip, positioned next to two AA batteries against a white background",0.96543,2.09263,0.657383,0.633159,0.688781,4,3
+encoder.ln,654,"A long, slender wooden handle with a rounded top, often featuring a flat or curved blade at the end, shown in close-up or full length",0.982114,2.36178,0.761949,1.31996,0.695443,5,4
+encoder.ln,665,a lush green garden path winding through colorful flowers and plants,0.90859,1.44466,0.769266,0.962779,0.773149,5,5
+encoder.ln,692,"A white flower with a yellow center, tightly cropped in a close-up view",0.972251,2.13782,0.700757,0.837787,0.704046,5,5
+encoder.ln,714,a close-up portrait of a dog's head with alert ears and a focused gaze,0.761678,0.799605,0.612278,0.326434,0.742549,5,5
+encoder.ln,718,a close-up profile view of a human face featuring a prominent mustache and eyeglasses,0.906173,2.2057,0.674858,0.709849,0.707346,5,4
+encoder.ln,733,A red translucent plastic automotive tail light assembly with horizontal ribbed detailing and black mounting points,0.746077,0.904084,0.551901,0.166667,0.734727,5,4
+encoder.ln,747,"A polished, cylindrical metal object with a threaded interior, often shown in a close-up against a plain background",0.990781,2.92698,0.855786,1.78148,0.719266,5,4
+encoder.ln,754,"A translucent glass oil lamp with a brass burner and a frosted glass chimney, set against a dark background",0.932143,1.80959,0.526538,0.166131,0.754006,5,2
+encoder.ln,758,a black leather boot with a wedge heel and decorative buttons on the side,0.995464,3.11276,0.866117,1.88478,0.710788,5,5
+encoder.ln,759,"A massive, moss-covered banyan tree with thick, vertical aerial roots descending from a dense canopy into a lush green forest floor",0.88511,1.39225,0.699411,0.682361,0.782335,5,4

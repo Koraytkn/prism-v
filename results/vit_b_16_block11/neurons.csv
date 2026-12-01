@@ -1,0 +1,51 @@
+layer,neuron,best_description,best_auroc,best_mad,mean_auroc,mean_mad,polysemanticity_score,concepts,verified_concepts
+encoder.layers.encoder_layer_11.mlp.1,26,"a weathered diesel locomotive with a boxy cab, heavy-duty wheels, and a prominent front number plate",0.999089,4.46261,0.996368,3.97694,0.521485,4,4
+encoder.layers.encoder_layer_11.mlp.1,102,a black plastic fire alarm control panel with a digital display and a red break-glass button,0.981867,2.70459,0.809225,1.57224,0.626649,4,4
+encoder.layers.encoder_layer_11.mlp.1,108,a dark metal hand plane with wooden handles and brass adjustment knobs resting on a wooden surface,0.977673,3.07465,0.873009,2.12423,0.656491,5,5
+encoder.layers.encoder_layer_11.mlp.1,122,"a round analog timepiece with a dial, hands, and numerals, framed in a close-up view",0.950185,1.75265,0.712785,0.82105,0.649213,4,3
+encoder.layers.encoder_layer_11.mlp.1,130,"A small, dark, circular hole in the center of a mound of granular material, framed by a top-down close-up",0.999259,4.74383,0.988259,3.29524,0.565383,5,5
+encoder.layers.encoder_layer_11.mlp.1,356,a red brick wall with white mortar joints filling the frame in a tightly cropped close-up,0.999835,4.9779,0.972906,3.02452,0.578952,4,4
+encoder.layers.encoder_layer_11.mlp.1,379,"A wide, open grassy field with scattered trees and stone walls under a cloudy sky",0.998954,5.87201,0.989405,4.6262,0.488439,4,4
+encoder.layers.encoder_layer_11.mlp.1,383,a red sedan buried under a thick blanket of white snow with a visible rear license plate,0.996469,4.51593,0.984556,3.19345,0.572444,4,4
+encoder.layers.encoder_layer_11.mlp.1,396,"A large marine mammal with a dark, textured back and a prominent dorsal fin surfacing in choppy blue water",0.993243,2.43554,0.977011,2.09681,0.505793,4,4
+encoder.layers.encoder_layer_11.mlp.1,418,a white plastic drawer with a wire basket insert containing frozen food packages,0.994113,2.11734,0.877978,1.41967,0.67652,5,5
+encoder.layers.encoder_layer_11.mlp.1,419,"A black and white dog with large ears lying on a patterned rug or bedspread, looking up at the camera",0.979441,2.63864,0.949252,2.02733,0.686987,5,5
+encoder.layers.encoder_layer_11.mlp.1,456,"a circular, dark-glass window set within a peeling, white-painted frame, often showing rust or grime",0.991415,2.66836,0.769326,1.36063,0.723372,5,4
+encoder.layers.encoder_layer_11.mlp.1,571,"a tightly cropped close-up of a textured, fibrous ball of yarn in a solid pastel color",0.996842,3.96311,0.864017,2.27032,0.503992,3,3
+encoder.layers.encoder_layer_11.mlp.1,636,"A close-up portrait of a woman with styled hair and makeup, often featuring a direct gaze and a neutral or soft expression",0.997685,3.46483,0.98185,2.70426,0.618607,3,3
+encoder.layers.encoder_layer_11.mlp.1,653,"A wooden console table with a rectangular top, turned legs, and a lower stretcher rail",0.999751,5.69166,0.993141,4.65923,0.635458,4,4
+encoder.layers.encoder_layer_11.mlp.1,814,"a snow-capped mountain peak rising above a rugged, rocky landscape under a clear blue sky",0.975159,2.37049,0.899786,1.86749,0.649051,5,5
+encoder.layers.encoder_layer_11.mlp.1,881,"a corrugated metal roof panel with a ribbed texture, supported by wooden or steel beams, viewed from below in an unfinished interior space",0.996956,3.38398,0.861856,1.90302,0.72277,5,5
+encoder.layers.encoder_layer_11.mlp.1,895,"a lit table lamp with a conical fabric shade and a metallic or ceramic base, framed as a close-up against a wooden wall",0.995755,4.07071,0.912834,2.40319,0.690455,4,4
+encoder.layers.encoder_layer_11.mlp.1,902,"A close-up of a brown dog's face with dark eyes and a black nose, often resting or looking directly at the camera",0.989307,2.70024,0.614579,0.608783,0.666324,5,3
+encoder.layers.encoder_layer_11.mlp.1,914,"A circular, black, rubberized speaker cone with concentric ridges and a central dust cap, viewed from a direct top-down angle",0.998987,6.31557,0.957627,4.13514,0.604685,4,4
+encoder.layers.encoder_layer_11.mlp.1,952,"A colorful parrot perched on a branch, displaying vibrant plumage against a natural background",0.981217,3.08414,0.858666,1.50348,0.733726,5,5
+encoder.layers.encoder_layer_11.mlp.1,1003,A vintage comic book cover featuring a dramatic illustration of a central character against a colorful background,0.992736,3.40913,0.950287,2.41821,0.710022,5,5
+encoder.layers.encoder_layer_11.mlp.1,1126,"a close-up of a wet, dark animal nose with visible nostrils and surrounding fur",0.854891,1.22965,0.740882,0.73621,0.588009,5,5
+encoder.layers.encoder_layer_11.mlp.1,1138,"A white egret with a long neck and yellow beak standing in shallow water, framed as a full-body shot",0.997713,3.99557,0.989918,3.14304,0.366538,2,2
+encoder.layers.encoder_layer_11.mlp.1,1139,"a clear glass measuring cup with red measurement markings and a handle, filled with a white liquid",0.998281,3.27011,0.990599,2.83682,0.538411,4,4
+encoder.layers.encoder_layer_11.mlp.1,1378,"A beige, rectangular hearing aid device attached to the side of a person's head behind the ear",0.935981,2.11087,0.611849,0.680306,0.741821,5,3
+encoder.layers.encoder_layer_11.mlp.1,1393,"a white-columned mansion with a central cupola, framed by overhanging tree branches and a black iron fence",0.982225,3.67024,0.932028,2.5768,0.62368,5,5
+encoder.layers.encoder_layer_11.mlp.1,1408,"A small, dark-feathered seabird with a white belly swimming or flying low over rippling blue water",0.984539,2.18051,0.947227,1.84696,0.301508,1,1
+encoder.layers.encoder_layer_11.mlp.1,1470,"A solitary, leafless tree with a dark, textured trunk and bare, spindly branches standing in a marshy landscape",0.974479,2.49604,0.937911,2.03493,0.54665,4,4
+encoder.layers.encoder_layer_11.mlp.1,1556,a circular stained-glass skylight with a central hub and radiating geometric panes of blue and clear glass,0.998042,2.52193,0.990046,2.20072,0.621243,5,5
+encoder.layers.encoder_layer_11.mlp.1,1718,"A zebra standing in a dry, grassy field with its head lowered, framed as a full-body shot against a blurred background",0.990596,2.56558,0.972956,2.2464,0.684109,5,5
+encoder.layers.encoder_layer_11.mlp.1,1728,"A tightly cropped close-up of a yellow corn cob with plump kernels arranged in neat, curved rows",0.999731,5.09532,0.878349,2.27141,0.562,3,3
+encoder.layers.encoder_layer_11.mlp.1,1731,a white-background website screenshot featuring a blue header bar and a left-hand navigation menu,0.953301,3.40712,0.804128,1.90761,0.70642,5,4
+encoder.layers.encoder_layer_11.mlp.1,1839,"A tightly cropped close-up of a human face featuring a direct gaze, often with dark hair and visible eyelashes",0.999383,3.87211,0.982046,3.07029,0.607764,4,4
+encoder.layers.encoder_layer_11.mlp.1,2069,"A woman in a dark, low-cut, lace-trimmed camisole or slip, often paired with stockings, posed in a dimly lit, intimate setting",0.995882,2.98697,0.957515,2.71634,0.65732,5,5
+encoder.layers.encoder_layer_11.mlp.1,2232,"A tightly cropped close-up of a dense, vibrant green lawn with long, slender grass blades filling the entire frame",0.993757,2.46345,0.922937,1.63579,0.734445,5,5
+encoder.layers.encoder_layer_11.mlp.1,2233,"a tightly cropped close-up of small, round, brownish-orange lentils soaking in water",0.998916,4.52095,0.971087,2.67936,0.647023,5,5
+encoder.layers.encoder_layer_11.mlp.1,2298,"A tall, slender tree trunk with rough bark rising vertically through a dense forest of similar trees",0.866937,1.72948,0.740071,0.903048,0.541519,4,4
+encoder.layers.encoder_layer_11.mlp.1,2413,"A tightly cropped close-up of a fan-shaped palm frond with radiating leaflets, filling the frame with green and yellow textures",0.999413,3.96667,0.972923,3.46973,0.687636,4,4
+encoder.layers.encoder_layer_11.mlp.1,2418,a beige fabric sofa with a tufted backrest and a solid seat cushion seen from a slightly elevated angle,0.997298,4.4879,0.980112,3.26543,0.688575,5,5
+encoder.layers.encoder_layer_11.mlp.1,2465,"a steep, rocky mountain slope covered in sparse vegetation and scattered boulders under a hazy sky",0.99666,3.61029,0.932979,2.10174,0.698704,5,5
+encoder.layers.encoder_layer_11.mlp.1,2619,"A tall, vertical wooden door frame with a light finish, featuring a central panel and a simple, recessed handle",0.939033,1.80362,0.838143,1.34466,0.705752,5,5
+encoder.layers.encoder_layer_11.mlp.1,2661,a glowing blue power button with a white symbol and a bright circular light ring against a black background,0.915935,1.47563,0.770007,0.91836,0.608473,4,4
+encoder.layers.encoder_layer_11.mlp.1,2771,A male basketball player in a team jersey dribbling or shooting a ball while being guarded by an opponent on a court,0.996827,3.03111,0.951996,2.40853,0.572975,5,5
+encoder.layers.encoder_layer_11.mlp.1,2859,"A glossy, aerodynamic bobsled with a streamlined, teardrop-shaped body, often featuring sponsor logos and a number, viewed from a high angle as it navigates a curved ice track",0.992946,2.24818,0.898733,1.54811,0.673548,4,4
+encoder.layers.encoder_layer_11.mlp.1,2872,"A circular metal brake rotor with a central hub, mounting holes, and a textured friction surface, viewed from a direct top-down angle",0.963423,2.16257,0.736327,0.925402,0.703594,5,4
+encoder.layers.encoder_layer_11.mlp.1,2932,"a tightly cropped close-up of a woven basket made of light-colored, interlaced natural fibers filling the frame",0.999991,8.04152,0.984112,4.30276,0.693145,4,4
+encoder.layers.encoder_layer_11.mlp.1,3016,"A green-leafed plant with thin stems and small leaves, often seen in a dense, natural setting",0.929899,1.4562,0.505711,0.0175115,0.599641,4,1
+encoder.layers.encoder_layer_11.mlp.1,3033,"a beige metal locker with horizontal vents and a keyhole, framed in a medium shot showing the door slightly ajar",0.999598,4.745,0.951159,3.20236,0.572969,5,5
+encoder.layers.encoder_layer_11.mlp.1,3037,"A green coniferous branch with long needles and a central, fuzzy, light-colored reproductive cone",0.955957,1.99798,0.645963,0.608535,0.722539,5,3

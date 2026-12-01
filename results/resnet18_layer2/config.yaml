@@ -1,0 +1,14 @@
+run_name: resnet18_layer2
+output_root: outputs
+results_root: results
+seed: 42
+model: resnet18
+layer: layer2
+aggregation: gap
+neurons: [0, 3, 4, 11, 12, 13, 17, 19, 20, 25, 27, 28, 29, 31, 35, 43, 44, 45, 48, 53, 54, 57, 64, 69, 71, 75, 77,
+  83, 86, 88, 89, 91, 93, 94, 99, 108, 109, 110, 112, 113, 114, 115, 116, 119, 120, 122, 124, 125, 126, 127]
+sampling: {method: percentile, top_k: 100, max_images: null}
+clustering: {encoder: dinov2_large, k: 5, centering_images: 20000}
+labeling: {prompt: descriptive, images_per_cluster: 8}
+scoring: {generator: sd35_large, images_per_description: 30, control_images: null, save_images: true}
+polysemanticity: {merge_threshold: 0.6, min_auroc: 0.5}

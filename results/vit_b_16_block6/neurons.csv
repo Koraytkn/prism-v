@@ -1,0 +1,51 @@
+layer,neuron,best_description,best_auroc,best_mad,mean_auroc,mean_mad,polysemanticity_score,concepts,verified_concepts
+encoder.layers.encoder_layer_6.mlp.1,26,"A close-up of a green, leafy plant with small, bright red flowers scattered among the foliage",0.921839,3.02246,0.531463,0.459556,0.693135,4,2
+encoder.layers.encoder_layer_6.mlp.1,102,a polished reddish-brown wooden surface with horizontal grain patterns filling the frame,0.99968,20.5922,0.646363,7.72108,0.591608,4,2
+encoder.layers.encoder_layer_6.mlp.1,108,a polished stainless steel flatware set arranged in a neat row on a pale yellow surface,0.674733,0.150921,0.370231,-0.276699,0.737171,5,1
+encoder.layers.encoder_layer_6.mlp.1,122,"A large, heavy-duty vehicle with a prominent front bumper, rugged tires, and a utilitarian frame, often seen in a workshop or outdoor setting",0.900689,2.10804,0.675463,2.45694,0.736089,5,4
+encoder.layers.encoder_layer_6.mlp.1,130,a brown horse with a white blaze on its face standing behind a white wooden fence,0.810279,1.08122,0.543113,0.0610268,0.773711,5,3
+encoder.layers.encoder_layer_6.mlp.1,356,a polished chrome gear shift knob with a spherical top and ribbed grip section,0.732909,0.682983,0.518905,0.0839947,0.642231,4,3
+encoder.layers.encoder_layer_6.mlp.1,379,"A cluster of small, round, greenish-brown fruits hanging from a thin branch amidst large, dark green leaves",0.936406,3.3798,0.470673,0.341837,0.704051,5,2
+encoder.layers.encoder_layer_6.mlp.1,383,a black electronic device with a blue digital display and a silver front panel,0.892124,2.30175,0.730086,0.885404,0.680661,4,3
+encoder.layers.encoder_layer_6.mlp.1,396,A green fabric folding chair with a black metal frame and a circular team logo on the backrest,0.750919,1.02854,0.536454,0.123157,0.781236,5,2
+encoder.layers.encoder_layer_6.mlp.1,418,a lush green mountain peak rising above a dense forest canopy under a hazy sky,0.978907,4.91094,0.673784,1.71309,0.650369,4,3
+encoder.layers.encoder_layer_6.mlp.1,419,a person in casual clothing interacting with a large reptile on a grassy field,0.97499,3.55099,0.873792,1.86676,0.676937,5,5
+encoder.layers.encoder_layer_6.mlp.1,456,"A colorful, geometric patchwork quilt featuring hexagonal and floral patterns in red, blue, green, and yellow fabrics",0.992965,4.35913,0.662583,1.20617,0.792539,5,4
+encoder.layers.encoder_layer_6.mlp.1,571,"A pair of tall, black leather riding boots with a smooth finish and a low heel, framed from the mid-calf down against a white background",0.998951,8.2589,0.974301,5.34862,0.699247,5,5
+encoder.layers.encoder_layer_6.mlp.1,636,"A close-up view of inflamed human skin featuring red, raised, and scaly patches or lesions",0.765165,2.15632,0.49211,0.22518,0.677976,4,3
+encoder.layers.encoder_layer_6.mlp.1,653,"A tightly cropped, high-magnification view of a cluster of yellowish, rod-shaped bacteria against a blue background",0.891499,3.51791,0.565466,1.05956,0.735644,5,3
+encoder.layers.encoder_layer_6.mlp.1,814,"A small, yellow-green bird with a black cap perched on a branch amidst yellow leaves",0.796242,0.908628,0.509187,0.152977,0.703507,4,3
+encoder.layers.encoder_layer_6.mlp.1,881,"A light-colored wooden folding fan with a curved handle and a surface patterned with small, dark, circular perforations",0.952771,3.64763,0.755826,1.59349,0.658657,5,4
+encoder.layers.encoder_layer_6.mlp.1,895,"A tall, slender tree with a textured trunk and a canopy of green leaves, framed vertically within a forest scene",0.998921,9.2974,0.706047,3.81755,0.632468,4,2
+encoder.layers.encoder_layer_6.mlp.1,902,a tightly cropped close-up of a human face or body part filling the frame,0.908071,2.57578,0.672746,1.04114,0.623964,4,2
+encoder.layers.encoder_layer_6.mlp.1,914,"A close-up of a dark-skinned, wrinkled face with closed eyes, resting on a soft surface",0.660111,0.619796,0.502843,0.0800181,0.657359,5,3
+encoder.layers.encoder_layer_6.mlp.1,952,"A red-orange flower with prominent stamens and a green background, framed as a close-up",0.827889,1.35891,0.552419,0.233036,0.681091,5,3
+encoder.layers.encoder_layer_6.mlp.1,1003,"A small, segmented arthropod with a hard exoskeleton, long antennae, and multiple legs, often seen crawling on leaves or rocks",0.904384,1.71746,0.73197,0.684318,0.700055,5,4
+encoder.layers.encoder_layer_6.mlp.1,1126,"A green-leafed plant with a central stalk, shown in a close-up view against a dark or blurred background",0.378896,-0.302859,0.249253,-0.812814,0.696796,4,0
+encoder.layers.encoder_layer_6.mlp.1,1138,"A small, furry animal with large dark eyes and rounded ears, perched or sitting upright, framed in a tight close-up",0.926127,2.61877,0.694949,0.78749,0.572398,5,5
+encoder.layers.encoder_layer_6.mlp.1,1139,"a small, short-haired tabby cat with yellow eyes sitting upright on a carpeted floor",0.99093,2.90619,0.728108,1.36769,0.755142,5,4
+encoder.layers.encoder_layer_6.mlp.1,1378,a glass bottle filled with a red sauce and featuring a white paper label with printed text,0.865449,1.44634,0.58539,0.775801,0.751551,5,4
+encoder.layers.encoder_layer_6.mlp.1,1393,"A leafy green tree with clusters of small red berries, framed as a full bush in a natural setting",0.961015,1.27534,0.900678,1.11953,0.693951,5,5
+encoder.layers.encoder_layer_6.mlp.1,1408,a person in a green tank top holding a black dumbbell in a gym setting,0.697486,1.84058,0.441841,0.0588375,0.761387,5,2
+encoder.layers.encoder_layer_6.mlp.1,1470,"A man wearing a grey chainmail coif and tunic, framed in a medium shot from the chest up",0.904231,2.00764,0.70071,0.842736,0.645105,5,4
+encoder.layers.encoder_layer_6.mlp.1,1556,"A rectangular, hard-shell cooler with a white lid and a deep blue body featuring vertical ribbing",0.924338,2.00101,0.593076,0.57338,0.727784,5,3
+encoder.layers.encoder_layer_6.mlp.1,1718,"A rectangular block of solid material with a matte, slightly porous surface texture, framed in a tight close-up",0.758031,3.63762,0.432994,0.423783,0.576285,4,1
+encoder.layers.encoder_layer_6.mlp.1,1728,"a person in motion captured from behind or the side, wearing casual clothing like jeans and t-shirts, often with arms extended for balance",0.665583,0.158,0.481454,-0.104635,0.791159,5,2
+encoder.layers.encoder_layer_6.mlp.1,1731,a wispy white cloud streaking across a deep blue sky,0.989875,5.78091,0.476547,0.923355,0.67398,5,1
+encoder.layers.encoder_layer_6.mlp.1,1839,"A reddish-brown lobster with a glossy shell, long antennae, and a white dipping sauce in a bowl",0.546654,0.0858272,0.444162,-0.180642,0.645376,4,1
+encoder.layers.encoder_layer_6.mlp.1,2069,"a green palm frond with dark shadows cast across its parallel veins, filling the frame in a tight close-up",0.997495,7.93761,0.841948,3.24086,0.576529,5,5
+encoder.layers.encoder_layer_6.mlp.1,2232,"A tightly cropped close-up of a reptile or bird with intricate, mottled brown and white scales or feathers filling the frame",0.968402,1.81682,0.840433,1.17407,0.589688,4,4
+encoder.layers.encoder_layer_6.mlp.1,2233,a sliced red watermelon with green rind and black seeds arranged on a dark surface,0.94704,3.13839,0.787873,2.37791,0.657397,5,4
+encoder.layers.encoder_layer_6.mlp.1,2298,"A small, brown, oval-shaped beetle with a shiny shell and long antennae perched on a green leaf",0.987373,5.06017,0.731219,2.49259,0.738171,5,3
+encoder.layers.encoder_layer_6.mlp.1,2413,"A small, furry mammal with large ears and a pointed snout, framed in a tight close-up",0.967233,3.11248,0.806363,2.06753,0.39298,2,2
+encoder.layers.encoder_layer_6.mlp.1,2418,"A small, white, five-petaled flower with a green center, set against a dark, textured background",0.643029,0.12689,0.413345,-0.288536,0.736141,5,2
+encoder.layers.encoder_layer_6.mlp.1,2465,"A bright, glowing orb of light surrounded by a faint, circular halo against a dark sky",0.957089,9.55386,0.527456,2.35785,0.718292,5,3
+encoder.layers.encoder_layer_6.mlp.1,2619,"A small, dark-colored bird with a white patch on its wing, swimming in water",0.792417,0.920096,0.588637,0.253165,0.750325,5,4
+encoder.layers.encoder_layer_6.mlp.1,2661,"A round, pink and white sea urchin test with a central hole, tightly cropped against a black background",0.880004,1.83128,0.590609,0.400867,0.687927,4,3
+encoder.layers.encoder_layer_6.mlp.1,2771,a metallic industrial bridge with a lattice truss structure spanning a body of water under a clear blue sky,0.966286,3.67361,0.762147,1.98559,0.77053,5,5
+encoder.layers.encoder_layer_6.mlp.1,2859,A person in athletic attire captured mid-motion on a grassy field with a chain-link fence in the background,0.971215,3.16007,0.858574,1.68359,0.780794,5,5
+encoder.layers.encoder_layer_6.mlp.1,2872,"A pink floral smocked dress with a gathered waist and short sleeves, filling the frame",0.999987,17.2371,0.498012,4.2443,0.675759,4,2
+encoder.layers.encoder_layer_6.mlp.1,2932,"a dense cluster of small pink flowers with five petals each, filling the frame in a tightly cropped close-up",0.928931,4.14386,0.586073,0.823843,0.787225,5,4
+encoder.layers.encoder_layer_6.mlp.1,3016,a white plastic corded telephone with a green LCD screen and a coiled handset cord,0.915961,1.898,0.630529,0.62947,0.743994,5,3
+encoder.layers.encoder_layer_6.mlp.1,3033,"A sepia-toned, full-body illustration of a man in a suit and hat standing next to a horse-drawn carriage",0.96231,2.33553,0.696279,0.783359,0.78307,5,5
+encoder.layers.encoder_layer_6.mlp.1,3037,A close-up of a ripening tomato with smooth orange-red skin and green calyx attached to a vine,0.999115,10.1982,0.79229,2.83827,0.554137,4,4

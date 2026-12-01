@@ -1,0 +1,8 @@
+# ViT-B/16, CLS token of the final layer norm (residual stream feeding the classifier)
+run_name: vit_b_16_cls
+model: vit_b_16
+layer: encoder.ln
+aggregation: cls
+neurons: [6, 25, 27, 30, 32, 44, 89, 94, 95, 99, 104, 114, 142, 159, 163, 203, 220, 223, 225, 228, 238,
+          250, 270, 281, 284, 344, 348, 352, 367, 389, 429, 432, 459, 517, 558, 574, 603, 604, 616, 618,
+          654, 665, 692, 714, 718, 733, 747, 754, 758, 759]

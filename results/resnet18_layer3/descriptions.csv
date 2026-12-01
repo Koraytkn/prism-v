@@ -1,0 +1,251 @@
+layer,neuron,cluster,description,auroc,mad,concept_group,supported
+layer3,1,0,"a medium-sized wild animal with a thick coat, viewed through a chain-link fence, often in a crouching or standing pose",0.990079,3.54026,0,True
+layer3,1,1,A black integrated circuit chip with silver pins mounted on a green printed circuit board,0.88555,1.46079,1,True
+layer3,1,2,A male peacock displaying its iridescent blue neck and fanned tail feathers with eye-like patterns against a natural background,0.997465,4.01374,2,True
+layer3,1,3,"A tightly cropped close-up of a woven textile surface displaying a complex, repeating geometric pattern in earthy tones",0.917885,2.23264,3,True
+layer3,1,4,"A vertical cluster of segmented green stems with small leaves, filling the frame in a tightly cropped close-up",0.798022,1.41453,4,True
+layer3,6,0,a tall metal utility pole with cross-arms and insulators against a blue sky,0.740812,0.75386,0,True
+layer3,6,1,"a polished stainless steel surgical instrument with a long, slender shaft and a curved handle",0.532685,-0.000163355,1,True
+layer3,6,2,a tall wooden chest of drawers with three drawers and brushed metal handles,0.970518,2.98234,2,True
+layer3,6,3,"A stainless steel cooking pot with a glass lid and black handle, shown in a full object view",0.984621,3.01488,3,True
+layer3,6,4,a weathered wooden utility pole with a chaotic tangle of black wires and insulators against a cloudy sky,0.941557,2.32023,0,True
+layer3,7,0,"A coiled snake with a patterned body resting on a textured surface, captured in a close-up view",0.890128,1.78913,0,True
+layer3,7,1,"a golden-brown, round baked good with a cracked, textured crust sitting in a dark metal muffin tin",0.998584,5.52999,1,True
+layer3,7,2,"A coiled rattlesnake with a tan and brown diamond-patterned body, resting on sandy ground or rocks",0.946016,2.08034,0,True
+layer3,7,3,"a white ceramic bowl filled with a yellow soup containing green garnish, viewed from a high angle",0.838867,1.22256,2,True
+layer3,7,4,"A round, flat, golden-brown food item with irregular brown spots and a soft, porous texture, often stacked or arranged on a plate",0.997827,4.73584,3,True
+layer3,8,0,"A cluster of irregular, knobby ginger rhizomes with rough, tan-brown skin and segmented nodes",0.924172,1.86385,0,True
+layer3,8,1,"A small, fluffy brown and white bird perched upright on a rough, textured wooden branch against a clear blue sky",0.925897,1.70969,1,True
+layer3,8,2,"A close-up of a green broccoli floret with a textured surface and a thick stalk, filling the frame",0.799527,1.01385,2,True
+layer3,8,3,"A small, plump bird with a rounded head and short tail perched on a textured branch against a blurred background",0.977562,2.60274,1,True
+layer3,8,4,"A tall, slender evergreen tree with a conical shape and dark green foliage, framed against a clear blue sky",0.933263,1.82338,3,True
+layer3,22,0,"A tightly cropped, close-up view of a pile of ripe, red and yellow plums with smooth, glossy skin",0.997571,4.70884,0,True
+layer3,22,1,"A tightly cropped close-up of dry, round, yellowish soybeans filling the entire frame",0.999997,7.10235,1,True
+layer3,22,2,"A tightly cropped close-up of a glossy, spherical candy with a smooth, hard shell and a vibrant, solid color",0.517232,0.550376,2,True
+layer3,22,3,"A pink coneflower petal with a green, spiky center, captured in a tight close-up",0.855583,1.19138,3,True
+layer3,22,4,"a human hand holding a small object, tightly cropped close-up filling the frame",0.745041,1.13152,4,True
+layer3,23,0,"a tightly cropped close-up of a pile of small, round, orange citrus fruits filling the entire frame",0.999842,10.9368,0,True
+layer3,23,1,"A tightly cropped, high-angle close-up of a dense pile of small, round, glossy red fruits filling the entire frame",0.999603,9.21999,0,True
+layer3,23,2,"A tightly cropped close-up of a pile of dried, round, beige chickpeas filling the frame",0.999703,9.11735,1,True
+layer3,23,3,"A tightly cropped close-up of a pile of dried legumes, featuring smooth, rounded shapes in shades of green, tan, and yellow",0.999656,9.902,1,True
+layer3,23,4,"A tightly cropped close-up of a pile of colorful, smooth, bean-shaped jelly candies filling the frame",0.998815,6.78937,0,True
+layer3,26,0,"Tall, slender tree trunks with sparse, upward-reaching branches and dark green foliage set against a clear blue sky",0.995938,6.05594,0,True
+layer3,26,1,"A low-angle view of a large, leafless tree with a thick, textured trunk and sprawling branches against a clear blue sky",0.999799,11.1583,0,True
+layer3,26,2,"A large, messy bird's nest made of twigs and sticks, situated high in the bare branches of a tree against a blue sky",0.998969,8.54875,0,True
+layer3,26,3,"a dark steel lattice tower with cross-bracing and insulators, framed from a low angle against a blue sky",0.999333,8.57091,1,True
+layer3,26,4,A small brown and white bird perched on a bare tree branch against a clear blue sky,0.984137,4.43968,0,True
+layer3,35,0,A close-up view of interlocking puzzle pieces with irregular shapes and varying colors,0.994571,4.86827,0,True
+layer3,35,1,a close-up of a metallic or plastic keypad with raised oval buttons and printed alphanumeric characters,0.996352,6.62631,1,True
+layer3,35,2,"a circular analog gauge with a needle, numerical scale, and central hub, framed as a close-up filling the view",0.995375,4.97901,2,True
+layer3,35,3,"a white-faced analog wall clock with black numerals and hands, framed by a black rim",0.998602,6.50877,3,True
+layer3,35,4,"a circular metal utility cover with embossed text and geometric patterns, framed as a top-down close-up",0.986849,3.81012,4,True
+layer3,39,0,"A large, flat, greyish-blue ray swimming horizontally through clear blue water with its wings spread wide",0.999186,6.03769,0,True
+layer3,39,1,"A metallic surgical instrument with a long handle and a sharp, curved tip, set against a solid blue background",0.997153,5.68985,1,True
+layer3,39,2,"a metallic mechanical linkage component with a curved shaft, threaded ends, and a spiral handle, set against a solid teal background",0.99948,6.22308,1,True
+layer3,39,3,A male peacock displaying its iridescent blue and green tail feathers in a full fan pose against a blurred background,0.998499,5.78873,2,True
+layer3,39,4,"A large shark swimming in deep blue water, often seen from the side or below, with visible gills and fins",0.997353,5.24066,0,True
+layer3,40,0,A martial artist in a white gi with a black belt executing a dynamic kick or throw in a competition setting,0.946269,2.12257,0,True
+layer3,40,1,a group of athletes in team uniforms standing together on a grass field,0.731061,1.11108,1,True
+layer3,40,2,"A baseball player in a grey uniform with red lettering, wearing a batting helmet and white batting gloves, captured in a medium shot while running on a dirt field",0.955006,2.14327,2,True
+layer3,40,3,"A quilted, metallic gold down jacket with a fur-trimmed hood and a cinched waist belt",0.978731,3.17715,3,True
+layer3,40,4,"A vibrant yellow flower with a dark brown center and radiating petals, framed in a tight close-up",0.550291,0.017647,4,True
+layer3,50,0,"A white daisy with a yellow center and thin petals, framed in a close-up shot against a background of green foliage",0.437979,-0.27071,0,False
+layer3,50,1,"A round ceramic plate with a blue rim, white center, and painted floral motifs in yellow, green, and orange",0.93122,1.98613,1,True
+layer3,50,2,"A close-up view of a fuzzy tarantula with dense, hair-like setae covering its legs and body",0.935852,1.89518,2,True
+layer3,50,3,A tightly cropped close-up of a round peppermint candy with red and white stripes wrapped in clear cellophane,0.865616,1.67514,3,True
+layer3,50,4,"A highly polished chrome wheel rim with a multi-spoke design and a central hubcap, framed as a tight close-up",0.994132,3.60551,4,True
+layer3,55,0,"a green-leafed plant with a brown stem, often seen in a close-up or within a garden setting",0.265171,-0.729365,0,False
+layer3,55,1,"A green, palmate leaf with five distinct lobes and serrated edges, filling the frame in a close-up view",0.238956,-0.79621,0,False
+layer3,55,2,"A clear, crinkled plastic bag containing a blue silicone hose, tightly cropped to fill the frame",0.946801,2.53638,1,True
+layer3,55,3,"a hearty vegetable soup with carrots, onions, and ham in a savory broth served in a white bowl",0.980913,3.01749,2,True
+layer3,55,4,"a cluster of small, round, red fruits hanging from a leafy green tree branch",0.560651,0.0362178,3,True
+layer3,56,0,a colorful paperback book standing vertically on a shelf among other books,0.729905,0.950457,0,True
+layer3,56,1,a red-and-white striped lighthouse with a black lantern room standing against a blue sky,0.999177,5.75019,1,True
+layer3,56,2,a black camera lens with a red ring and white text markings,0.581777,0.117926,2,True
+layer3,56,3,"a brown glass beer bottle with a colorful printed label and a metal cap, framed in a medium shot showing the full height of the bottle",0.934675,1.76676,3,True
+layer3,56,4,"A metallic cylindrical tool with a knurled grip and threaded base, shown in a tightly cropped close-up",0.748618,1.09696,4,True
+layer3,57,0,"a black metal coil spring with red and yellow painted bands on the windings, shown in a tightly cropped close-up",0.904142,3.94622,0,True
+layer3,57,1,A dark-feathered seabird with a bright orange beak floating on calm blue water,0.999458,5.34304,1,True
+layer3,57,2,A dark-brown seabird with a white belly and black cap skimming low over blue water with wings spread,0.991354,4.22106,1,True
+layer3,57,3,A dark-feathered water bird with a long neck and a small crest swimming in calm water,0.974334,4.04338,1,True
+layer3,57,4,"A male Northern Pintail duck with a chestnut head, white neck ring, and grey body swimming in calm water",0.991967,4.00352,2,True
+layer3,59,0,"A tightly cropped close-up of a multicolored woven textile featuring horizontal stripes of green, red, yellow, and blue",0.908103,4.93611,0,True
+layer3,59,1,"A metallic fastener with a knurled head and a threaded shaft, shown in a tightly cropped close-up",0.801687,0.935385,1,True
+layer3,59,2,A stack of folded fabric layers displaying varied patterns and textures in a tightly cropped close-up,0.999455,6.08487,2,True
+layer3,59,3,"A row of sharpened colored pencils with wooden casings and metal ferrules, arranged diagonally across a white surface",0.832405,2.11346,3,True
+layer3,59,4,a metallic cylindrical rod with engraved text and a ruler for scale,0.917009,2.38515,4,True
+layer3,62,0,"A tightly cropped, top-down view of a white ceramic bowl filled with small, round, glossy red berries",0.865348,2.71227,0,True
+layer3,62,1,"A tightly cropped close-up of a pile of small, round, yellowish-brown legumes filling the entire frame",0.999942,11.3803,1,True
+layer3,62,2,"A tightly cropped close-up of small, clustered, organic food items with a glossy or matte texture filling the frame",0.988951,6.12995,1,True
+layer3,62,3,a tightly cropped close-up of dried beans filling the frame with varied colors and textures,0.999845,8.61952,1,True
+layer3,62,4,"A rusty metal chain link with a rough, oxidized texture and irregular orange-brown color, filling the frame in a tightly cropped close-up",0.765754,0.70848,2,True
+layer3,70,0,"a circular metal beverage can top with a pull-tab mechanism, viewed from directly above in a tightly cropped close-up",0.898822,1.65573,0,True
+layer3,70,1,a silver station wagon with a black roof and blue-tinted taillights viewed from the rear three-quarter angle,0.969139,2.46742,1,True
+layer3,70,2,a polished stainless steel cooking pot with a black handle and a matching glass lid,0.952096,2.04609,2,True
+layer3,70,3,a polished chrome wheel rim with a multi-spoke design and a central hubcap,0.994393,3.70969,3,True
+layer3,70,4,a black leather steering wheel with a central manufacturer logo and mounted control buttons,0.971815,2.49489,4,True
+layer3,71,0,"A commercial product container featuring a printed label with text and graphics, framed as a close-up filling the view",0.896945,1.39257,0,True
+layer3,71,1,"A yellow daisy with a dark center and radiating petals, framed in a tight close-up against a blurred green background",0.432091,-0.302686,1,False
+layer3,71,2,"A collection of metallic surgical instruments including forceps, scissors, and retractors arranged on a blue background",0.631449,0.15019,2,True
+layer3,71,3,"A colorful assortment of fresh fruits and vegetables including grapes, peaches, and plums arranged in a dense, vibrant pile",0.497795,-0.149016,3,False
+layer3,71,4,A microscopic view of a blood smear showing numerous purple-stained red blood cells and white blood cells,0.960825,3.52655,4,True
+layer3,86,0,"a small, shaggy, tan and grey terrier dog sitting upright on a white couch between two smiling girls in pink shirts",0.982144,3.02325,0,True
+layer3,86,1,"a German Shepherd dog with a black saddle and tan legs, often seen in uniform or on a leash",0.883515,1.32598,1,True
+layer3,86,2,A golden-furred gibbon with dark facial features clinging to a black chain-link fence in a close-up view,0.867337,1.31717,2,True
+layer3,86,3,"a medium-sized dog with a brindle coat and a blue collar, viewed through the vertical bars of a metal cage",0.8787,1.45225,3,True
+layer3,86,4,"a glass beverage bottle with a colorful printed label and a metal cap, arranged in a row on a surface",0.980959,3.57164,4,True
+layer3,87,0,"A tightly cropped, high-angle close-up of a dense pile of small, round, glossy red berries filling the entire frame",0.999993,16.935,0,True
+layer3,87,1,"A tightly cropped close-up of a mammal's face, focusing on the eyes, nose, and muzzle",0.956545,2.55006,1,True
+layer3,87,2,"A tightly cropped, top-down close-up of a dense pile of small, round, beige-colored dried legumes filling the entire frame",0.999981,13.8556,0,True
+layer3,87,3,a tightly cropped close-up of a single round fruit filling the frame,0.236144,-0.918904,0,False
+layer3,87,4,"A tightly cropped close-up of a single pile of dry, beige, oval-shaped beans filling the frame",0.997451,5.50007,0,True
+layer3,107,0,"A small, oval-shaped, light-brown seed with a smooth, slightly glossy surface and a subtle central indentation",0.45499,-0.0180922,0,False
+layer3,107,1,"A white ceramic tea set with blue floral patterns, featuring stacked plates, a teapot, and lidded jars arranged on a wooden surface",0.968541,3.61133,1,True
+layer3,107,2,"A brown fabric office chair with black plastic armrests and a five-star base, shown in a full-body view against a white background",0.994115,3.95404,2,True
+layer3,107,3,"A metallic helical spring with a smooth, reflective surface, often shown in a vertical orientation against a plain background",0.803885,1.37,3,True
+layer3,107,4,"A microscopic biological cell with a distinct shape, surrounded by other similar cells or particles, viewed under magnification",0.485629,0.0403206,4,False
+layer3,108,0,a person with a white substance applied to their face or hands in a close-up shot,0.529667,-0.00816037,0,True
+layer3,108,1,"A person wearing a tight-fitting, full-body athletic suit with white accents and a patriotic star pattern on the sleeve",0.924003,1.84313,1,True
+layer3,108,2,"a polished wooden wine barrel with metal hoops, viewed from a high angle showing rows stacked on racks",0.205092,-0.968488,2,False
+layer3,108,3,"a pair of blue denim jeans with a straight-leg cut and visible back pockets, framed from the waist down to the ankles",0.811719,1.11401,3,True
+layer3,108,4,A person holding a large fish vertically with one hand while standing on a boat or dock,0.875029,1.49788,4,True
+layer3,114,0,"A stone archway with a rounded top, framing a view of a courtyard or interior space",0.934209,1.95455,0,True
+layer3,114,1,"a stemmed martini glass filled with a red liquid, garnished with a lime wedge, set against a neutral background",0.9925,3.50211,1,True
+layer3,114,2,"Clear glass stemmed vessels filled with amber or red liquid, often captured in close-up or medium shots",0.996418,5.95767,2,True
+layer3,114,3,"a clear glass goblet with a flared bowl and a slender stem, often seen in sets or with gold rims",0.981575,3.15794,2,True
+layer3,114,4,a white-painted Victorian house with a dark shingled roof and three dormer windows framed by white trim,0.942883,2.35673,3,True
+layer3,129,0,"A tightly cropped, top-down view of a colorful assortment of dried beans and legumes filling the entire frame",0.999076,3.5375,0,True
+layer3,129,1,"a small, round, orange fruit hanging from a bare, gnarled tree branch against a clear blue sky",0.544135,0.149168,1,True
+layer3,129,2,"A tightly cropped, high-angle close-up of a dense pile of small, oval-shaped citrus fruits with textured orange and yellow skins",0.999707,4.66023,2,True
+layer3,129,3,"A round, glossy button with a central hole, appearing in various colors and materials, framed as a close-up against a blue background",0.212225,-0.888584,3,False
+layer3,129,4,A patterned surface featuring repeating fan-shaped or eye-like motifs arranged in a grid or radial layout,0.888319,2.43313,4,True
+layer3,139,0,"A row of vertical organ pipes made of polished metal and wood, arranged in graduated heights within a wooden casing",0.996929,6.07179,0,True
+layer3,139,1,a white leather baseball with red stitching and black or blue text and signatures,0.9907,5.57867,1,True
+layer3,139,2,"A bright green fern frond with serrated leaflets arranged along a central stem, filling the frame in a tightly cropped close-up",0.999883,15.9485,2,True
+layer3,139,3,A tightly cropped close-up of a yellow corn cob with plump kernels and green husks,0.991343,4.63478,3,True
+layer3,139,4,"a white daisy with a yellow center and long petals, tightly cropped in a close-up view",0.945683,2.14424,4,True
+layer3,143,0,A tightly cropped close-up of a pink aster flower with a yellow center and dark background,0.880427,1.57923,0,True
+layer3,143,1,"A white-petaled daisy with a yellow center, surrounded by green foliage, captured in a close-up view",0.89804,1.65651,0,True
+layer3,143,2,"A bright orange flower with a yellow center and green leaves, framed as a close-up against a blurred background",0.956115,2.32591,1,True
+layer3,143,3,A tightly cropped close-up of a flower head with multiple petals radiating from a central point,0.892531,1.58473,0,True
+layer3,143,4,"a tightly cropped close-up of dry, round, beige legumes filling the entire frame",0.796995,1.34862,2,True
+layer3,150,0,a black camera lens with a textured grip ring and engraved focal length markings,0.894543,2.68661,0,True
+layer3,150,1,"a black rubber tire with a silver metal rim, featuring a complex tread pattern and visible lug nuts",0.998627,7.92402,1,True
+layer3,150,2,A polished stainless steel industrial flange with bolt holes and a machined cylindrical body,0.951315,4.77089,2,True
+layer3,150,3,"A round, analog dial instrument with a white face, black numerals, and a central needle, framed by a metallic bezel",0.996413,4.93311,3,True
+layer3,150,4,"A close-up view of a circular speaker driver featuring a textured cone, central dust cap, and surrounding frame",0.996222,4.87546,4,True
+layer3,151,0,"A tightly cropped close-up of a repeating pattern of curved, overlapping roof tiles in warm terracotta tones",0.99842,5.90273,0,True
+layer3,151,1,"a thick, twisted rope with a braided texture, shown in close-up against a solid background",0.935411,3.09771,1,True
+layer3,151,2,A tightly cropped close-up of a single type of dried grain or seed filling the entire frame,0.965047,7.67093,2,True
+layer3,151,3,"A silhouetted, leafless tree with intricate, sprawling branches set against a bright sky, often captured from a low angle looking upward",0.999329,5.97545,3,True
+layer3,151,4,"A stained-glass window panel depicting religious figures in robes, framed by lead cames and set within a stone archway",0.995041,4.65807,4,True
+layer3,154,0,"A vertical wooden flute with a smooth, light-brown finish, positioned upright against a neutral background",0.883657,1.44725,0,True
+layer3,154,1,"a colorful geometric textile pattern featuring repeating shapes like diamonds, hexagons, and stars in vibrant reds, blues, and purples, filling the frame with a flat, two-dimensional perspective",0.737623,1.35409,1,True
+layer3,154,2,"A white-framed, multi-pane French door with a grid pattern, often featuring a central handle and set within a residential exterior",0.998831,5.29099,2,True
+layer3,154,3,"A tall wooden wardrobe with two doors, simple rectangular panels, and small metal handles, framed as a full object",0.996786,4.63279,3,True
+layer3,154,4,a white wooden lattice trellis with vertical and horizontal slats supporting climbing green vines against a brown wall,0.973305,3.11357,4,True
+layer3,166,0,"A tightly cropped, top-down view of a dense pile of small, round, smooth-skinned fruits or legumes filling the entire frame",0.999925,11.6924,0,True
+layer3,166,1,"A microscopic close-up of spherical or chain-like bacterial cells, appearing golden-yellow or purple, set against a dark green or blue background",0.494662,0.147239,1,False
+layer3,166,2,"A tightly cropped close-up of small, dry, round or oval legumes and grains filling the entire frame",0.999963,12.125,0,True
+layer3,166,3,"A tightly cropped close-up of a dense pile of small, dry, oval-shaped grains in shades of beige, tan, and brown",0.999968,12.2801,0,True
+layer3,166,4,"A tightly cropped, full-frame close-up of a repeating geometric pattern composed of tessellated shapes like triangles, hexagons, or grids",0.978988,5.42252,2,True
+layer3,173,0,a tightly cropped close-up of a metallic mesh screen with repeating geometric perforations filling the frame,0.688987,1.92264,0,True
+layer3,173,1,"A tightly cropped, repeating pattern of small, golden, cone-shaped objects filling the frame",0.966316,4.35472,1,True
+layer3,173,2,A tightly cropped close-up of a cluster of yellow corn cobs with white kernels hanging vertically,0.991447,3.55646,2,True
+layer3,173,3,A set of fine-tipped paintbrushes with black handles and gold ferrules arranged diagonally on a white surface,0.777208,1.80464,3,True
+layer3,173,4,"a white-hulled sailboat with tall canvas sails and a wooden deck, framed as a full object seen at a distance on the water",0.48347,-0.091323,4,False
+layer3,178,0,"A green circuit board populated with black memory chips and a gold connector edge, viewed at a sharp diagonal angle",0.526595,1.30169,0,True
+layer3,178,1,"a long, cylindrical metal object with repeating circular segments and a ribbed texture, viewed from a high angle",0.593011,1.54572,1,True
+layer3,178,2,"A wooden xylophone with white and black keys, metal tines, and yellow mallets resting on a white background",0.679503,1.91049,2,True
+layer3,178,3,"A cylindrical object with a textured grip, often blue or black, featuring a lens or light source at one end",0.540645,1.38612,3,True
+layer3,178,4,a green fern frond with a central stem and serrated leaflets filling the frame,0.511556,0.0745686,4,True
+layer3,179,0,a metallic solar water heater with parallel glass tubes and a cylindrical tank mounted on a tiled floor,0.72444,0.771016,0,True
+layer3,179,1,"A rectangular electronic device with a glossy finish, a small screen, and a compact, boxy shape",0.909241,1.67544,1,True
+layer3,179,2,a white-framed window with a blue screen and a mesh insert set against a blue wall,0.938941,1.85729,2,True
+layer3,179,3,a white three-bladed wind turbine mounted on a tall cylindrical tower against a clear blue sky,0.988997,2.93174,3,True
+layer3,179,4,"a black, rectangular, hard-shell case with a smooth, matte finish and rounded corners, shown in a three-quarter view against a white background",0.827419,1.16059,4,True
+layer3,183,0,"a circular analog gauge with a black face, white numerals, and a colored needle indicating a measurement",0.963172,2.89805,0,True
+layer3,183,1,a circular cosmetic powder pan with a matte finish and white text embossed on the surface,0.86351,1.2782,1,True
+layer3,183,2,"A circular dial instrument with a central needle, concentric measurement scales, and a metallic or wooden casing",0.972357,2.84432,0,True
+layer3,183,3,"A golden-brown loaf of sliced bread with a soft, porous crumb and a shiny, crusty exterior",0.794417,1.13285,2,True
+layer3,183,4,"A close-up portrait of a dog's face, featuring a large nose, expressive eyes, and a visible tongue, filling the frame",0.993219,4.54301,3,True
+layer3,188,0,A repeating pattern of stylized floral and geometric motifs printed on a flat textile surface,0.954383,2.86773,0,True
+layer3,188,1,"A microscopic view of a blood smear featuring numerous red blood cells and a central, irregularly shaped purple leukocyte",0.969325,2.89348,1,True
+layer3,188,2,a yellow perforated metal sheet with circular holes and a textured surface,0.946997,2.78771,2,True
+layer3,188,3,a cylindrical beverage or food container with a printed paper label featuring bold typography and brand logos,0.711063,0.433182,3,True
+layer3,188,4,a light-wood chest of drawers with dark metal handles and a full front view,0.949815,2.2201,4,True
+layer3,189,0,"a weathered, thick rope coiled around a rusty metal winch drum",0.529572,0.0160638,0,True
+layer3,189,1,"A green, unripe banana bunch hanging vertically from a tree, filling the frame with tightly packed fruit",0.92307,1.8856,1,True
+layer3,189,2,"a large wooden beam with visible grain and knots, framed against a bright blue sky with scattered clouds",0.751192,0.920631,2,True
+layer3,189,3,"A small, grey-and-white bird with a black cap perched on a bare, textured tree branch against a blurred background",0.773363,0.908272,3,True
+layer3,189,4,a tightly cropped close-up of a dense cluster of colorful flowers filling the frame,0.999023,5.60987,4,True
+layer3,194,0,"A circular, textured object with a central hole and surrounding radial patterns, framed as a close-up filling the view",0.576633,0.0915907,0,True
+layer3,194,1,"A chunky stew of meat, potatoes, and vegetables simmering in a thick, savory sauce within a white bowl",0.735419,0.996382,1,True
+layer3,194,2,"A close-up, tightly cropped view of a textured, golden-brown baked good studded with dark, shriveled dried fruit pieces",0.828563,1.16368,2,True
+layer3,194,3,"A tightly cropped, high-angle close-up of a dense pile of small, spherical, glossy objects in bright primary and secondary colors",0.739257,1.65945,3,True
+layer3,194,4,a close-up of chopped green vegetables and white chunks mixed together in a dish,0.918698,2.21675,4,True
+layer3,195,0,"A tightly cropped close-up of glossy, deep-red cherries with green stems filling the frame",0.994982,8.20699,0,True
+layer3,195,1,"A glossy, bean-shaped jelly candy in a single vibrant color, tightly cropped to fill the frame",0.951814,4.83929,1,True
+layer3,195,2,"A tightly cropped close-up of a smooth, glossy, round tomato with a vibrant red skin and a green calyx",0.890561,1.39232,0,True
+layer3,195,3,a glossy red fruit with smooth skin and a shiny surface filling the frame,0.826613,0.918607,0,True
+layer3,195,4,"A tightly cropped close-up of small, round, glossy berries in shades of deep red, purple, and green",0.999378,10.0414,0,True
+layer3,206,0,a rusted metal grate with a grid of square holes and a heavy padlock securing the bars,0.993865,4.00107,0,True
+layer3,206,1,a black plastic calculator with a green digital display and white numeric buttons,0.948668,2.54367,1,True
+layer3,206,2,"a circular, biconcave red blood cell viewed under a microscope with a pale, granular background",0.231077,-0.830191,2,False
+layer3,206,3,"a black metal rack-mounted audio mixing console with rows of silver knobs, red and blue buttons, and XLR input jacks",0.628604,0.495891,3,True
+layer3,206,4,"a colorful, glossy casino game board featuring red and green felt, white numbers, and gold coin chips",0.979719,2.79618,4,True
+layer3,207,0,"A conical glass vessel with a wide base and narrow neck, often containing colored liquid, framed as a laboratory tool",0.993003,3.90471,0,True
+layer3,207,1,"a tightly cropped, top-down view of a flat surface composed of repeating rectangular slats or blocks",0.877614,1.58645,1,True
+layer3,207,2,"a brown glass beer bottle with a printed label, standing upright on a reflective surface",0.975492,2.54117,2,True
+layer3,207,3,a dark glass bottle with a gold foil neck and a printed paper label,0.873966,1.34524,2,True
+layer3,207,4,"a pleated skirt with a tartan plaid pattern featuring intersecting green, red, and yellow stripes on a dark background",0.999983,9.85883,3,True
+layer3,221,0,"a translucent red blood cell with a biconcave disc shape and smooth, glossy surface",0.940035,2.60435,0,True
+layer3,221,1,"A glossy, smooth-skinned bell pepper with a vibrant red or green hue and a thick, curved green stem, framed in a tight close-up",0.846133,1.32029,1,True
+layer3,221,2,"a tightly cropped close-up of glossy, round red berries filling the frame",0.937765,2.34428,2,True
+layer3,221,3,"A tightly cropped, high-angle close-up of a cluster of bright red radishes with green leafy tops",0.942258,2.60953,2,True
+layer3,221,4,A polished metal bearing with a central hole and a row of rolling elements inside a circular housing,0.972305,3.4733,3,True
+layer3,228,0,"A round, textured, brownish sphere with a matte finish, tightly cropped in a close-up view",0.449591,-0.244942,0,False
+layer3,228,1,"a colorful assortment of fresh produce including tomatoes, grapes, and citrus fruits displayed in baskets and bins at a market",0.576022,0.134644,1,True
+layer3,228,2,"A tightly cropped close-up of a single, smooth, light-brown almond with a pointed tip and textured surface filling the frame",0.139293,-1.09389,0,False
+layer3,228,3,"A tightly cropped close-up of dry legumes, featuring smooth, oval shapes in off-white, red, green, and speckled patterns",0.999541,5.5231,2,True
+layer3,228,4,"A tightly cropped, high-angle close-up of a dense pile of bright red radishes with attached green leaves and thin white root hairs",0.999102,6.07665,3,True
+layer3,236,0,"A tightly cropped close-up of a plant's surface, featuring a dense texture of green, fuzzy, or spiky elements filling the frame",0.678861,0.763877,0,True
+layer3,236,1,A tightly cropped close-up of a hexagonal honeycomb structure with golden-brown wax cells and bright specular highlights,0.992221,5.09474,1,True
+layer3,236,2,"A microscopic bacterium with a rod-shaped, textured surface, often appearing in clusters or chains under magnification",0.977691,4.3493,2,True
+layer3,236,3,a yellow metal playground structure with horizontal bars and green posts,0.852577,1.47779,3,True
+layer3,236,4,"A small, speckled bird perched on a branch, framed against a bright sky or foliage",0.894525,1.77686,4,True
+layer3,237,0,"a metallic door lock mechanism with a brass bolt and a separate strike plate, accompanied by two brass keys",0.967358,2.56532,0,True
+layer3,237,1,"a black polymer rifle with a wooden handguard and curved magazine, shown in profile against a white background",0.989773,3.07107,1,True
+layer3,237,2,a multi-colored geometric diagram illustrating the intersection of three distinct sets or categories,0.985413,3.99346,2,True
+layer3,237,3,a black and silver handheld electronic device with a digital display and control buttons,0.963585,2.94711,3,True
+layer3,237,4,a black rectangular electronic device with a front panel of buttons and indicator lights,0.97661,2.75475,3,True
+layer3,240,0,a row of hardcover books with colorful spines and titles standing upright on a wooden shelf,0.992531,3.73737,0,True
+layer3,240,1,"A circular analog instrument with a glass face, metal casing, and a central needle pointing to a graduated scale",0.998545,4.81194,1,True
+layer3,240,2,"A wooden barrel with metal hoops and a flat top, viewed from a high angle looking down",0.982377,3.31064,2,True
+layer3,240,3,"A large, light-colored wooden beam with visible grain and knots, framed as a structural element against a blue sky",0.988933,3.379,3,True
+layer3,240,4,"a wooden sauna bucket with a smooth, light-brown finish sitting on a matching wooden bench",0.999855,5.51816,4,True
+layer3,243,0,"A yellow pear with a smooth, speckled skin texture, shown in a full-body shot against a white background",0.988275,3.19569,0,True
+layer3,243,1,"a round analog clock face with black hands and numerals, framed by a decorative border or bezel",0.96602,2.3499,1,True
+layer3,243,2,a yellow and black fishing fly with a silver tinsel body and a dark hook,0.490937,-0.12677,2,False
+layer3,243,3,"A long-sleeved, full-body garment featuring a colorful, cartoonish pattern of animals and objects on a light background",0.977431,2.76443,3,True
+layer3,243,4,"A metallic surgical instrument with a long, slender shaft and a specialized, pointed working tip",0.425032,-0.277003,4,False
+layer3,247,0,"a glass bottle with a printed label, arranged in neat rows on a wooden shelf",0.901679,2.23637,0,True
+layer3,247,1,"A black plastic audio cassette with a white label and two circular spools, framed as a close-up",0.859377,1.43123,1,True
+layer3,247,2,a multi-story building with a repetitive grid of rectangular windows and balconies,0.581903,1.01891,2,True
+layer3,247,3,"a tightly packed row of hardcover books with spines facing outward, filling the horizontal space of a wooden shelf",0.923488,3.34869,3,True
+layer3,247,4,"a vintage electronic device with a dark chassis, analog dials, and a digital display showing time or frequency",0.95259,2.72015,4,True
+layer3,253,0,a white daisy with a yellow center and green leaves filling the frame,0.377641,-0.221391,0,False
+layer3,253,1,a white cotton fabric featuring colorful embroidered cartoon characters and simple geometric patterns,0.993489,5.39826,1,True
+layer3,253,2,"A multi-strand necklace featuring green cords, small colorful beads, and a central circular pendant, displayed against a white background",0.988301,3.52999,2,True
+layer3,253,3,"A red, white, and blue promotional bottle opener with a tassel attached to the handle",0.828826,0.985616,3,True
+layer3,253,4,"A white ceramic plate with a central floral bouquet and a blue rim, viewed from directly above",0.994765,3.84646,4,True
+layer3,254,0,a red-and-white gingham fabric pattern filling the frame with a tightly cropped close-up view,0.917855,2.82696,0,True
+layer3,254,1,A white pelican with a large yellow bill and orange feet flying low over blue water,0.870893,1.36055,1,True
+layer3,254,2,"A woman wearing a high-necked knit sweater or turtleneck, often with long hair, framed in a medium close-up shot",0.947181,2.06502,2,True
+layer3,254,3,"A long-haired Yorkshire Terrier with tan and black fur, shown in a close-up profile view against a green grassy background",0.988612,2.82219,3,True
+layer3,254,4,"A green leafy vegetable head with broad, crinkled leaves and visible veins, often shown in a close-up or held by a person",0.537102,0.0655152,4,True
+layer3,255,0,"A fluffy white dog with a gentle expression, often seen interacting with puppies or resting on soft surfaces",0.985169,3.19284,0,True
+layer3,255,1,"A tightly cropped close-up of a small, round, wrinkled bulb with a papery, reddish-brown skin texture filling the frame",0.424804,-0.3379,1,False
+layer3,255,2,a tightly cropped close-up of a single citrus fruit filling the frame with textured skin and warm tones,0.327891,-0.531436,1,False
+layer3,255,3,"A pile of rough-skinned, brownish tubers and nuts filling the frame in a tightly cropped close-up",0.999851,7.58443,2,True
+layer3,255,4,"A golden-brown, round baked good with a speckled surface, resting on a wire cooling rack",0.339347,-0.526837,3,False

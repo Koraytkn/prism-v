@@ -1,0 +1,251 @@
+layer,neuron,cluster,description,auroc,mad,concept_group,supported
+layer4,6,0,"A polished brass or gold-toned metal hardware component, such as a latch or hinge, featuring a smooth, reflective surface and a classic, curved lever handle",0.975382,3.21668,0,True
+layer4,6,1,"A polished brass euphonium with three piston valves and a curved leadpipe, shown in a tightly cropped close-up",0.998963,6.91591,1,True
+layer4,6,2,a polished brass saxophone bell with intricate keywork and a curved neck against a dark background,0.997466,5.70135,1,True
+layer4,6,3,a polished brass trumpet held by a musician in a focused performance pose,0.998113,6.17388,2,True
+layer4,6,4,"A gold-plated religious artifact with intricate filigree, gemstones, and a polished metallic finish, often featuring a cross or monstrance shape",0.981161,3.21693,3,True
+layer4,25,0,A light-furred greyhound with a red collar sprinting full-tilt across a green grassy field,0.998085,5.61658,0,True
+layer4,25,1,"A metallic padlock with a silver shackle and a blue base featuring the white ""Master"" brand logo",0.999623,6.8284,1,True
+layer4,25,2,"A large, ornate pipe organ with polished metal pipes and gilded wooden casework, framed as a full architectural feature",0.983868,3.78473,2,True
+layer4,25,3,"A translucent plastic steam iron with a white base, colored handle, and visible water tank, framed in a three-quarter view against a white background",0.955677,2.77378,3,True
+layer4,25,4,"A black leather handbag with a textured surface, silver hardware, and dual top handles",0.986595,3.60852,4,True
+layer4,27,0,"A team of husky dogs running in a line through a snowy forest, pulling a sled with a musher",0.999045,6.5479,0,True
+layer4,27,1,"a skier in a blue and black jacket with white stripes, black pants, and a helmet, holding ski poles while descending a snowy slope",0.996845,5.43097,1,True
+layer4,27,2,a person in winter clothing sitting on a plastic sled sliding down a snowy hill,0.997971,5.99475,2,True
+layer4,27,3,"A snow-covered mountain peak with jagged rock faces and deep crevasses, framed against a blue sky or low-hanging clouds",0.978437,3.24039,3,True
+layer4,27,4,A person clad in winter gear operating a snowmobile across a snow-covered field under a clear blue sky,0.994285,4.78673,2,True
+layer4,30,0,"a white cue ball with a red stripe, positioned on a green felt pool table, framed by a player's hand and cue stick",0.998566,5.77577,0,True
+layer4,30,1,"A vintage tram with a rounded front, large windows, and a mix of red, yellow, and white paint, framed in a medium shot on city streets",0.996002,4.78733,1,True
+layer4,30,2,"A glass hourglass with a wooden stand, containing white sand, viewed from a slightly elevated angle",0.999827,8.57896,2,True
+layer4,30,3,a stainless steel vending machine with glass doors and a digital keypad interface,0.978067,3.17727,3,True
+layer4,30,4,a white plastic portable media player with a circular click wheel and a small rectangular screen,0.962642,3.56921,4,True
+layer4,32,0,"a low-slung, wide-body sports car with a long hood, short rear deck, and exposed racing wheels",0.994859,4.52178,0,True
+layer4,32,1,"A sleek, grey shark with a pointed snout and prominent dorsal fin swimming horizontally through deep blue water",0.987853,3.68742,1,True
+layer4,32,2,A full bed set featuring a white duvet cover with a repeating red poppy floral pattern and matching pillows,0.895705,2.18339,2,True
+layer4,32,3,"a low-slung, wide-body modified sports sedan with aggressive aerodynamic kits, racing decals, and lowered suspension",0.969855,3.03708,0,True
+layer4,32,4,"a low-slung, open-cockpit racing prototype with exposed wheels, aerodynamic bodywork, and prominent sponsor decals on a racetrack",0.993066,5.0519,0,True
+layer4,44,0,a black and white camouflage patterned glove with textured grip pads and a blue background,0.909215,4.11371,0,True
+layer4,44,1,A pair of brown leather cowboy boots with intricate tan stitching and pointed toes standing on grass,0.998159,6.11642,1,True
+layer4,44,2,"a black plastic tube with a white label featuring the word ""BLACK"" in bold letters",0.842917,3.05133,2,True
+layer4,44,3,"A clear glass tumbler with a textured, bubble-patterned surface and a thick base, filled with a bright blue liquid",0.927458,2.56949,3,True
+layer4,44,4,"A wooden wind instrument with silver keys and a curved metal mouthpiece, shown in a vertical close-up",0.844374,2.03637,4,True
+layer4,46,0,a circular metal fan grille with a central hub and protective wire mesh,0.996877,5.64134,0,True
+layer4,46,1,"a small, furry opossum with a pink nose and white face pressed against the wire mesh of a metal cage",0.986468,3.91334,1,True
+layer4,46,2,a blue photovoltaic solar panel with a white aluminum frame and a grid of dark cells,0.983941,3.56231,2,True
+layer4,46,3,a close-up view of a wooden acoustic guitar neck with metal frets and strings,0.985849,4.77144,3,True
+layer4,46,4,a silver chain-link fence with diamond-shaped wire mesh framing a background scene,0.998919,7.97655,4,True
+layer4,71,0,a white plastic supplement bottle with a printed label and a white screw-top cap,0.997962,5.74484,0,True
+layer4,71,1,a brightly colored aluminum beverage can with a printed label featuring brand logos and product names,0.993011,4.85954,1,True
+layer4,71,2,a glass beverage bottle with a printed paper label featuring text and graphics,0.990451,4.17454,1,True
+layer4,71,3,a glass jar or bottle containing a condiment or sauce with a paper label featuring text and illustrations,0.998169,6.48438,1,True
+layer4,71,4,a white wine bottle with a cream-colored label featuring elegant serif typography and a vintage crest,0.983924,3.65761,0,True
+layer4,80,0,"A glossy, dark-brown chestnut with a smooth, rounded shape and a lighter, rough-textured scar at the base, framed in a tight close-up",0.987569,4.14535,0,True
+layer4,80,1,"a glossy red apple with water droplets on its skin, framed in a tight close-up",0.969961,2.75195,1,True
+layer4,80,2,"A tightly cropped close-up of a glossy, deep-red, oval-shaped fruit with a smooth, taut skin and a small, pale stem scar",0.986663,3.96193,1,True
+layer4,80,3,"A tightly cropped close-up of a glossy, deep-red cherry covered in water droplets, filling the frame",0.989339,3.82498,1,True
+layer4,80,4,"A pile of small, round, reddish-brown shallots with papery skins and dried root ends, filling the frame in a tightly cropped close-up",0.995245,4.73492,2,True
+layer4,81,0,"a metallic hand plane with a wooden handle and a silver blade, shown in a close-up view",0.940635,2.3724,0,True
+layer4,81,1,"A black rubber caster wheel with a metal stem and swivel base, shown in various angles and disassembled states",0.982967,3.64491,1,True
+layer4,81,2,a red and black gas-powered walk-behind lawn mower with a black handlebar and four wheels,0.99355,4.75017,2,True
+layer4,81,3,"A pair of brown leather tassel loafers with a smooth finish and a low heel, framed in a tight close-up",0.992163,4.19248,3,True
+layer4,81,4,a black plastic handheld device with a digital display resting in a matching charging cradle,0.990735,4.07449,4,True
+layer4,89,0,"A tall, slender-necked bottle with a bulbous base, often made of glass or ceramic, shown in a tight, vertical close-up",0.944781,2.50613,0,True
+layer4,89,1,a colorful fabric tote bag with patchwork patterns and fabric handles hanging against a plain wall,0.997507,5.07902,1,True
+layer4,89,2,"a white ceramic dinner plate with a simple rim, placed on a tablecloth or placemat, often accompanied by silverware and glasses",0.203865,-0.782428,2,False
+layer4,89,3,"A structured handbag with dual top handles, a rounded or dome-shaped body, and visible hardware accents like buckles or clasps",0.956781,3.60327,3,True
+layer4,89,4,a red or silver metal combination padlock with a shackle and three rotating number dials,0.998598,5.33812,4,True
+layer4,94,0,"A front-facing wooden violin with four strings, black scroll, and f-holes, framed in a tight close-up",0.972235,5.20974,0,True
+layer4,94,1,"a tall wooden grandfather clock with a white dial, Roman numerals, and a swinging pendulum visible through a glass door",0.998913,6.21494,1,True
+layer4,94,2,"A long-sleeved garment with a vertical row of fasteners down the center front, framed as a full-length or mid-torso shot",0.94941,2.43251,2,True
+layer4,94,3,"a rusted metal latch or handle mounted on weathered, peeling blue or brown wooden doors",0.992227,4.52253,3,True
+layer4,94,4,"a vertically oriented, rough-textured tree trunk with deep fissures and peeling grey bark filling the frame",0.994917,4.81097,4,True
+layer4,95,0,"A sleeping infant wearing a white lace bonnet, framed in a tight close-up focusing on the face",0.998593,6.86092,0,True
+layer4,95,1,"A silver-tone chronograph wristwatch with a black dial, subdials, and a tachymeter bezel",0.991029,4.19444,1,True
+layer4,95,2,"A sleeping newborn baby in a white onesie, lying on its back inside a white bassinet with arms raised",0.999747,8.68997,0,True
+layer4,95,3,"A black plastic baseplate compass with a white dial, green directional markings, and a hinged sighting mirror",0.997924,5.96932,2,True
+layer4,95,4,"A white, long-sleeved, belted bathrobe with a textured terry cloth surface and a front pocket",0.977497,3.27116,3,True
+layer4,99,0,"A black lace bra with thin straps and a central clasp, worn by a woman in a close-up shot",0.993251,6.4177,0,True
+layer4,99,1,a black plastic eyewear frame with dark gradient lenses and a curved bridge,0.961236,3.32333,1,True
+layer4,99,2,"A weathered terracotta roof tile with a wavy profile, arranged in overlapping rows to form a textured surface",0.958305,4.09833,2,True
+layer4,99,3,"A black and white soccer ball with pentagonal and hexagonal panels, framed as a close-up",0.998475,6.09621,3,True
+layer4,99,4,"A dark metallic sprocket with a central hexagonal bore and a series of sharp, triangular teeth around its perimeter",0.965895,3.82634,4,True
+layer4,103,0,"A white ceramic coffee cup filled with dark liquid, resting on a matching saucer atop a wooden table",0.999189,6.04616,0,True
+layer4,103,1,"a white ceramic plate holding a fried egg, a sausage patty, and a scoop of rice, viewed from a high angle",0.993703,4.63553,1,True
+layer4,103,2,"a patterned paper envelope with a flap, featuring stripes or polka dots, resting on a solid-colored surface",0.838641,1.61074,2,True
+layer4,103,3,"a white ceramic bowl filled with a colorful stir-fry of vegetables and meat, viewed from a high angle",0.981036,3.34722,3,True
+layer4,103,4,a golden-brown breaded cutlet served on a white plate with a side of green vegetables and a creamy sauce,0.99439,4.54999,4,True
+layer4,104,0,a translucent plastic pen with an orange grip and a clear barrel revealing internal ink cartridges,0.988471,4.12621,0,True
+layer4,104,1,"a black clarinet with silver keys and a curved metal bell, shown in a vertical orientation against a plain background",0.991753,4.62074,1,True
+layer4,104,2,"A slender, dark missile ascending vertically against a pale sky, leaving a thick, billowing trail of white and yellowish exhaust smoke",0.997351,5.17612,2,True
+layer4,104,3,"A grey military jet fighter with afterburners glowing orange, captured from a low angle against a pale sky",0.98707,3.60764,3,True
+layer4,104,4,"A silver metal letter opener with a red plastic handle, shown horizontally against a plain background",0.994354,4.85901,4,True
+layer4,114,0,"A large, silvery fish with a dark dorsal stripe, held horizontally by a person in a casual t-shirt and cap",0.859919,1.24431,0,True
+layer4,114,1,A man in a barber's chair receiving a haircut with scissors and a cape draped over his shoulders,0.950888,2.79203,1,True
+layer4,114,2,A muscular male athlete in a red or blue uniform performing a dynamic acrobatic flip or punch in a brightly lit arena,0.932616,2.36219,2,True
+layer4,114,3,a white medical uniform worn by a healthcare professional attending to a patient in a clinical setting,0.965447,2.94287,3,True
+layer4,114,4,"A muscular, shirtless man performing a bench press with a barbell in a gym setting",0.996023,5.47143,4,True
+layer4,127,0,"A dome-shaped camping tent with a blue rainfly and mesh windows, set up on a grassy or dirt ground",0.976974,3.29874,0,True
+layer4,127,1,"A dark-shelled turtle with yellow stripes on its head and legs, resting on a wooden surface or in grass",0.992596,3.99276,1,True
+layer4,127,2,"A scruffy, wire-haired terrier with a brindle and tan coat, dark eyes, and a black muzzle, often wearing a collar",0.97284,3.1463,2,True
+layer4,127,3,"A short-haired, brown dog with floppy ears and a gentle expression, often seen in close-up or full-body shots",0.992425,4.26658,2,True
+layer4,127,4,"A round, ribbed, dark green winter squash with a textured, light-colored stem and a bumpy surface",0.910145,1.65331,3,True
+layer4,142,0,a light-wood rectangular brush with stiff bristles seen in a full object view,0.8356,1.00785,0,True
+layer4,142,1,"A beige or tan upholstered sofa with a rectangular backrest, visible seat cushions, and dark block feet, often shown in a full frontal or three-quarter view",0.963288,4.02304,1,True
+layer4,142,2,"a massive blue-hulled container ship loaded with colorful shipping containers, viewed from a distance across the water",0.985525,3.55217,2,True
+layer4,142,3,"A small, spotted lizard with a blue-green body and yellow spots perched on a rough, tan rock",0.923773,2.05398,3,True
+layer4,142,4,"A dark-feathered grouse with a red facial wattle, standing in a grassy field",0.960435,2.69903,4,True
+layer4,159,0,"A large goose with a black head, white cheek patch, and grey-brown body standing on green grass",0.989515,3.83854,0,True
+layer4,159,1,A black-and-white penguin with a yellow-orange ear patch standing upright on a beach,0.963743,2.53071,1,True
+layer4,159,2,"A white or black poodle with a curly coat, shown in a full-body or close-up shot, often sitting or standing",0.997355,5.56006,2,True
+layer4,159,3,A woolly sheep with a black face and legs standing in a snowy field near a stone building,0.995211,4.66872,3,True
+layer4,159,4,"A grey-furred marsupial with large rounded ears and a black nose, often seen in a close-up profile or sitting on a branch",0.806414,1.03446,4,True
+layer4,163,0,"A cluster of round, smooth-skinned fruits in shades of yellow, green, and red, tightly packed together on a branch",0.647782,0.0253336,0,True
+layer4,163,1,A smiling man in outdoor gear holding a large silver fish horizontally in front of his chest against a water background,0.858027,0.823755,1,True
+layer4,163,2,"A muscular man in a white t-shirt and dark shorts performing a physical activity, framed from the waist up",0.525767,-0.229171,2,True
+layer4,163,3,"A bright yellow flower with a central disk and radiating petals, often framed as a close-up against a blurred green background",0.890749,1.05773,3,True
+layer4,163,4,A group of uniformed nurses in white standing in a row holding red certificates against a red background,0.877421,1.18227,4,True
+layer4,166,0,a person in winter clothing sliding down a snowy hill on a plastic sled,0.996556,6.08965,0,True
+layer4,166,1,a hockey player in a white jersey with black and yellow stripes skating forward with a stick,0.99601,5.82554,1,True
+layer4,166,2,a team of huskies with thick fur and erect ears pulling a sled through deep snow,0.993262,4.63732,2,True
+layer4,166,3,a skier in a red jacket and black pants carving down a snowy slope with poles,0.999572,9.51267,3,True
+layer4,166,4,a person wearing winter clothing and snowshoes standing in a snowy forest,0.996716,6.08001,4,True
+layer4,196,0,"A full-body suit of polished steel plate armor with articulated joints and a helmet, framed as a vertical full-length shot",0.960307,2.40911,0,True
+layer4,196,1,"A buttoned-up garment with a collar, featuring pockets and a structured silhouette, framed as a full-body or torso shot",0.946057,2.74994,1,True
+layer4,196,2,"A polished steel breastplate with embossed decorative patterns and riveted edges, framed as a full torso view",0.999216,7.29607,0,True
+layer4,196,3,"A polished steel medieval helmet with riveted plates, a rounded skull, and a hinged visor, shown in a close-up profile view",0.993451,4.55945,2,True
+layer4,196,4,"A large, dark-shelled tortoise with a patterned carapace and scaly legs, often seen in close-up or full-body shots on natural ground",0.982935,3.39845,3,True
+layer4,203,0,a metal lattice tower structure with diagonal cross-bracing and vertical supports against a clear blue sky,0.966403,3.06687,0,True
+layer4,203,1,"A small, plump bird with a grey head, white underbelly, and brownish wings perched on a thin, vertical branch",0.971245,2.9039,1,True
+layer4,203,2,"a full-profile view of a mountain bike with knobby tires, a front suspension fork, and a visible drivetrain, framed against a plain background",0.990425,4.43123,2,True
+layer4,203,3,"a metallic screw with a hexagonal head and a sharp, threaded shaft",0.939931,2.94715,3,True
+layer4,203,4,"A small bird with a black cap and white cheeks perched on a branch, framed in a medium shot against a blurred background",0.984869,3.546,1,True
+layer4,220,0,"A sleeping Saint Bernard dog with a white muzzle and brown patches, resting its head on a soft surface",0.975937,3.21776,0,True
+layer4,220,1,"a massive white cruise ship with a red hull and a distinctive funnel, seen from a side profile at a distance",0.996353,5.25996,1,True
+layer4,220,2,"A sliced loaf of bread with a golden-brown crust and an airy, porous interior crumb",0.964946,3.884,2,True
+layer4,220,3,"A white ceramic teapot with a scalloped body, a domed lid, and a curved spout, resting on an ornate, open-work pedestal base",0.882532,1.40521,3,True
+layer4,220,4,"A white-capped mushroom with a brown gilled underside, growing in grass and soil, captured in a medium close-up shot",0.986939,3.67132,4,True
+layer4,223,0,"a long passenger train with a locomotive at the front, featuring a mix of blue, yellow, and silver carriages, seen from a side angle on a gravel track",0.978922,3.48937,0,True
+layer4,223,1,"A ribbed, flexible conduit tube, typically white or black, shown in a tightly cropped close-up that fills the frame",0.791397,1.98433,1,True
+layer4,223,2,"A dark, segmented isopod with a glossy exoskeleton, positioned in a tight close-up that fills the frame",0.965557,3.58791,2,True
+layer4,223,3,"a wooden baby crib with vertical slats and a mattress, often containing stuffed animals or bedding",0.989945,5.1288,3,True
+layer4,223,4,"a wooden bed frame with vertical slats and turned posts, shown in full view with white linens",0.977049,3.4874,3,True
+layer4,225,0,"A close-up of a tabby cat's face with green eyes and a pink nose, filling the frame",0.998921,6.05054,0,True
+layer4,225,1,"A large, grey rhinoceros with a prominent horn, textured wrinkled skin, and small ears, framed in a close-up profile or frontal view",0.992387,4.04725,1,True
+layer4,225,2,A black rectangular speaker cabinet with a central circular woofer and a smaller tweeter mounted above it,0.997069,4.73549,2,True
+layer4,225,3,"A close-up of a fresh fish head with a large eye, visible gills, and a slightly open mouth, resting on ice or water",0.995382,4.68892,3,True
+layer4,225,4,"A metallic cylindrical mechanical component with a hollow bore, often showing signs of wear or grease, framed as a close-up",0.919837,2.67511,4,True
+layer4,228,0,"A sleeping dog lying on its side with paws extended, often resting on a soft surface like a carpet or blanket",0.695845,0.437835,0,True
+layer4,228,1,"A small, brown, crustacean with a hard shell and multiple legs, often seen on concrete or sand",0.86401,1.21257,1,True
+layer4,228,2,"a green, leafy plant filling the frame with a tightly cropped close-up view",0.139958,-0.889422,2,False
+layer4,228,3,"A patch of green grass with a small, round, red ball resting on its surface",0.994941,4.58221,3,True
+layer4,228,4,"A small, fluffy guinea pig with black and white fur resting on a blue textured surface",0.899612,1.53655,4,True
+layer4,233,0,"a glossy red mushroom with white spots, tightly cropped in a close-up view",0.859777,1.22841,0,True
+layer4,233,1,"a tightly cropped close-up of a single, textured, orange citrus fruit filling the frame",0.979879,3.27415,1,True
+layer4,233,2,"a tightly cropped close-up of a single, round, beige legume filling the frame",0.761527,1.85448,1,True
+layer4,233,3,"A colorful, segmented candy corn with a white tip, yellow middle, and orange base, shown in a pile or spilling from a bag",0.992459,4.27114,2,True
+layer4,233,4,"A dimpled sphere with a smooth, glossy surface, appearing in vibrant pastel colors or metallic silver, often shown in a tight close-up",0.979528,5.2327,3,True
+layer4,238,0,"A tightly cropped close-up of a brightly colored plastic paperclip with a glossy finish and a curved, hook-like shape",0.897115,1.94241,0,True
+layer4,238,1,"a metallic mechanical component with bolts and shafts, shown in a tightly cropped close-up",0.978583,4.02167,1,True
+layer4,238,2,"a polished wooden string instrument with a curved body, f-holes, and a bow resting across its strings",0.919811,2.0222,2,True
+layer4,238,3,"A polished brass trumpet bell or valve section, often shown in a tight close-up that highlights the metallic sheen and curved tubing",0.986218,4.71637,1,True
+layer4,238,4,"A close-up of a brass musical instrument component, featuring a polished, reflective surface with visible mechanical linkages and a circular tone hole",0.997053,5.55901,1,True
+layer4,250,0,"A massive, textured tree trunk viewed from a low angle, filling the frame with rough bark and spreading branches against a sky",0.944873,2.15942,0,True
+layer4,250,1,"A powerful waterfall cascading down a steep, rocky gorge surrounded by lush green vegetation",0.985565,3.89896,1,True
+layer4,250,2,"A weathered stone wall constructed from irregular, rough-hewn blocks of grey and tan rock, often capped with a row of larger, flat stones",0.881725,1.18193,2,True
+layer4,250,3,"a rugged, stratified mountain peak with sharp ridges and steep, rocky faces rising above a valley floor",0.987055,4.05836,3,True
+layer4,250,4,"A winding, rocky stream flowing through a dense, green forest with moss-covered stones and dappled sunlight",0.993689,4.7024,1,True
+layer4,270,0,"A white-petaled daisy with a yellow center, often shown in a close-up view against a blurred background",0.993659,4.44366,0,True
+layer4,270,1,"A white flower with a yellow center, featuring delicate petals and a prominent stamen cluster, framed in a close-up view",0.997041,5.47451,0,True
+layer4,270,2,"A large white canvas bell tent with a central chimney pipe, set against a backdrop of trees and dry grass",0.998118,6.51206,1,True
+layer4,270,3,"A roll of white, textured paper towel on a metal rod, partially unrolled with loose ends hanging down",0.992937,7.28619,2,True
+layer4,270,4,A white cotton martial arts gi with a black belt worn by a practitioner in a dynamic pose,0.988959,5.27835,3,True
+layer4,281,0,"A brown leather rolling suitcase with a telescoping handle, top carry handle, and front zippered pocket",0.941794,2.2252,0,True
+layer4,281,1,"A brown leather sofa with plush cushions and a curved wooden base, framed as a full object against a white background",0.985789,4.40505,1,True
+layer4,281,2,"A brown leather men's dress shoe with laces and a rounded toe, shown in a full profile view against a white background",0.939949,2.92404,2,True
+layer4,281,3,"A beige leather car seat with vertical stitching and a padded cushion, framed as a close-up against a blurred background",0.961868,3.04467,3,True
+layer4,281,4,a polished wooden cello held vertically by a seated musician in a black outfit,0.996181,4.54672,4,True
+layer4,284,0,"a black digital single-lens reflex camera with a large zoom lens attached, viewed from a high front-three-quarter angle",0.977539,3.1876,0,True
+layer4,284,1,"a black metal bicycle chainring with sharp teeth and a central hole, viewed from directly above",0.90294,2.53852,1,True
+layer4,284,2,"A handheld power drill with a red and black body, a black pistol grip, and a visible chuck at the front",0.995127,4.8183,2,True
+layer4,284,3,"A large, yellow, tracked heavy-duty construction vehicle with a black articulated arm and a metal bucket",0.990363,3.90561,3,True
+layer4,284,4,A dark-winged butterfly with bright orange bands and white spots resting on a textured stone surface,0.984622,3.36106,4,True
+layer4,296,0,"A white and grey industrial machine with a control panel, vents, and a tray or output slot",0.928345,2.4528,0,True
+layer4,296,1,"A rectangular wooden chest with a hinged lid, visible hinges, and a solid, boxy construction",0.998507,7.27463,1,True
+layer4,296,2,a light-wood filing cabinet with silver handles and one drawer pulled open,0.974985,3.84253,2,True
+layer4,296,3,A black rectangular power supply unit with a white AC input socket and a blue metal casing,0.876305,1.80661,3,True
+layer4,296,4,a brown corrugated cardboard box with white shipping labels and tape sealing the flaps,0.941009,3.08516,4,True
+layer4,300,0,"A metallic hinge with a cylindrical barrel and rectangular plates featuring multiple screw holes, shown in a static, isolated close-up",0.850285,1.5866,0,True
+layer4,300,1,a black and white hockey elbow pad with a hard plastic shell and velcro straps,0.99187,4.89745,1,True
+layer4,300,2,A black plastic hair styling jar with a matching lid and a white label featuring purple text,0.901993,1.63718,2,True
+layer4,300,3,"A black neoprene knee brace with a central cutout and blue accents, shown in a close-up profile view",0.991984,4.38366,3,True
+layer4,300,4,"A dark leather boot with a thick treaded sole and laces, shown in a close-up profile view",0.932096,2.02643,4,True
+layer4,344,0,"A pink roseate spoonbill with a white head, red wing patches, and a flat bill standing in shallow water",0.992051,3.96068,0,True
+layer4,344,1,"A row of colorful garments hanging on a metal rod rack, filling the frame with varied textures and patterns",0.977571,3.40242,1,True
+layer4,344,2,"A vertical column of golden-brown stalactites hanging from a rough cave ceiling, illuminated by warm artificial light",0.995213,4.6883,2,True
+layer4,344,3,"A golden-brown wheat ear with long awns, tightly cropped in a close-up view against a blurred background",0.997806,5.28555,3,True
+layer4,344,4,"A tall, slender stalk of dried, brownish plant material with thin, spiky seed heads rising from a green, grassy field",0.992917,4.36913,4,True
+layer4,348,0,"a large orange pumpkin with carved facial features and a lit candle inside, framed as a full object seen at a close distance",0.997593,5.34063,0,True
+layer4,348,1,"A brown ceramic teapot with a curved spout, textured surface, and a lid featuring a small knob",0.998954,6.29358,1,True
+layer4,348,2,"A black-figure Greek vase with a red clay body, black painted figures, and a two-handled amphora shape",0.995945,5.19867,2,True
+layer4,348,3,"A white ceramic pitcher or teapot with a floral pattern, featuring a curved handle and spout, often with a lid",0.988991,4.04756,1,True
+layer4,348,4,"A ceramic vessel with a glazed surface, featuring either a geometric pattern, a crackle glaze, or a smooth, solid color",0.998972,7.84293,3,True
+layer4,352,0,"A large raptor with dark brown plumage, a hooked beak, and intense eyes, framed in a tight close-up",0.949469,2.34048,0,True
+layer4,352,1,"A hairy tarantula with a brown cephalothorax and grey legs, viewed from above on a substrate of dirt and wood chips",0.997945,5.6712,1,True
+layer4,352,2,"A large, patterned boa constrictor with brown, tan, and black markings coiled on a textured surface",0.508706,-0.154148,2,True
+layer4,352,3,A brown and black moth with yellow wing patches resting on a green leaf,0.875725,1.57756,3,True
+layer4,352,4,"A brown and tan patterned snake with a triangular head, coiled or slithering through natural debris and foliage",0.63628,0.150189,2,True
+layer4,367,0,A black face covering made of soft fabric that conceals the nose and mouth while leaving the eyes exposed,0.996535,5.57984,0,True
+layer4,367,1,"A dark olive-green utility jacket with a collar, front zipper, and multiple large patch pockets on the chest and hips",0.993591,4.37942,1,True
+layer4,367,2,a black and red backpack with reflective safety strips and a central logo patch,0.998309,6.40596,2,True
+layer4,367,3,"A dark navy pinstripe suit jacket with a single-breasted button closure and flap pockets, displayed on a mannequin torso",0.996979,5.0731,3,True
+layer4,367,4,a dark navy blue long-sleeved garment with a crew neck and a graphic print on the chest,0.981767,3.72737,4,True
+layer4,370,0,A yellow-and-black striped butterflyfish swimming near a coral reef in a medium underwater shot,0.996404,6.32333,0,True
+layer4,370,1,"A vibrant, branching sea fan coral with a delicate, lacy texture, displaying hues of orange, pink, and purple, set against a deep blue underwater background",0.979309,3.24841,1,True
+layer4,370,2,"A colorful sea slug with a blue body, yellow and white stripes, and prominent yellow sensory horns crawling on a rocky surface",0.996501,5.72287,2,True
+layer4,370,3,"A camouflaged stonefish blending with coral rubble, displaying rough, bumpy textures and earthy tones in a tight underwater close-up",0.991617,4.31246,3,True
+layer4,370,4,"A dense, conical evergreen tree with blue-green needles, filling the frame in a tightly cropped, vertical shot",0.973123,3.28942,4,True
+layer4,373,0,"A beige plastic keyboard with raised keys and a visible brand logo, framed in a close-up shot",0.987948,4.07314,0,True
+layer4,373,1,"A silver-bezel LCD monitor with a black screen, positioned on a white desk with a keyboard in the foreground",0.983561,3.68849,1,True
+layer4,373,2,"a black computer keyboard with a matte finish and rounded edges, positioned in the foreground of a cluttered desk scene",0.994163,4.81707,1,True
+layer4,373,3,"a white laptop with a blue screen and a white keyboard, seen from a high angle in a cluttered room",0.990295,5.01385,2,True
+layer4,373,4,"A middle-aged to elderly man with glasses, wearing a dark pinstripe suit, white shirt, and patterned tie, smiling at the camera",0.998143,5.75914,3,True
+layer4,379,0,"A vibrant blue, trumpet-shaped wildflower with a white throat, often seen in bud form, set against a background of green foliage and gravel",0.905745,1.85067,0,True
+layer4,379,1,a pair of blue denim jeans with a straight-leg cut and visible stitching details,0.993779,4.85699,1,True
+layer4,379,2,A clear plastic bottle with a blue cap and a blue label featuring white text,0.989655,4.09888,2,True
+layer4,379,3,"A small, vibrant blue bird with a black beak perched on a natural surface like a branch or post",0.990331,5.07593,3,True
+layer4,379,4,A blue jay with a black crest and white face perched on a wooden bird feeder,0.997114,5.51504,4,True
+layer4,387,0,"A dark-feathered waterbird with a bright red bill and eye-ring, often captured in a close-up profile view",0.975672,3.51016,0,True
+layer4,387,1,a black and orange mechanical device with a chain drive and a black fuel tank,0.871451,1.38348,1,True
+layer4,387,2,"A dark-feathered bird with a bright red beak and legs, captured in a side profile against a natural background",0.995895,5.90041,0,True
+layer4,387,3,"a dirty, silver-colored engine block with black hoses and wires, viewed from a high angle looking down into the open hood of a red car",0.993999,5.4439,2,True
+layer4,387,4,a red metal agricultural implement with black wheels and a long frame resting on green grass,0.978491,3.43828,3,True
+layer4,389,0,"A rich, dark chocolate dessert with a moist, crumbly texture, often topped with pink frosting, white cream, or chocolate drizzle",0.972997,4.1856,0,True
+layer4,389,1,"A dark brown curly-coated dog with a happy expression, framed in a medium close-up against a sunset sky",0.765413,0.861963,1,True
+layer4,389,2,"A tall, leafless tree with a complex network of dark branches silhouetted against a bright sky",0.99517,4.57365,2,True
+layer4,389,3,"A deciduous tree with vibrant red or orange autumn foliage, often framed as a full subject against a sky or green lawn",0.992223,4.28302,3,True
+layer4,389,4,"a white-painted residential house with a front porch, surrounded by green trees and a chain-link fence",0.989089,3.75067,4,True
+layer4,429,0,"A close-up portrait of a spaniel-type dog with long floppy ears and a speckled coat, often panting with its tongue out",0.91134,1.60361,0,True
+layer4,429,1,"A polished wooden mantel clock with a cream-colored dial, Roman numerals, and a brass pendulum",0.994733,4.52213,1,True
+layer4,429,2,"a dark glass wine bottle with a printed label, framed as a vertical close-up against a neutral background",0.960229,2.42572,2,True
+layer4,429,3,"a silver-toned chronograph wristwatch with a black dial, subdials, and a metal link bracelet",0.955621,2.54009,3,True
+layer4,429,4,"A full amber glass liquor bottle with a printed label and foil neck seal, centered against a white background",0.964886,2.87576,2,True
+layer4,432,0,"a golden-brown braided loaf of bread with a glossy, caramelized crust and soft, pillowy texture",0.993353,4.65533,0,True
+layer4,432,1,"a white ceramic bowl filled with a creamy soup containing vegetables, noodles, and garnishes, viewed from a high angle",0.981179,3.41951,1,True
+layer4,432,2,"a white ceramic bowl filled with a reddish-brown stew containing chunks of vegetables and meat, garnished with green herbs",0.997679,5.55652,2,True
+layer4,432,3,"A small, long-haired dog with tan and black fur, large dark eyes, and perked ears, framed in a close-up portrait",0.991435,4.18632,3,True
+layer4,432,4,"A white ceramic bowl filled with a clear broth containing dumplings, meatballs, and leafy vegetables",0.993401,4.62439,2,True
+layer4,459,0,"A large grey elephant with wrinkled skin and a long trunk, often seen in close-up or full-body shots within natural or captive environments",0.998211,6.48272,0,True
+layer4,459,1,"A vertically stacked, cylindrical roll of silver-colored wire mesh with a grid pattern, tightly wound and standing upright",0.926719,2.43061,1,True
+layer4,459,2,"A close-up of a large, coarse-skinned mammal's head featuring a prominent snout and small ears",0.756327,0.690748,2,True
+layer4,459,3,A large African elephant with wrinkled grey skin and prominent white tusks standing in a natural habitat,0.998703,6.75069,0,True
+layer4,459,4,"A tightly cropped close-up of a radially ribbed surface, featuring alternating bands of yellow and black or beige and white",0.943245,3.31745,3,True
+layer4,464,0,"a weathered, reddish-brown ceramic roof tile with a curved profile and visible moss growth",0.972555,3.35325,0,True
+layer4,464,1,"a massive blue and red container ship loaded with colorful cargo boxes, seen from a distance on the water",0.98052,3.48265,1,True
+layer4,464,2,"a polished wooden string instrument with a warm amber varnish, f-holes, and a carved scroll",0.953318,2.45114,2,True
+layer4,464,3,"A polished mahogany chest of drawers with brass hardware and a high-gloss finish, framed as a full object",0.992065,4.50882,3,True
+layer4,464,4,a polished wooden stock of a bolt-action rifle with a metal receiver and a visible trigger guard,0.920395,1.95611,2,True
+layer4,470,0,"a domed structure with a central spire and flanking minarets, silhouetted against a blue sky with scattered clouds",0.99804,5.64827,0,True
+layer4,470,1,"A dark-bodied beetle with long antennae, often resting on a textured surface like stone or fabric, captured in a tight close-up",0.999663,7.61519,1,True
+layer4,470,2,"a white-walled cottage with a thick thatched roof and brick chimneys, framed by lush greenery and a stone wall",0.997845,5.50518,2,True
+layer4,470,3,a brown cockroach with long antennae and a segmented body crawling on a white surface,0.998667,6.48664,3,True
+layer4,470,4,"A metallic green beetle with a hard, iridescent shell and long, spindly legs, viewed from a high angle against a neutral background",0.992876,5.46296,4,True

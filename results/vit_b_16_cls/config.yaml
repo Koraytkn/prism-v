@@ -1,0 +1,15 @@
+run_name: vit_b_16_cls
+output_root: outputs
+results_root: results
+seed: 42
+model: vit_b_16
+layer: encoder.ln
+aggregation: cls
+neurons: [6, 25, 27, 30, 32, 44, 89, 94, 95, 99, 104, 114, 142, 159, 163, 203, 220, 223, 225, 228, 238, 250, 270,
+  281, 284, 344, 348, 352, 367, 389, 429, 432, 459, 517, 558, 574, 603, 604, 616, 618, 654, 665, 692, 714, 718,
+  733, 747, 754, 758, 759]
+sampling: {method: percentile, top_k: 100, max_images: null}
+clustering: {encoder: dinov2_large, k: 5, centering_images: 20000}
+labeling: {prompt: descriptive, images_per_cluster: 8}
+scoring: {generator: sd35_large, images_per_description: 30, control_images: null, save_images: true}
+polysemanticity: {merge_threshold: 0.6, min_auroc: 0.5}

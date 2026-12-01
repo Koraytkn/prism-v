@@ -1,0 +1,15 @@
+run_name: resnet50_places365_layer4
+output_root: outputs
+results_root: results
+seed: 42
+model: resnet50_places365
+layer: layer4
+aggregation: gap
+neurons: [129, 138, 172, 178, 187, 189, 258, 336, 368, 404, 461, 563, 723, 749, 814, 867, 878, 899, 908, 911, 913,
+  1010, 1034, 1057, 1105, 1126, 1287, 1303, 1309, 1387, 1398, 1429, 1444, 1479, 1531, 1546, 1547, 1581, 1583, 1594,
+  1666, 1685, 1693, 1720, 1746, 1805, 1827, 1873, 1961, 1984]
+sampling: {method: percentile, top_k: 100, max_images: null}
+clustering: {encoder: dinov2_large, k: 5, centering_images: 20000}
+labeling: {prompt: descriptive, images_per_cluster: 8}
+scoring: {generator: sd35_large, images_per_description: 30, control_images: null, save_images: true}
+polysemanticity: {merge_threshold: 0.6, min_auroc: 0.5}

@@ -1,0 +1,251 @@
+layer,neuron,cluster,description,auroc,mad,concept_group,supported
+layer1,0,0,a tightly cropped close-up of a repeating grid pattern formed by intersecting lines or fibers,0.975776,3.8363,0,True
+layer1,0,1,"a tightly cropped, high-angle view of a dark, metallic grid pattern with uniform square openings",0.916339,2.31167,0,True
+layer1,0,2,"a weathered wooden water wheel with a stone foundation and a shingled roof, framed by a dense forest",0.98181,2.26352,1,True
+layer1,0,3,a white rectangular air conditioning unit with horizontal slats and a small label on the lower right corner,0.972272,3.61403,2,True
+layer1,0,4,"A dark-feathered water bird with a long neck and beak, swimming or flying low over rippling blue water",0.836748,1.11722,3,True
+layer1,1,0,"A red double-decker bus with white windows and silver wheels, viewed from the side at a distance",0.432991,-0.140114,0,False
+layer1,1,1,"A cluster of purple wildflowers with green foliage, captured in a medium shot with a shallow depth of field",0.990609,2.67863,1,True
+layer1,1,2,"A cluster of small, vibrant pink flowers with dark centers, densely packed and filling the frame with green foliage",0.99969,4.60853,1,True
+layer1,1,3,"A purple and white pansy with a yellow center, framed as a close-up against a blurred green background",0.759533,0.827196,2,True
+layer1,1,4,A cluster of vibrant pink bee balm flowers with spiky petals and green foliage filling the frame,0.992255,2.8972,1,True
+layer1,2,0,"A circular ceramic bowl with concentric wavy lines and a central dot, viewed from directly above",0.896267,2.08456,0,True
+layer1,2,1,a circular metal grate with radial spokes and concentric rings viewed from directly above,0.92633,2.28637,0,True
+layer1,2,2,a repeating white floral damask pattern on a dark maroon background filling the frame,0.972203,3.56646,1,True
+layer1,2,3,a black-and-white linocut print of a stylized human figure with high-contrast shading and sharp geometric lines,0.729363,0.866525,2,True
+layer1,2,4,a close-up of parallel metal bars or slats arranged in a grid or row pattern,0.979109,4.11607,3,True
+layer1,3,0,A metallic industrial pipe fitting with a curved elbow shape and a dull silver finish,0.274951,-0.65602,0,False
+layer1,3,1,"A glossy red chili pepper with a curved shape and green stem, framed against a dark background",0.8348,1.55849,1,True
+layer1,3,2,"A tightly cropped, high-angle close-up of a dense pile of small, round, glossy red fruits with occasional yellow ones",0.998453,3.98872,2,True
+layer1,3,3,"A tightly cropped close-up of a conical wax crayon tip with a sharp point and a smooth, waxy texture",0.251413,-0.812051,3,False
+layer1,3,4,a clear glass bottle with a printed label featuring botanical illustrations and a dark cap,0.164796,-1.10251,4,False
+layer1,4,0,"A glowing, linear streak of light, often white or purple, sharply defined against a solid black background",0.999329,3.48027,0,True
+layer1,4,1,"a translucent glass vessel containing a dark liquid, framed as a vertical close-up against a solid background",0.990773,2.35668,1,True
+layer1,4,2,"A celestial body, either a moon or planet, captured as a glowing orb or crescent against a stark black background",0.97816,2.53365,2,True
+layer1,4,3,"A carved pumpkin with glowing orange eyes and jagged mouth, framed as a close-up against a dark background",0.971865,2.00993,3,True
+layer1,4,4,a burning matchstick with a bright yellow-orange flame against a stark black background,0.999809,3.76005,4,True
+layer1,5,0,A dense field of small yellow flowers with green foliage filling the frame from a high-angle perspective,0.998125,3.63153,0,True
+layer1,5,1,"A colorful embroidered police patch featuring a central seal, gold lettering, and a shield shape on a dark blue background",0.999246,5.05038,1,True
+layer1,5,2,a dense cluster of small yellow flowers with green foliage filling the frame,0.999034,3.98675,0,True
+layer1,5,3,"A tall aspen tree with white bark and bright yellow leaves against a clear blue sky, viewed from below",0.992437,2.88242,2,True
+layer1,5,4,"A tall, narrow stained-glass window panel featuring a central religious figure in robes, flanked by decorative borders and topped with a crest",0.994481,3.82932,3,True
+layer1,6,0,a translucent red jellyfish with a bell-shaped body and long trailing tentacles floating against a deep blue background,0.993436,3.71555,0,True
+layer1,6,1,"A close-up of a vibrant purple daisy with a dark center and yellow stamens, framed tightly to fill the view",0.99858,6.93204,1,True
+layer1,6,2,"A vibrant pink petunia with a dark throat, captured in a tightly cropped close-up that fills the frame",0.998953,6.62745,1,True
+layer1,6,3,"A vibrant purple orchid bloom with ruffled petals and a deep magenta throat, captured in a tightly cropped close-up",0.998391,6.02285,1,True
+layer1,6,4,"A tightly cropped, high-magnification view of a biological tissue section stained with pink and purple dyes",0.999361,6.051,2,True
+layer1,8,0,a multi-story residential building with a grid of balconies and windows under a blue sky,0.974365,2.84118,0,True
+layer1,8,1,a two-column printed page with black serif text on an off-white background and a small black-and-white portrait photograph,0.29444,-0.675909,1,False
+layer1,8,2,a blue-and-white checkered woven mat with solid blue borders placed on wooden stairs or car seats,0.798485,1.94167,2,True
+layer1,8,3,a tightly cropped close-up of a woven textile surface displaying a distinct grid-like pattern of intersecting threads,0.973685,4.09909,3,True
+layer1,8,4,a dense canopy of bright orange flowers on dark branches against a clear blue sky,0.983961,2.79767,4,True
+layer1,10,0,a tightly cropped close-up of woven textile fabric displaying a repeating geometric pattern of intersecting lines and checks,0.951732,4.67968,0,True
+layer1,10,1,a white plastic medicine bottle with a printed label held in a hand,0.568893,0.0828249,1,True
+layer1,10,2,"A tightly cropped, high-contrast pattern of parallel black and white stripes filling the frame",0.941957,14.8229,0,True
+layer1,10,3,a white horizontal aluminum venetian blind with a black plastic tilt wand and a visible vertical pull cord,0.805437,4.43683,2,True
+layer1,10,4,"A waterfowl with a dark head and white body swimming in rippling water, framed as a medium shot",0.941022,1.95148,3,True
+layer1,11,0,"A tightly cropped, high-angle close-up of a dense pile of small, round, glossy red fruits with green stems",0.998025,3.44828,0,True
+layer1,11,1,"A dense cluster of bright, glowing points of light scattered across a dark background, often with a central concentration",0.996153,3.03304,1,True
+layer1,11,2,a tightly cropped close-up of woven textile fabric displaying a variety of patterns and colors,0.448249,-0.168696,2,False
+layer1,11,3,"A tightly cropped, macro close-up of a single, bright red raspberry with a hollow center and textured surface",0.76711,0.829419,3,True
+layer1,11,4,"a close-up of a thick, red, chunky sauce with visible corn kernels and beans being stirred by a wooden spoon",0.999274,4.05195,4,True
+layer1,12,0,a colorful dress with a chevron pattern in shades of red and white,0.866942,1.85046,0,True
+layer1,12,1,a tall wooden mast with complex rigging and ropes silhouetted against a bright sky,0.986451,3.93708,1,True
+layer1,12,2,a tightly cropped close-up of vertical corrugated metal sheets with a ribbed texture,0.607847,0.66916,2,True
+layer1,12,3,"A close-up view of parallel vertical lines, such as harp strings, organ pipes, or fence slats, set against a background",0.889158,2.85888,2,True
+layer1,12,4,a beige brick building with a vertical concrete elevator shaft and rectangular windows framed by a street sign,0.442802,-0.241837,3,False
+layer1,13,0,a horizontal row of parallel slats creating a repetitive linear texture across the frame,0.962079,3.42251,0,True
+layer1,13,1,A dark-headed duck with a white breast and black back swimming in rippling blue water,0.979032,2.84418,1,True
+layer1,13,2,"A male red-breasted merganser with a black crest, white neck ring, and orange bill swimming in blue water",0.97187,2.84773,1,True
+layer1,13,3,"A swimming aquatic bird with a streamlined body, webbed feet, and a beak, framed in a medium shot against a rippling water background",0.986575,3.152,2,True
+layer1,13,4,"A long-legged wading bird with a black back, white underparts, and a long, thin, pinkish-red bill standing in shallow water",0.705288,0.72177,2,True
+layer1,14,0,"a tightly cropped close-up of a textured, organic surface featuring repeating geometric or cellular patterns in warm, earthy tones",0.760939,1.45671,0,True
+layer1,14,1,"A tall, multi-paneled stained glass window featuring religious figures in red and blue robes set against a dark background",0.997913,3.87623,1,True
+layer1,14,2,a tightly cropped close-up of a dark-glass beverage can with a printed label and metallic finish,0.326994,-0.594613,2,False
+layer1,14,3,a pair of hands gripping the vertical bars of a prison cell door,0.939248,2.44959,3,True
+layer1,14,4,"A metallic kitchen utensil with a dark handle and a perforated head, shown in a close-up view",0.218932,-0.891698,4,False
+layer1,15,0,"A dense field of yellow and orange wildflowers filling the frame with a natural, textured surface",0.997573,4.16011,0,True
+layer1,15,1,A red brick wall with visible mortar lines and weathered textures filling the frame,0.994109,4.02261,1,True
+layer1,15,2,"A branching, porous coral colony with a textured, bumpy surface in shades of orange and pink, filling the frame",0.884067,1.31166,2,True
+layer1,15,3,"A deciduous tree canopy displaying vibrant autumn foliage in shades of yellow, orange, and red against a clear blue sky",0.993517,4.09816,3,True
+layer1,15,4,a colorful knitted scarf with geometric diamond patterns and fringed edges,0.897279,1.75724,4,True
+layer1,16,0,"A brightly colored, plastic highlighter with a cylindrical barrel and a chisel tip, framed in a tight close-up",0.920735,1.97011,0,True
+layer1,16,1,"A tightly cropped close-up of a human torso or midsection, focusing on the abdomen and waistline",0.946747,1.94587,1,True
+layer1,16,2,a tightly cropped close-up of a vibrant pink flower with a yellow center and visible stamens,0.998779,3.80738,2,True
+layer1,16,3,"a loose-fitting, brightly colored garment with flowing fabric and long sleeves, often featuring a V-neck or wide neckline, displayed on a mannequin or worn by a person",0.981328,2.80816,3,True
+layer1,16,4,"A tightly cropped close-up of a smooth, glossy, bright red tomato filling the frame",0.995446,3.18067,4,True
+layer1,17,0,"A tightly cropped close-up of small, round, smooth objects filling the frame with a mix of yellow, red, green, and brown hues",0.998431,4.00942,0,True
+layer1,17,1,"A tightly cropped, vertical array of parallel cylindrical rods or bars filling the frame",0.772925,2.45364,1,True
+layer1,17,2,"A tightly cropped close-up of a vibrant red chrysanthemum with densely packed, tubular petals filling the frame",0.706821,0.688253,2,True
+layer1,17,3,"A red velvet curtain with vertical folds and a stone floor base, filling the frame",0.964154,2.57077,3,True
+layer1,17,4,"a vertical wooden pole with a metal hook and rope attached, framed against a clear blue sky",0.674527,0.513013,4,True
+layer1,20,0,A tightly cropped close-up of a repeating geometric lattice structure with intersecting lines and nodes,0.804243,1.69756,0,True
+layer1,20,1,"A tightly cropped, top-down view of a dense pile of small, round, red fruits filling the entire frame",0.999748,4.97466,1,True
+layer1,20,2,A tightly cropped close-up of a single type of dried legume or seed filling the entire frame,0.998963,4.1299,2,True
+layer1,20,3,A tightly cropped close-up of a vibrant yellow flower with red-tipped petals and a textured center,0.522038,0.0717086,3,True
+layer1,20,4,"A tightly cropped close-up of a repeating geometric pattern of colorful, textured rectangular or semi-circular shapes filling the frame",0.829795,1.45357,0,True
+layer1,21,0,"A tightly cropped close-up of long, parallel, cylindrical objects with smooth surfaces and varying colors",0.758683,2.12226,0,True
+layer1,21,1,a horizontal-striped window blind with alternating light and dark bands filling the frame,0.966871,2.97756,1,True
+layer1,21,2,"A glowing fluorescent tube light with a long, cylindrical shape and a bright, linear glow",0.948904,1.83385,2,True
+layer1,21,3,"A long, slender, black metal rod with a smooth, cylindrical surface and a slight taper, often shown in isolation against a white background",0.978741,2.16071,3,True
+layer1,21,4,"A pair of metal laboratory tongs with a central pivot and a long, slender handle",0.974282,2.12254,4,True
+layer1,24,0,"a tightly cropped close-up of a complex, repeating geometric pattern of lines and shapes",0.673651,0.819228,0,True
+layer1,24,1,A white daisy with a yellow center growing in a field of green grass and other small white flowers,0.0936913,-1.23775,1,False
+layer1,24,2,"A tall, multi-paneled stained glass window featuring religious figures in vibrant blues, reds, and greens set against a dark background",0.993278,3.07797,2,True
+layer1,24,3,"A tall, textured tree trunk rising vertically through a canopy of green and yellow leaves against a bright sky",0.978874,2.3441,3,True
+layer1,24,4,a black snake with smooth scales being held by human hands or resting on wet ground,0.614134,0.20103,4,True
+layer1,26,0,"a black-and-white striped woven textile with a rough, looped texture filling the frame",0.596484,1.47949,0,True
+layer1,26,1,"A black metal coil spring with a uniform helical shape, tightly wound and isolated against a white background",0.964884,2.50879,1,True
+layer1,26,2,"a black-and-white checkered fabric bag with a red ribbon and a black label reading ""Killer Kitty",0.997387,3.87761,2,True
+layer1,26,3,"A tightly cropped close-up of a repeating grid pattern of small, rounded objects viewed through a mesh or wire frame",0.333817,-1.07329,3,False
+layer1,26,4,"A tightly cropped close-up of parallel horizontal slats or bars, often metallic or wooden, filling the frame with repetitive linear patterns",0.200791,-2.01529,0,False
+layer1,27,0,A streamlined grey shark with a white underbelly swimming horizontally through deep blue water,0.998503,6.19347,0,True
+layer1,27,1,"A large, dark-colored manta ray with a diamond-shaped body and long, tapering pectoral fins swimming gracefully through deep blue water",0.998911,6.51587,0,True
+layer1,27,2,A streamlined silver fish with a yellow tail fin swimming horizontally through deep blue water,0.998003,5.88676,0,True
+layer1,27,3,"A pale beluga whale swimming horizontally in deep blue water, viewed from the side with its eye and dorsal ridge visible",0.996722,5.2182,0,True
+layer1,27,4,"a scuba diver in a black wetsuit with yellow accents, wearing a mask and regulator, framed in a medium shot against blue water",0.997873,5.84488,1,True
+layer1,28,0,a tightly cropped close-up of a pile of red kidney beans filling the frame,0.999811,4.76895,0,True
+layer1,28,1,"A tightly cropped, top-down view of a dense pile of small, round, glossy red fruits with green stems",0.999923,5.49735,0,True
+layer1,28,2,a tightly cropped close-up of a rose with orange petals and a spiral center,0.981465,2.81515,1,True
+layer1,28,3,"A tightly cropped close-up of a vibrant orange flower head featuring a textured, spiky center and radiating petals",0.844071,2.1165,1,True
+layer1,28,4,"A tightly cropped, high-angle close-up of a pile of fresh, glossy red chili peppers with green stems",0.918553,2.86659,0,True
+layer1,29,0,a white silhouette of a running figure enclosed within a thick white circle on a black background,0.949411,2.25157,0,True
+layer1,29,1,"A tightly cropped, high-angle close-up of a dense, repeating pattern of small, organic or manufactured units filling the entire frame",0.189039,-1.42655,1,False
+layer1,29,2,A colorful stained-glass window featuring religious figures and geometric patterns set within a stone or metal frame,0.843965,1.06723,2,True
+layer1,29,3,"A tightly cropped close-up of a single, small, oval-shaped seed or nut filling the entire frame",0.308393,-0.70216,1,False
+layer1,29,4,"a perforated surface with a repeating pattern of holes, shown in close-up or as a background texture",0.130618,-2.0057,3,False
+layer1,30,0,"a white window air conditioner with horizontal slats and a black grille, framed in a tight close-up",0.998595,10.0301,0,True
+layer1,30,1,"a horizontal slat blind made of wood or plastic, shown in various colors and lighting conditions",0.998677,13.0527,1,True
+layer1,30,2,a silver metal wire mesh fence with square openings and a hinged gate on green grass,0.975063,3.45524,2,True
+layer1,30,3,A small waterfowl with a dark head and white body swimming in rippling blue water,0.780212,1.10519,3,True
+layer1,30,4,a tightly cropped close-up of a light-colored wooden surface featuring horizontal grain patterns and natural texture variations,0.998821,5.40409,4,True
+layer1,32,0,"A tall tree with a textured trunk and spreading branches against a clear blue sky, viewed from below",0.922975,1.64163,0,True
+layer1,32,1,"A dense cluster of small, round, deep blue berries tightly packed together with green stems visible",0.998127,3.42023,1,True
+layer1,32,2,A blue-and-white ceramic tile featuring a central figure surrounded by floral and geometric patterns,0.998821,3.14342,2,True
+layer1,32,3,a repeating geometric pattern of interlocking shapes rendered in contrasting colors and textures,0.956697,2.08611,3,True
+layer1,32,4,"A small bird with a red cap perched on a rough, textured tree branch against a clear blue sky",0.766143,0.790742,0,True
+layer1,34,0,"A tightly cropped, high-contrast close-up of a textured, organic subject dominated by intense shades of red and orange",0.998373,4.51328,0,True
+layer1,34,1,"a close-up of a hand-knitted textile featuring a textured stitch pattern in warm, variegated colors",0.999215,4.89623,0,True
+layer1,34,2,"A tightly cropped close-up of a flower's center, revealing a dense, textured disc of seeds or stamens surrounded by radiating petals",0.927675,2.11089,1,True
+layer1,34,3,A microscopic view of biological tissue stained with pink and purple dyes revealing cellular structures and fibrous patterns,0.999169,4.67665,2,True
+layer1,34,4,A tightly cropped close-up of a textile surface displaying a woven or knitted texture with visible threads and patterns,0.730701,1.15131,0,True
+layer1,35,0,"A tightly cropped close-up of a bright orange and yellow object with a smooth, glowing, or textured surface filling the frame",0.99827,5.61194,0,True
+layer1,35,1,"A glossy red bell pepper with a green stem, tightly cropped in a close-up view filling the frame",0.910914,1.65447,1,True
+layer1,35,2,a vibrant orange and red flower with yellow centers and green leaves,0.984837,3.51194,2,True
+layer1,35,3,"A tightly cropped close-up of a vibrant orange-red poppy flower with a dark, textured center",0.983839,3.76543,2,True
+layer1,35,4,A tightly cropped close-up of a marigold flower featuring ruffled petals with red and yellow variegation and a textured central disk,0.999572,6.81553,2,True
+layer1,36,0,A vertical wooden slat screen casting sharp shadows on a dark interior floor,0.77991,1.3726,0,True
+layer1,36,1,"A metallic blade with a sharp edge, often featuring a simple hilt, set against a solid red background",0.999561,5.27742,1,True
+layer1,36,2,a glossy red sphere covered in a dense pattern of small black dots,0.556032,0.133288,2,True
+layer1,36,3,"A large, grey shark with a white underbelly swimming horizontally through deep blue water",0.981415,2.81702,3,True
+layer1,36,4,"a red fabric surface featuring vertical pleats or folds, framed as a full-width background or close-up texture",0.997399,3.95904,4,True
+layer1,37,0,"A tightly cropped, monochromatic close-up of a textured, organic object with a repeating, scale-like or segmented surface pattern",0.887195,1.28396,0,True
+layer1,37,1,a dark rubber tire tread with deep grooves and sipes filling the frame in a tightly cropped close-up,0.983414,1.75866,1,True
+layer1,37,2,a tightly cropped close-up of a metallic mesh screen with a repeating diamond or square grid pattern,0.880896,1.38097,0,True
+layer1,37,3,"a circular metal manhole cover with embossed geometric patterns and raised lettering, framed by a square or round border",0.995703,2.16208,2,True
+layer1,37,4,"A metallic mechanical assembly featuring interlocking gears, chains, and shafts, captured in a tightly cropped close-up",0.995067,2.27045,3,True
+layer1,38,0,"a microscopic view of a biological cell with a large nucleus and granular cytoplasm, framed as a tightly cropped close-up",0.780783,1.09064,0,True
+layer1,38,1,"A multicolored, variegated yarn knitted into a textured fabric with a visible stitch pattern",0.965715,2.78365,1,True
+layer1,38,2,A full-canopy deciduous tree with vibrant red leaves set against a clear blue sky,0.989481,2.31757,2,True
+layer1,38,3,A tightly cropped close-up of a vibrant pink flower with a white center and visible stamens,0.911486,1.5462,3,True
+layer1,38,4,"A colorful textile fabric featuring a repeating pattern of small, bright flowers on a pastel background",0.982525,3.22468,1,True
+layer1,39,0,A tightly cropped close-up of a netted mesh structure with repeating diamond-shaped openings and visible knots,0.27807,-0.776817,0,False
+layer1,39,1,a red and green paisley patterned textile with intricate floral and teardrop motifs filling the frame,0.999665,5.54289,1,True
+layer1,39,2,"A spiny, globular cactus with golden-yellow needles and green ribbed skin, tightly cropped in a close-up view",0.873461,1.23401,2,True
+layer1,39,3,"A tightly cropped, high-angle close-up of a textured, repeating surface pattern filling the entire frame",0.022127,-4.69145,0,False
+layer1,39,4,A deciduous tree displaying vibrant red or orange autumn foliage against a clear blue sky,0.856955,1.03316,3,True
+layer1,41,0,"A tightly cropped, vertical array of parallel, slender tubes or reeds filling the frame",0.998378,7.09376,0,True
+layer1,41,1,"a wire birdcage with vertical bars, a flat base, and a domed or rectangular top",0.997107,5.19469,1,True
+layer1,41,2,a close-up view of parallel vertical cooling fins on a metallic radiator core,0.854237,2.4427,2,True
+layer1,41,3,"A dense cluster of slender, upright green grass blades with small seed heads, filling the frame in a tightly cropped close-up",0.989941,3.31433,3,True
+layer1,41,4,"a complex network of dark, intersecting lines and cables against a bright sky",0.663022,0.593594,4,True
+layer1,43,0,"A close-up of a golden-brown wheat ear with tightly packed, textured grains and a blurred green background",0.301961,-0.749852,0,False
+layer1,43,1,a set of dark blue pencils with gold ferrules and red or gold erasers arranged diagonally,0.858371,2.45651,1,True
+layer1,43,2,"A small, striped fish with a vertical pattern, framed in a tight close-up that fills the entire view",0.306715,-0.596068,2,False
+layer1,43,3,A tightly cropped close-up of a woven textile surface featuring a repeating geometric pattern of interlaced threads in contrasting colors,0.728481,0.848324,3,True
+layer1,43,4,"a close-up view of parallel, linear structures arranged in a repeating pattern, featuring both organic and manufactured materials",0.954857,3.03308,3,True
+layer1,44,0,a close-up of parallel vertical metal bars forming a grid or grate pattern,0.65247,2.48517,0,True
+layer1,44,1,"A tightly cropped, vertical array of long, slender, cylindrical objects with smooth surfaces and varying colors",0.739817,3.95936,1,True
+layer1,44,2,"A tall, polished metal organ pipe standing vertically within a dark wooden casing, framed by a tight close-up",0.971958,3.2293,2,True
+layer1,44,3,A tightly cropped close-up of a woven textile surface displaying a repeating geometric pattern of intersecting lines and shapes,0.802973,2.06379,0,True
+layer1,44,4,"A zebra's head and neck in a tightly cropped close-up, showcasing high-contrast black and white stripes against a blurred background",0.98807,2.8597,3,True
+layer1,47,0,"a metallic cooling fan with curved blades and a wire mesh guard, framed as a tight close-up filling the view",0.546867,0.0485646,0,True
+layer1,47,1,a circular metal grate with a repeating geometric pattern of holes and bars,0.172927,-1.78192,1,False
+layer1,47,2,"A spiny, brown echidna curled into a ball, nestled within the rough, light-colored crevices of a weathered tree trunk",0.764623,0.737539,2,True
+layer1,47,3,"a white openwork lace fabric featuring floral and geometric motifs, displayed as a flat, full-frame close-up",0.939752,1.91033,3,True
+layer1,47,4,"a geometrically patterned architectural surface featuring repeating lines, grids, and diamond shapes in metallic, glass, and wood textures",0.089637,-1.69116,4,False
+layer1,48,0,"A tightly cropped close-up of a vertical architectural element, such as a slat, blade, or bar, creating a repetitive linear pattern",0.666181,1.03797,0,True
+layer1,48,1,a vertical row of colorful paperback books with spines featuring titles and illustrations,0.974021,2.6345,1,True
+layer1,48,2,"A vertical blind with pleated fabric slats, shown in a close-up view filling the frame",0.0882867,-2.84404,0,False
+layer1,48,3,"A cluster of small, overlapping mushrooms with brown caps and white gills growing on a decaying log",0.936413,1.8283,2,True
+layer1,48,4,"a set of slender, black-handled brushes with gold ferrules and tapered bristles arranged vertically against a white background",0.884869,3.15895,3,True
+layer1,49,0,"A patterned textile surface featuring repeating geometric shapes like dots, stripes, or grids in contrasting colors",0.576465,1.17977,0,True
+layer1,49,1,A white crocheted doily with a central floral motif and scalloped lace edges resting on a red fabric surface,0.962522,1.95294,1,True
+layer1,49,2,A spotted black stingray with a long tail swimming horizontally through clear blue water,0.987189,2.90758,2,True
+layer1,49,3,a close-up view of a metallic grate with vertical bars and small tufts of moss growing in the gaps,0.859957,1.45193,3,True
+layer1,49,4,A scuba diver in black gear hovering above a colorful coral reef with fish swimming nearby,0.993416,3.06417,4,True
+layer1,50,0,"A large, pale manta ray with a wide, flat body and long, tapering pectoral fins swimming horizontally through blue water",0.669402,0.477466,0,True
+layer1,50,1,A stained-glass window featuring intricate leaded panes with colorful religious figures and geometric patterns,0.887857,1.40042,1,True
+layer1,50,2,a gray software dialog box with white text fields and blue selection highlights,0.844365,1.10679,2,True
+layer1,50,3,"An open, aged manuscript page featuring Gothic script, illuminated initials, and red and blue decorative bands",0.593547,0.801624,3,True
+layer1,50,4,"a white-background webpage screenshot featuring a header logo, navigation menu, and body text",0.976672,2.57418,4,True
+layer1,51,0,"a black metal grate with parallel bars and a grid pattern, filling the frame with a diagonal perspective",0.3307,-0.925744,0,False
+layer1,51,1,"A tightly cropped close-up of a twisted, multi-colored fiber cord filling the frame",0.490209,-0.326364,1,False
+layer1,51,2,"A close-up of a tree trunk covered in a dense, textured layer of greyish-green lichen",0.79854,0.81794,2,True
+layer1,51,3,"A close-up of a conifer branch featuring long, slender, needle-like leaves in shades of green and yellow",0.432589,-0.385486,2,False
+layer1,51,4,"a close-up view of a repeating grid of small, uniform holes or perforations in a flat surface",0.153239,-2.46934,3,False
+layer1,52,0,"A tightly cropped close-up of a yellow, textured food item filling the frame",0.964455,3.19002,0,True
+layer1,52,1,"a bright yellow citrus fruit with a textured rind and a smooth, glossy surface",0.875576,1.56187,0,True
+layer1,52,2,a bright yellow flowering branch with four-petaled blooms and a dark woody stem,0.761024,0.736475,1,True
+layer1,52,3,"A tightly cropped, high-angle shot of a dense pile of small, yellow, pear-shaped vegetables with smooth skins and green stems",0.999998,5.56115,2,True
+layer1,52,4,"A yellow cylindrical object with a smooth, glossy surface and a printed black label",0.693809,0.555109,3,True
+layer1,53,0,"A tightly cropped close-up of a dense, fibrous plant with long, thin, needle-like leaves in shades of green and grey",0.817792,0.932596,0,True
+layer1,53,1,a tall tree with a thick trunk and spreading branches against a blue sky,0.733084,0.60292,1,True
+layer1,53,2,a tightly cropped close-up of a woven textile surface featuring a repeating geometric pattern of interlocking shapes in contrasting colors,0.415968,-0.230051,2,False
+layer1,53,3,"A close-up of a textured, organic surface featuring intricate, branching, or fibrous patterns in earthy tones",0.756631,0.729815,2,True
+layer1,53,4,"A small, speckled brown bird with a long beak standing in tall, dry grass",0.247339,-0.728134,3,False
+layer1,54,0,"A dense cluster of small, brown-capped mushrooms growing tightly packed on a decaying log",0.979945,3.24502,0,True
+layer1,54,1,"A horizontal slat of white plastic or wood, viewed through a window or as a close-up texture, with parallel lines and gaps",0.665845,2.03518,1,True
+layer1,54,2,"A tightly cropped close-up of a small, yellowish-green, oval-shaped seed with a smooth, slightly glossy surface filling the frame",0.423463,-0.180733,2,False
+layer1,54,3,"A close-up, blurry view of a cooked pizza with melted cheese, red sauce, and various toppings like peppers and onions",0.940808,1.74026,3,True
+layer1,54,4,"A glowing red paper lantern floating against a dark night sky, viewed from below as a cluster of lights",0.907206,1.57752,4,True
+layer1,55,0,"a tall, beige stone building with vertical rows of rectangular windows and decorative architectural details",0.166856,-1.04584,0,False
+layer1,55,1,"a close-up of woven textile fabric featuring visible threads, stitching, and patterns in various colors and textures",0.637574,0.648179,1,True
+layer1,55,2,"A large, dark-feathered bird of prey with a white head perched on a rough tree branch",0.532444,0.0770363,2,True
+layer1,55,3,a rough-textured rock surface with deep crevices and weathered patterns,0.971593,2.29299,3,True
+layer1,55,4,A long-legged white egret standing in profile with a curved neck against a background of tall green reeds,0.185536,-0.943424,4,False
+layer1,56,0,"A tightly cropped, top-down close-up of a dense pile of dried, hard-shelled legumes or grains filling the entire frame",0.999535,4.86003,0,True
+layer1,56,1,"a black metal chain-link fence with diamond-shaped openings, often topped with barbed wire, framing views of buildings or skies",0.765125,1.50632,1,True
+layer1,56,2,a black-and-white line drawing of a city skyline with palm trees and a beach,0.579694,0.214651,2,True
+layer1,56,3,a black-and-white striped pattern filling the frame with repeating geometric lines,0.779437,2.91625,3,True
+layer1,56,4,"A tightly cropped, top-down view of a repeating geometric pattern composed of interlocking shapes or tiles",0.944592,2.91212,3,True
+layer1,57,0,"A row of long, slender, cylindrical objects with tapered ends, arranged diagonally or horizontally in a tightly cropped close-up",0.754581,2.54388,0,True
+layer1,57,1,"a close-up of a dark, wrinkled olive stuffed with a bright red pimento, framed tightly within a dark bowl",0.506155,0.00249776,1,True
+layer1,57,2,a black-and-white gingham pattern filling the frame with a tightly cropped close-up,0.937743,3.54097,2,True
+layer1,57,3,"A tightly cropped close-up of a pile of small, round, glossy red berries filling the frame",0.99647,3.10774,3,True
+layer1,57,4,"A pile of wrinkled, deep-red dried chili peppers with curled stems, filling the frame in a tightly cropped close-up",0.972111,2.10728,3,True
+layer1,58,0,a tightly cropped close-up of a textured surface featuring horizontal stripes or a repeating geometric pattern,0.779689,0.983275,0,True
+layer1,58,1,"A horizontal slat blind with a central pull cord, filling the frame with parallel lines",0.777831,1.3,1,True
+layer1,58,2,a wooden rifle with a scope and a camouflage-patterned stock,0.746632,0.900082,2,True
+layer1,58,3,a tightly cropped close-up of a repeating geometric pattern formed by intersecting lines or bars,0.618899,0.701929,0,True
+layer1,58,4,"a large, multi-decked ocean liner with four smokestacks, illuminated at dusk, sailing on dark water",0.854607,1.28793,3,True
+layer1,60,0,"A tightly cropped close-up of a fern frond with a complex, repeating pattern of leaflets",0.975079,2.73736,0,True
+layer1,60,1,a tightly cropped close-up of woven textile fabric displaying diagonal or herringbone weave patterns in various colors,0.196663,-1.23338,1,False
+layer1,60,2,"A tightly cropped, high-angle view of parallel wooden slats or beams creating a strong linear texture",0.596325,0.701187,2,True
+layer1,60,3,"a close-up of horizontal slats creating a rhythmic, linear pattern across the frame",0.751263,3.51957,2,True
+layer1,60,4,"A small, pink-flowered shrub with dense green foliage, tightly cropped to fill the frame",0.968126,2.32446,3,True
+layer1,61,0,"A polished silver kitchen utensil with a long handle and a functional head, isolated against a plain white background",0.999676,3.46648,0,True
+layer1,61,1,"a long-handled garden tool with a metal head and a wooden or composite shaft, isolated against a white background",0.999451,3.45237,0,True
+layer1,61,2,"a white rectangular card with centered gray text stating ""Image Not Available",0.973345,2.7231,1,True
+layer1,61,3,"A thin, vertical metal rod with a small handle or attachment near the top, isolated against a white background",0.999627,3.49866,0,True
+layer1,61,4,"A white rectangular placeholder card with centered gray text stating ""Image not available"" or similar messages",0.967668,2.66785,1,True
+layer1,62,0,"A cluster of vibrant pink and purple petunia flowers with green foliage, tightly cropped in a close-up view",0.997643,3.85071,0,True
+layer1,62,1,"A field of blooming tulips in red, yellow, and purple with green leaves filling the frame",0.998978,3.83246,1,True
+layer1,62,2,"A tall, vertical spike of purple flowers with small, clustered blooms rising from green foliage",0.948926,2.96266,2,True
+layer1,62,3,"A tall, purple-flowered orchid spike with fringed petals and a dark stem, framed in a medium close-up against a blurred green background",0.897256,1.42295,2,True
+layer1,62,4,"A tall, slender plant with a reddish-brown stem and clusters of vibrant purple, five-petaled flowers with prominent white stamens",0.925012,1.85667,2,True
+layer1,63,0,"A tightly cropped close-up of a textured, fibrous surface in muted earth tones, filling the frame with organic patterns",0.00517067,-4.48404,0,False
+layer1,63,1,"A silver metal sword blade with a wooden handle, shown in a diagonal close-up against a plain background",0.82596,1.09722,1,True
+layer1,63,2,"a translucent glass beaker with faint embossed markings and a cylindrical shape, viewed from a slightly elevated angle",0.808494,1.16905,2,True
+layer1,63,3,"A white and grey bird with black wingtips soaring against a pale, overcast sky",0.998274,2.8508,3,True
+layer1,63,4,"A tightly cropped close-up of a textured fabric surface, featuring woven, knitted, or printed patterns in various colors",0.0300253,-4.24214,0,False

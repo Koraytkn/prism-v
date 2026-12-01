@@ -1,0 +1,251 @@
+layer,neuron,cluster,description,auroc,mad,concept_group,supported
+encoder.layers.encoder_layer_3.mlp.1,26,0,"a pink protea flower with spiky petals and green leaves, framed as a close-up against a blurred background",0.789411,0.527211,0,True
+encoder.layers.encoder_layer_3.mlp.1,26,1,"A tightly cropped close-up of a repeating grid pattern of small, uniform squares or rectangles",0.384537,-0.10586,1,False
+encoder.layers.encoder_layer_3.mlp.1,26,2,"a tightly cropped close-up of a woven textile pattern featuring intersecting horizontal and vertical threads in earthy tones of red, brown, and beige",0.699164,1.21147,2,True
+encoder.layers.encoder_layer_3.mlp.1,26,3,"A medium-shot of a large, furry mammal with a thick coat, resting in a natural environment",0.717525,0.367989,3,True
+encoder.layers.encoder_layer_3.mlp.1,26,4,"A tightly cropped close-up of a rough, granular, golden-brown textured surface filling the entire frame",0.230677,-0.662857,1,False
+encoder.layers.encoder_layer_3.mlp.1,102,0,"A tightly cropped, high-magnification view of a green, hexagonal cellular structure with dark, central spots",0.431792,-0.295828,0,False
+encoder.layers.encoder_layer_3.mlp.1,102,1,"A tightly cropped, top-down view of small, round, beige legumes filling the entire frame",0.610137,0.4667,1,True
+encoder.layers.encoder_layer_3.mlp.1,102,2,"A small, rectangular cardboard box containing a resting tortoiseshell cat with a pink collar",0.405212,-0.450064,2,False
+encoder.layers.encoder_layer_3.mlp.1,102,3,"A tightly cropped close-up of a repeating, interlocking mesh or scale-like texture in muted tones",0.266227,-0.380894,3,False
+encoder.layers.encoder_layer_3.mlp.1,102,4,"A large, shaggy, light-brown dog with a long snout sitting on a paved surface next to a smaller, darker puppy",0.397185,-0.365571,4,False
+encoder.layers.encoder_layer_3.mlp.1,108,0,"A glossy, chrome-plated iron with a black handle and a coiled steam hose, resting on a reflective surface",0.39695,-0.324817,0,False
+encoder.layers.encoder_layer_3.mlp.1,108,1,"A vertical cluster of pink, fringed flowers with a blurred, dark background",0.825208,1.42884,1,True
+encoder.layers.encoder_layer_3.mlp.1,108,2,"A close-up of a vibrant flower bud or bloom, featuring soft petals and a blurred green background",0.70489,0.723877,2,True
+encoder.layers.encoder_layer_3.mlp.1,108,3,"A close-up of a small, delicate flower with vibrant purple petals and a fuzzy, green, hairy stem",0.57669,0.338324,2,True
+encoder.layers.encoder_layer_3.mlp.1,108,4,"A small brown and grey bird perched on a branch or rock, viewed from the side in a natural setting",0.741632,1.00571,3,True
+encoder.layers.encoder_layer_3.mlp.1,122,0,A tightly cropped close-up of a cluster of red raspberries filling the frame,0.952652,2.21232,0,True
+encoder.layers.encoder_layer_3.mlp.1,122,1,"A close-up of a textured, spiky reptile head with a visible eye and rough scales",0.557955,0.116445,1,True
+encoder.layers.encoder_layer_3.mlp.1,122,2,"A tightly cropped close-up of a rough, textured surface featuring irregular patterns of earthy tones and organic shapes",0.636199,0.452024,2,True
+encoder.layers.encoder_layer_3.mlp.1,122,3,"a tightly cropped close-up of a repeating grid of colorful, glowing square tiles",0.857267,4.49898,3,True
+encoder.layers.encoder_layer_3.mlp.1,122,4,A small white and brown bird with a black beak perched on a blue surface against a blurred background,0.61817,0.50762,4,True
+encoder.layers.encoder_layer_3.mlp.1,130,0,A low-growing green herb with needle-like leaves and tiny white flowers filling the frame in a tightly cropped close-up,0.514093,-0.137011,0,True
+encoder.layers.encoder_layer_3.mlp.1,130,1,"Three conical brick oast houses with white metal ventilators, set against a backdrop of green trees and foliage",0.798233,0.5628,1,True
+encoder.layers.encoder_layer_3.mlp.1,130,2,a tightly cropped close-up of a woven mesh texture with interlocking loops in earthy or metallic tones,0.629884,2.96134,2,True
+encoder.layers.encoder_layer_3.mlp.1,130,3,"A tightly cropped, close-up view of a dense, textured green surface resembling broccoli florets or artificial turf",0.238004,0.0462251,0,False
+encoder.layers.encoder_layer_3.mlp.1,130,4,a black-handled pocket knife with a serrated blade and a white background,0.183769,-0.727841,3,False
+encoder.layers.encoder_layer_3.mlp.1,356,0,A brown wooden barrel stave with a dark circular stamp and the number 3156 burned into the wood,0.221641,-0.725093,0,False
+encoder.layers.encoder_layer_3.mlp.1,356,1,A black plastic electronic component with silver metal pins and white printed text on a blue background,0.839044,0.835073,1,True
+encoder.layers.encoder_layer_3.mlp.1,356,2,"A yellow hibiscus flower with a dark center, framed as a close-up filling the view",0.459617,-0.196401,2,False
+encoder.layers.encoder_layer_3.mlp.1,356,3,"A tall, vertical spike of small pink flowers rising from a bed of green grass",0.833593,1.99596,3,True
+encoder.layers.encoder_layer_3.mlp.1,356,4,"A close-up of a white, rectangular electronic device with a faint, embossed logo on its smooth surface",0.92236,1.35902,4,True
+encoder.layers.encoder_layer_3.mlp.1,379,0,"a weathered wooden window shutter with horizontal slats and a rough, painted surface",0.932331,6.25302,0,True
+encoder.layers.encoder_layer_3.mlp.1,379,1,a blue diesel locomotive with a red stripe and open cab door seen from the side,0.336403,-0.440566,1,False
+encoder.layers.encoder_layer_3.mlp.1,379,2,A vertical glass window pane featuring intricate stained glass artwork with religious figures and vibrant colors,0.227184,-1.32374,2,False
+encoder.layers.encoder_layer_3.mlp.1,379,3,"A green ceramic cat figurine with large blue eyes, a red nose, and an orange bow tie, surrounded by yellow flowers",0.324839,-0.445123,3,False
+encoder.layers.encoder_layer_3.mlp.1,379,4,"a cylindrical container with horizontal stripes of multiple colors, viewed from a slightly elevated angle",0.795422,1.32877,4,True
+encoder.layers.encoder_layer_3.mlp.1,383,0,A fluffy collie dog standing in profile on a green lawn with a white chest and brown fur,0.947357,2.19214,0,True
+encoder.layers.encoder_layer_3.mlp.1,383,1,"A wooden tree trunk with thick, twisting branches and rough, reddish-brown bark set against a background of green leaves",0.631941,0.404912,1,True
+encoder.layers.encoder_layer_3.mlp.1,383,2,"A small, dark-shelled sea turtle with a patterned carapace crawling on wet, brown sand near the water's edge",0.776589,0.724414,2,True
+encoder.layers.encoder_layer_3.mlp.1,383,3,"A metallic threaded fastener with a hexagonal nut and washer, shown in a close-up against a plain background",0.616554,0.236544,3,True
+encoder.layers.encoder_layer_3.mlp.1,383,4,"A dark glass bottle with a printed label, standing upright against a plain, light-colored background",0.365693,-0.444169,4,False
+encoder.layers.encoder_layer_3.mlp.1,396,0,"a circular mechanical component with concentric rings and a central aperture, often featuring a dark rubber seal and metallic finish",0.9996,6.69377,0,True
+encoder.layers.encoder_layer_3.mlp.1,396,1,"A circular gauge with a white face, black markings, and a needle, framed by a metallic bezel",0.949467,2.13916,1,True
+encoder.layers.encoder_layer_3.mlp.1,396,2,"a close-up of a dark, weathered metal bollard with a polished brass top featuring an embossed anchor and flag",0.672445,0.470876,2,True
+encoder.layers.encoder_layer_3.mlp.1,396,3,"a circular metal trivet with a central ring and six outward-sweeping scrollwork arms, framed as a full object against a white background",0.969995,2.98714,3,True
+encoder.layers.encoder_layer_3.mlp.1,396,4,"A tightly cropped close-up of a curved, ribbed surface with a smooth, reflective texture",0.232085,-0.92439,4,False
+encoder.layers.encoder_layer_3.mlp.1,418,0,"a white-headed bald eagle with a yellow beak and eye, captured in a tightly cropped close-up profile view",0.479629,-0.0829421,0,False
+encoder.layers.encoder_layer_3.mlp.1,418,1,"A white, quilted duvet cover with a gathered, rumpled texture filling the frame in a close-up view",0.790716,0.836649,1,True
+encoder.layers.encoder_layer_3.mlp.1,418,2,a dark glass wine bottle with a cream-colored paper label featuring gold or black typography and a crest,0.963479,2.11041,2,True
+encoder.layers.encoder_layer_3.mlp.1,418,3,"A medium-sized, four-legged mammal with coarse fur standing or lying in a natural, outdoor environment",0.74286,0.867129,3,True
+encoder.layers.encoder_layer_3.mlp.1,418,4,a silver-rimmed pince-nez eyeglass with round lenses and a chain nose bridge,0.853296,1.10218,4,True
+encoder.layers.encoder_layer_3.mlp.1,419,0,A green-stemmed plant with serrated leaves and small green buds growing in a grassy field,0.711681,0.750093,0,True
+encoder.layers.encoder_layer_3.mlp.1,419,1,"A tightly cropped, high-angle view of a dense, repeating pattern of small, spherical objects",0.812434,4.60891,1,True
+encoder.layers.encoder_layer_3.mlp.1,419,2,"A tightly cropped, top-down view of a dense pile of small, round, green legumes filling the entire frame",1,30.4056,2,True
+encoder.layers.encoder_layer_3.mlp.1,419,3,"A tightly cropped close-up of a repeating geometric pattern of small, uniform shapes filling the entire frame",0.855169,1.39473,1,True
+encoder.layers.encoder_layer_3.mlp.1,419,4,"A white-flowered shrub with green leaves, a pink rose with a bee, mistletoe berries, and a black-and-white colobus monkey eating leaves",0.986399,4.23052,3,True
+encoder.layers.encoder_layer_3.mlp.1,456,0,a rectangular wicker basket with a tight weave pattern and a light brown color,0.994083,17.0801,0,True
+encoder.layers.encoder_layer_3.mlp.1,456,1,a perforated metal grille with a grid of small circular holes filtering light and shadow,0.909839,21.4474,1,True
+encoder.layers.encoder_layer_3.mlp.1,456,2,A green square integrated circuit with a grid of silver solder balls and a central array of smaller metallic pins,0.771803,4.4965,2,True
+encoder.layers.encoder_layer_3.mlp.1,456,3,a tightly cropped close-up of a woven textile surface displaying a repeating geometric pattern of intersecting lines or stripes,0.932124,22.5025,3,True
+encoder.layers.encoder_layer_3.mlp.1,456,4,"A white ceramic mortar and pestle resting on a wooden surface, captured in a close-up shot",0.441798,-0.147144,4,False
+encoder.layers.encoder_layer_3.mlp.1,571,0,a white leather two-seater sofa with a glass of wine and a magazine on a dark floor,0.787309,0.972789,0,True
+encoder.layers.encoder_layer_3.mlp.1,571,1,a tightly cropped close-up of fresh green legumes filling the frame,0.849761,1.20639,1,True
+encoder.layers.encoder_layer_3.mlp.1,571,2,A tightly cropped close-up of a horizontal slat pattern composed of stacked rectangular elements in varying earthy tones,0.583975,0.548857,2,True
+encoder.layers.encoder_layer_3.mlp.1,571,3,"A tightly cropped, high-magnification electron micrograph of rod-shaped bacteria with textured surfaces",0.802746,1.79026,3,True
+encoder.layers.encoder_layer_3.mlp.1,571,4,"a tightly cropped close-up of a dense cluster of small, colorful flowers or green leaves filling the frame",0.565946,0.408219,1,True
+encoder.layers.encoder_layer_3.mlp.1,636,0,"A weathered, rusted cast-iron radiator with vertical fins and a central circular valve, seen in a tight close-up",0.689364,0.570852,0,True
+encoder.layers.encoder_layer_3.mlp.1,636,1,a cylindrical metal canister with a black plastic cap and a white or black label featuring brand text,0.518481,0.0134271,1,True
+encoder.layers.encoder_layer_3.mlp.1,636,2,a green metal chair with circular holes and a curved backrest seen in a close-up view,0.704271,0.782401,2,True
+encoder.layers.encoder_layer_3.mlp.1,636,3,a dark-glass bottle with a cream-colored label featuring elegant script typography and a gold foil neck,0.421461,-0.241992,3,False
+encoder.layers.encoder_layer_3.mlp.1,636,4,a beige and brown floral-patterned comforter with matching pillows arranged on a bed,0.898187,1.49823,4,True
+encoder.layers.encoder_layer_3.mlp.1,653,0,a green leafy plant with serrated edges filling the frame,0.622977,0.412022,0,True
+encoder.layers.encoder_layer_3.mlp.1,653,1,"a tightly cropped, high-contrast black-and-white close-up of a fern frond with sharp, serrated leaflets against a dark background",0.561486,0.248591,0,True
+encoder.layers.encoder_layer_3.mlp.1,653,2,A tightly cropped close-up of a wooden instrument fretboard with metal strings and inlaid position markers,0.451675,0.194918,1,False
+encoder.layers.encoder_layer_3.mlp.1,653,3,a red metal cargo door lock with a leather strap and white text on a black background,0.0725607,-2.12562,2,False
+encoder.layers.encoder_layer_3.mlp.1,653,4,a repeating grid of rectangular cells with a central vertical column of bright orange and yellow light,0.394534,-0.386291,3,False
+encoder.layers.encoder_layer_3.mlp.1,814,0,"A small, plump bird with a grey-brown body, white throat, and olive-green wings perched on a thin twig against a solid green background",0.803463,2.15962,0,True
+encoder.layers.encoder_layer_3.mlp.1,814,1,a tightly cropped close-up of a red and white patterned textile surface,0.986238,1.62136,1,True
+encoder.layers.encoder_layer_3.mlp.1,814,2,"A camouflaged rattlesnake coiled tightly in dry grass, its diamond-patterned scales blending seamlessly with the earthy background",0.829523,0.96319,2,True
+encoder.layers.encoder_layer_3.mlp.1,814,3,"A tightly cropped, high-magnification view of a dense, textured mass of small, repeating organic or granular elements",0.616971,0.285863,3,True
+encoder.layers.encoder_layer_3.mlp.1,814,4,"a blue quilted garment with a diamond pattern, shown in a vertical close-up against a solid background",0.898946,1.23346,4,True
+encoder.layers.encoder_layer_3.mlp.1,881,0,a polished wooden conference table with a central metal inlay and black leather executive chairs,0.634188,0.432939,0,True
+encoder.layers.encoder_layer_3.mlp.1,881,1,"a silver Canon PowerShot A300 digital camera with a black lens and flash unit, framed in a tight close-up",0.649861,0.551735,1,True
+encoder.layers.encoder_layer_3.mlp.1,881,2,A dark green coniferous tree with dense foliage filling the frame against a pale sky,0.490798,-0.0468508,2,False
+encoder.layers.encoder_layer_3.mlp.1,881,3,"A green plastic rain barrel with a black lid and white downspout attached, positioned outdoors against a house",0.933291,2.2713,3,True
+encoder.layers.encoder_layer_3.mlp.1,881,4,"A white, shaggy-coated dog standing in profile against a blurred natural background",0.460825,-0.124281,4,False
+encoder.layers.encoder_layer_3.mlp.1,895,0,"A small, brown bat with large ears and a pointed snout, resting upside down on a rough, textured surface",0.852807,1.02696,0,True
+encoder.layers.encoder_layer_3.mlp.1,895,1,"A white pinstriped vest with a cream-colored shirt and buttons, framed as a tight vertical crop",0.555872,0.149681,1,True
+encoder.layers.encoder_layer_3.mlp.1,895,2,A spotted aquatic fish with a mottled brown and black pattern swimming horizontally near a rocky substrate,0.833293,0.772004,2,True
+encoder.layers.encoder_layer_3.mlp.1,895,3,"A small, dark-furred rodent with large ears standing on a bed of light-colored wood shavings",0.704908,0.441054,3,True
+encoder.layers.encoder_layer_3.mlp.1,895,4,"A blue, ribbed, rectangular foam mat or cushion viewed from a high angle",0.498698,0.0335683,4,False
+encoder.layers.encoder_layer_3.mlp.1,902,0,a silver digital camera with a prominent circular lens and a metallic finish,0.851653,1.01032,0,True
+encoder.layers.encoder_layer_3.mlp.1,902,1,"A metallic, circular mechanical seal with a smooth, machined inner ring and a textured outer gasket, shown in a close-up view",0.894478,1.07733,1,True
+encoder.layers.encoder_layer_3.mlp.1,902,2,"A silver-tone chronograph wristwatch with a black dial, white hour markers, and a metal link bracelet",0.831017,0.911588,2,True
+encoder.layers.encoder_layer_3.mlp.1,902,3,"A tightly cropped close-up of a repeating pattern of small, round, white cotton-tipped swabs filling the frame",0.466929,-0.690332,3,False
+encoder.layers.encoder_layer_3.mlp.1,902,4,"A short-sleeved, button-front shirt with a collar and chest pockets, typically in a solid neutral color like tan or grey",0.927491,1.31504,4,True
+encoder.layers.encoder_layer_3.mlp.1,914,0,A close-up of a galvanized steel bow shackle with a purple painted pin and a red arrow pointing to the throat,0.778201,1.36757,0,True
+encoder.layers.encoder_layer_3.mlp.1,914,1,"A black plastic pistol grip with a textured finger rest and a curved backstrap, framed as a close-up against a solid blue background",0.980245,3.98947,1,True
+encoder.layers.encoder_layer_3.mlp.1,914,2,"a tall glass filled with a dark red liquid and topped with a thin layer of foam, set against a warm, yellow-orange background",0.734146,0.723734,2,True
+encoder.layers.encoder_layer_3.mlp.1,914,3,"A metallic triangle-shaped musical instrument with a chain attached to its base, set against a plain background",0.812752,1.1207,3,True
+encoder.layers.encoder_layer_3.mlp.1,914,4,A black lace garter belt with thin straps and a triangular front panel framing the upper thighs,0.764556,0.976468,4,True
+encoder.layers.encoder_layer_3.mlp.1,952,0,a wooden electric guitar body with three black humbucker pickups and a light-colored wood grain finish,0.609879,1.02864,0,True
+encoder.layers.encoder_layer_3.mlp.1,952,1,a white sports bra with wide shoulder straps and a scoop neckline worn on a model's torso,0.675672,0.521625,1,True
+encoder.layers.encoder_layer_3.mlp.1,952,2,a weathered wooden utility pole with a chaotic tangle of black wires and cables against a pale sky,0.879306,1.57757,2,True
+encoder.layers.encoder_layer_3.mlp.1,952,3,"A rectangular product package featuring a printed label with brand text and imagery, framed in a tight close-up",0.428021,-0.240276,3,False
+encoder.layers.encoder_layer_3.mlp.1,952,4,"a grid of square tiles with rounded corners and a dark, glossy finish",0.949365,5.94141,4,True
+encoder.layers.encoder_layer_3.mlp.1,1003,0,"A colorful, plastic letter 'B' with a smooth, matte finish and a cutout center, seen in a flat-lay arrangement against a pastel background",0.949056,3.07417,0,True
+encoder.layers.encoder_layer_3.mlp.1,1003,1,"A small, brown, speckled bird perched on a thin, dry twig against a soft, out-of-focus green background",0.975567,4.75831,1,True
+encoder.layers.encoder_layer_3.mlp.1,1003,2,"A metallic tool with purple handles and a silver head, featuring a pivot point and a textured grip",0.883853,3.16291,2,True
+encoder.layers.encoder_layer_3.mlp.1,1003,3,"A bright, overexposed light source with a starburst flare effect, framed against a dark or neutral background",0.997548,8.54883,3,True
+encoder.layers.encoder_layer_3.mlp.1,1003,4,"A small, winged insect with a segmented body and delicate, translucent wings hovering against a blurred green background",0.926641,7.34357,1,True
+encoder.layers.encoder_layer_3.mlp.1,1126,0,"A close-up of a grey African Grey parrot with a textured feather pattern and a sharp, hooked beak",0.42733,-0.245762,0,False
+encoder.layers.encoder_layer_3.mlp.1,1126,1,"a grid of square openings formed by intersecting bars or wires, creating a uniform lattice pattern across the entire frame",0.88406,15.4814,1,True
+encoder.layers.encoder_layer_3.mlp.1,1126,2,"a delicate, pale pink flower with a bell-shaped bloom and a ribbed, green calyx, framed in a tight close-up against a soft-focus green background",0.764985,0.214153,2,True
+encoder.layers.encoder_layer_3.mlp.1,1126,3,"a green katydid with long antennae resting on a dark, square-mesh screen",0.757917,0.913659,3,True
+encoder.layers.encoder_layer_3.mlp.1,1126,4,"a translucent glass jar with a smooth rim and a yellowish liquid inside, framed in a tight close-up",0.544536,-0.123876,4,True
+encoder.layers.encoder_layer_3.mlp.1,1138,0,A tightly cropped close-up of a metallic silver lipstick tube with a coral-colored bullet,0.987277,4.30722,0,True
+encoder.layers.encoder_layer_3.mlp.1,1138,1,"A long, slender, metallic tool with a black handle, shown diagonally against a white background",0.999415,7.32561,1,True
+encoder.layers.encoder_layer_3.mlp.1,1138,2,"A black metal camera lens with a knurled focus ring and a central glass element, shown in a close-up view",0.956726,2.27608,2,True
+encoder.layers.encoder_layer_3.mlp.1,1138,3,"A small, plump bird with brown and grey feathers perched on a branch against a clear sky",0.992768,4.4068,3,True
+encoder.layers.encoder_layer_3.mlp.1,1138,4,"A round, textured fruit with a smooth, glossy skin and a small stem, shown in a tight close-up",0.932009,2.19001,4,True
+encoder.layers.encoder_layer_3.mlp.1,1139,0,"a large, snow-capped mountain peak rising above a layer of low-hanging grey clouds",0.675432,0.33801,0,True
+encoder.layers.encoder_layer_3.mlp.1,1139,1,A close-up of a Black man in a suit singing with his hand raised and holding a tambourine,0.614797,0.288815,1,True
+encoder.layers.encoder_layer_3.mlp.1,1139,2,"A glossy chocolate confection with a smooth, dark brown surface and a topping of chopped, pale white nuts",0.538819,-0.114101,2,True
+encoder.layers.encoder_layer_3.mlp.1,1139,3,"A wooden string instrument with a varnished body, f-holes, and a scroll, shown in full profile or close-up detail",0.827735,0.973472,3,True
+encoder.layers.encoder_layer_3.mlp.1,1139,4,A feathered bird with a distinct black mask and grey plumage perched on a rusty wire against a blurred background,0.546994,0.0854012,4,True
+encoder.layers.encoder_layer_3.mlp.1,1378,0,"A rugged, light-gray mountain peak with steep, craggy rock faces rising above a treeline under a clear blue sky",0.90338,1.46406,0,True
+encoder.layers.encoder_layer_3.mlp.1,1378,1,A white French bulldog wearing a pink harness walking on dirt near a wooden fence,0.727815,0.35021,1,True
+encoder.layers.encoder_layer_3.mlp.1,1378,2,a white and blue paddlewheel boat with black smokestacks docked at a wooden pier,0.902241,1.38356,2,True
+encoder.layers.encoder_layer_3.mlp.1,1378,3,"A white ceramic jar with a lid, decorated with purple flowers and green leaves, featuring a crackle glaze texture",0.885921,1.35177,3,True
+encoder.layers.encoder_layer_3.mlp.1,1378,4,a white-hulled sailboat with billowing white sails gliding across blue water under a clear sky,0.918775,1.64245,4,True
+encoder.layers.encoder_layer_3.mlp.1,1393,0,a dark-furred dog with floppy ears sitting against a sunset background,0.750384,0.699759,0,True
+encoder.layers.encoder_layer_3.mlp.1,1393,1,"A multi-strand necklace featuring cream-colored pearls and silver-toned clasps, displayed on a white mannequin bust",0.97893,2.89789,1,True
+encoder.layers.encoder_layer_3.mlp.1,1393,2,"A metallic, cylindrical object with a brushed finish, often featuring a black handle or cap, and a distinct geometric shape",0.738157,0.931742,2,True
+encoder.layers.encoder_layer_3.mlp.1,1393,3,"a tall glass filled with a red liquid, ice cubes, and a lemon wedge garnish",0.707779,0.501061,3,True
+encoder.layers.encoder_layer_3.mlp.1,1393,4,a black flip phone with a small external screen and a Motorola logo on the front,0.68416,0.545701,4,True
+encoder.layers.encoder_layer_3.mlp.1,1408,0,"A dark grey marine mammal with a smooth, wet skin texture swimming in blue water",0.761978,0.931578,0,True
+encoder.layers.encoder_layer_3.mlp.1,1408,1,a glowing red-orange fire burning inside a dark metal fireplace with visible logs and sparks,0.940579,2.03053,1,True
+encoder.layers.encoder_layer_3.mlp.1,1408,2,"A dark, star-filled night sky with scattered points of light and faint nebulous clouds",0.724849,0.518726,2,True
+encoder.layers.encoder_layer_3.mlp.1,1408,3,"a dark green military aircraft with a red stripe and a crest on the side, parked on a tarmac under a clear blue sky",0.710564,0.445548,3,True
+encoder.layers.encoder_layer_3.mlp.1,1408,4,a black diesel locomotive with a red front buffer beam and a small figure standing on the running board,0.900824,1.70676,4,True
+encoder.layers.encoder_layer_3.mlp.1,1470,0,"A dark grey audio mixing console with multiple vertical faders, a central digital display, and rows of input knobs",0.289161,-0.666812,0,False
+encoder.layers.encoder_layer_3.mlp.1,1470,1,"a vertically striped textile pattern featuring alternating bands of color and texture, framed as a close-up filling the entire view",0.841377,3.26743,1,True
+encoder.layers.encoder_layer_3.mlp.1,1470,2,"A white industrial generator with a blue stripe and ventilation grilles, framed as a full object seen from a slightly elevated angle",0.627392,0.283996,2,True
+encoder.layers.encoder_layer_3.mlp.1,1470,3,"A metallic silver hanger with a curved hook and wide shoulders, shown in a full object view against a white background",0.904573,1.60069,3,True
+encoder.layers.encoder_layer_3.mlp.1,1470,4,"A close-up of a yellow, spherical egg yolk resting in a yellow bowl, with a white text overlay reading ""separate egg""",0.705362,0.734878,4,True
+encoder.layers.encoder_layer_3.mlp.1,1556,0,"A close-up of a golden, sunburst-shaped monstrance resting on a wooden altar table",0.574533,0.313345,0,True
+encoder.layers.encoder_layer_3.mlp.1,1556,1,"a close-up of a sliced loaf of bread revealing a porous, airy crumb structure with golden-brown crust",0.826471,0.884719,1,True
+encoder.layers.encoder_layer_3.mlp.1,1556,2,"A bright orange, ribbed pumpkin with a short, dark stem, filling the frame in a close-up shot",0.725805,1.17093,2,True
+encoder.layers.encoder_layer_3.mlp.1,1556,3,"A close-up of a cooked chicken breast with a golden-brown crust, served on a white plate with white rice and garnished with fresh rosemary sprigs",0.755221,0.631319,3,True
+encoder.layers.encoder_layer_3.mlp.1,1556,4,"A small, dark insect with a segmented body and long legs resting on textured, orange skin",0.609651,0.26241,4,True
+encoder.layers.encoder_layer_3.mlp.1,1718,0,"A metallic golf club head with engraved text and a hand-forged logo, framed as a close-up against a textured background",0.709335,0.709836,0,True
+encoder.layers.encoder_layer_3.mlp.1,1718,1,"A small, furry, golden-brown rodent with large dark eyes and a pink nose, framed in a tight close-up",0.861044,0.978718,1,True
+encoder.layers.encoder_layer_3.mlp.1,1718,2,"a person resting or sleeping in a bed or chair, often covered by a blanket or wearing casual clothing",0.672303,0.859901,2,True
+encoder.layers.encoder_layer_3.mlp.1,1718,3,"A vertically oriented, slender object with a textured surface, often featuring a distinct base or handle, framed in a tight, centered close-up",0.529546,2.14923,3,True
+encoder.layers.encoder_layer_3.mlp.1,1718,4,a close-up of a yellow flower with spiky petals and a green stem against a blurred background,0.81349,1.80106,4,True
+encoder.layers.encoder_layer_3.mlp.1,1728,0,"A tightly cropped close-up of a pile of small, round, beige chickpeas filling the frame",0.999873,2.65048,0,True
+encoder.layers.encoder_layer_3.mlp.1,1728,1,"A white rectangular placeholder with gray text indicating a missing photo, centered on a plain background",0.965678,1.8161,1,True
+encoder.layers.encoder_layer_3.mlp.1,1728,2,"A white ceramic mortar and pestle with a smooth, glossy finish, viewed from a high angle against a plain background",0.886502,1.19533,2,True
+encoder.layers.encoder_layer_3.mlp.1,1728,3,"A circular stained-glass window featuring a central medallion of figures surrounded by radiating floral patterns in red, blue, and gold",0.0650013,-1.78115,3,False
+encoder.layers.encoder_layer_3.mlp.1,1728,4,"A white, glossy, rectangular object with a smooth surface and a subtle blue rectangular detail",0.892678,1.19626,4,True
+encoder.layers.encoder_layer_3.mlp.1,1731,0,"A polished metal surgical instrument with a curved handle and a sharp, pointed tip, shown in a close-up view",0.124058,-1.53969,0,False
+encoder.layers.encoder_layer_3.mlp.1,1731,1,"a white, curved, concave surface with a smooth texture and a dark, thin line running across it",0.338363,-0.694162,1,False
+encoder.layers.encoder_layer_3.mlp.1,1731,2,"a long-barreled firearm with a wooden stock and metal receiver, shown in profile against a plain background",0.488559,0.0333318,2,False
+encoder.layers.encoder_layer_3.mlp.1,1731,3,a beige leather sofa with dark piping and wooden legs seen from a low angle,0.487187,0.04546,3,False
+encoder.layers.encoder_layer_3.mlp.1,1731,4,a black bird perched on a wire against a pale sky,0.41714,-0.328424,4,False
+encoder.layers.encoder_layer_3.mlp.1,1839,0,"A white, glossy, hard plastic safety helmet with a smooth, curved dome and a visible ventilation slot",0.913615,1.20557,0,True
+encoder.layers.encoder_layer_3.mlp.1,1839,1,"a translucent, elongated aquatic larva with a segmented body and visible internal structures, framed as a close-up against a dark or murky background",0.619497,0.376455,1,True
+encoder.layers.encoder_layer_3.mlp.1,1839,2,A white rectangular card with black sans-serif text centered horizontally in the middle of the frame,0.925778,1.41246,2,True
+encoder.layers.encoder_layer_3.mlp.1,1839,3,a star-filled night sky with the Milky Way and constellations like Ursa Major and Ursa Minor,0.566157,0.255184,3,True
+encoder.layers.encoder_layer_3.mlp.1,1839,4,A dark-feathered bird of prey soaring with wings fully extended against a pale sky,0.965696,1.50896,4,True
+encoder.layers.encoder_layer_3.mlp.1,2069,0,a spotted wild cat with glowing eyes walking through dark grass at night,0.659298,0.481175,0,True
+encoder.layers.encoder_layer_3.mlp.1,2069,1,"A close-up of a pale, translucent, spherical balloon being inflated by a person's mouth",0.914749,1.36505,1,True
+encoder.layers.encoder_layer_3.mlp.1,2069,2,"a dark dashboard instrument cluster with illuminated white and red gauges, needles, and digital readouts framed by a black plastic housing",0.416327,-0.189573,2,False
+encoder.layers.encoder_layer_3.mlp.1,2069,3,a cylindrical metal tank with horizontal corrugations standing upright in an outdoor courtyard setting,0.373595,-0.302783,3,False
+encoder.layers.encoder_layer_3.mlp.1,2069,4,"a green-leafed plant stem with a white flower head, displayed against a black background with a ruler for scale",0.259749,-0.729469,4,False
+encoder.layers.encoder_layer_3.mlp.1,2232,0,"A grey military jet with swept wings and twin vertical stabilizers, captured in flight against a hazy sky or distant landscape",0.942541,1.42068,0,True
+encoder.layers.encoder_layer_3.mlp.1,2232,1,"A white, cylindrical fluorescent tube light fixture, shown in various orientations against plain backgrounds",0.875121,1.16951,1,True
+encoder.layers.encoder_layer_3.mlp.1,2232,2,A white rectangular card with black sans-serif text centered horizontally in the middle of the frame,0.420056,-0.313223,2,False
+encoder.layers.encoder_layer_3.mlp.1,2232,3,"A translucent, spotted marine animal swimming horizontally through murky, green-tinted water with visible particulate matter",0.873094,1.20902,3,True
+encoder.layers.encoder_layer_3.mlp.1,2232,4,a red metal fire extinguisher with a black hose and a white instruction label mounted on a wall,0.319684,-0.361381,4,False
+encoder.layers.encoder_layer_3.mlp.1,2233,0,A white racing boat with two people in orange life vests navigating a river near a stone wall,0.117172,-1.30869,0,False
+encoder.layers.encoder_layer_3.mlp.1,2233,1,A white metal tripod with black plastic fittings and a central vertical support bar,0.255701,-0.73115,1,False
+encoder.layers.encoder_layer_3.mlp.1,2233,2,"A small, white, plush, penguin-like doll with black bead eyes and a stitched smile, framed as a full-body shot against a plain background",0.0819867,-1.5681,2,False
+encoder.layers.encoder_layer_3.mlp.1,2233,3,"A vibrant bird with a blue-grey head, orange beak, and green wings perched against a blurred natural background",0.593564,0.269646,3,True
+encoder.layers.encoder_layer_3.mlp.1,2233,4,"A white, vertical, cylindrical object with a pointed nose cone and a star insignia, standing upright on a base",0.0105973,-2.87408,4,False
+encoder.layers.encoder_layer_3.mlp.1,2298,0,"A large, green agricultural tractor with orange rear wheels and a white cab, positioned in a field under a cloudy sky",0.721764,0.580552,0,True
+encoder.layers.encoder_layer_3.mlp.1,2298,1,"an open, aged manuscript page with black Gothic script, red and blue initials, and a central vertical fold",0.785178,4.87295,1,True
+encoder.layers.encoder_layer_3.mlp.1,2298,2,a dark glass wine bottle with a printed label featuring white text and a barcode,0.292929,-0.57725,2,False
+encoder.layers.encoder_layer_3.mlp.1,2298,3,"a tightly cropped close-up of a surface featuring a repeating grid of small, dark, rectangular indentations or holes",0.362079,-0.0540466,3,False
+encoder.layers.encoder_layer_3.mlp.1,2298,4,"a hand-knitted textile featuring horizontal stripes of variegated yarn in pinks, reds, and blues",0.919667,7.56574,4,True
+encoder.layers.encoder_layer_3.mlp.1,2413,0,"A vibrant pink or purple flower with five petals, often featuring darker veins or speckles, set against a soft-focus green background",0.996242,4.03106,0,True
+encoder.layers.encoder_layer_3.mlp.1,2413,1,"A raptor with mottled brown and white plumage, sharp yellow eyes, and a hooked beak, framed in a close-up or mid-shot against a natural background",0.501798,0.0561567,1,True
+encoder.layers.encoder_layer_3.mlp.1,2413,2,"a dark grey knitted balaclava with black sunglasses worn over the eyes, framed as a full-body shot against a grassy background",0.985419,2.93819,2,True
+encoder.layers.encoder_layer_3.mlp.1,2413,3,A young boy in a blue baseball uniform and cap pointing forward while standing on a grassy field,0.952792,2.13335,3,True
+encoder.layers.encoder_layer_3.mlp.1,2413,4,"A small, dark-brown tapir with a short snout and rounded ears standing in profile on a grassy field",0.952776,2.09429,4,True
+encoder.layers.encoder_layer_3.mlp.1,2418,0,A grey industrial machine with a circular access panel and a white label on its side,0.571901,0.294631,0,True
+encoder.layers.encoder_layer_3.mlp.1,2418,1,"A long, slender, metallic tube with a cylindrical body and a tapered tip, often mounted on a stand or held in a hand",0.00823533,-3.19248,1,False
+encoder.layers.encoder_layer_3.mlp.1,2418,2,"A red apple with a green stem, glossy skin, and a soft shadow on a white background",0.0650267,-1.85876,2,False
+encoder.layers.encoder_layer_3.mlp.1,2418,3,"A white orchid with pale petals and a yellow center, tightly cropped against a black background",0.182873,-0.922882,3,False
+encoder.layers.encoder_layer_3.mlp.1,2418,4,"a tall, slender, dark green cypress tree with a conical shape standing in a row against a blue sky",0.564246,0.192897,4,True
+encoder.layers.encoder_layer_3.mlp.1,2465,0,"a large, dark-bodied spider with long legs and a patterned abdomen, suspended in a web against a bright blue sky",0.306843,-0.600057,0,False
+encoder.layers.encoder_layer_3.mlp.1,2465,1,"A white ceramic vessel with a gold rim, featuring a fluted or scalloped edge and a smooth, glossy finish",0.97868,2.6592,1,True
+encoder.layers.encoder_layer_3.mlp.1,2465,2,a multi-lobed purple nucleus inside a white blood cell surrounded by red blood discs,0.630837,0.406348,2,True
+encoder.layers.encoder_layer_3.mlp.1,2465,3,"a gold-toned chain necklace with a large, clear, leaf-shaped pendant featuring internal amber inclusions",0.957444,2.73032,3,True
+encoder.layers.encoder_layer_3.mlp.1,2465,4,"A small bird with black and white striped feathers, a yellow beak, and orange feet perched on a thin branch",0.987453,2.90414,4,True
+encoder.layers.encoder_layer_3.mlp.1,2619,0,A white cotton tablecloth with hemstitched edges draped over a square table,0.70849,0.633686,0,True
+encoder.layers.encoder_layer_3.mlp.1,2619,1,"A white ceramic pedestal sink with a fluted rim and a single central drain, framed as a full object against a plain background",0.738137,0.706674,1,True
+encoder.layers.encoder_layer_3.mlp.1,2619,2,A white rectangular placeholder image with gray text indicating a missing picture,0.91262,1.66901,2,True
+encoder.layers.encoder_layer_3.mlp.1,2619,3,"A dark, grainy night sky filled with scattered, faint points of light representing distant stars",0.959965,1.87562,3,True
+encoder.layers.encoder_layer_3.mlp.1,2619,4,"A long, slender, light-colored wooden handle with a smooth finish and visible grain, shown in a vertical orientation against a plain white background",0.354936,-0.315103,4,False
+encoder.layers.encoder_layer_3.mlp.1,2661,0,"A small, short-haired dog with a black coat and tan markings on its muzzle and eyebrows, sitting in profile",0.98106,2.76696,0,True
+encoder.layers.encoder_layer_3.mlp.1,2661,1,"a dark glass wine bottle with a white label featuring a blue graphic, framed as a vertical full-body shot against a plain background",0.996728,3.67258,1,True
+encoder.layers.encoder_layer_3.mlp.1,2661,2,"A white plastic disposable cutlery set featuring a spoon, fork, knife, and napkin arranged on a plain background",0.76559,0.745519,2,True
+encoder.layers.encoder_layer_3.mlp.1,2661,3,"A clear glass stemware with a slender stem and a flared bowl, often containing a pale liquid, framed as a vertical close-up",0.98819,3.12906,3,True
+encoder.layers.encoder_layer_3.mlp.1,2661,4,"A small, brightly colored fish with a blue stripe and red tail swimming among green aquatic plants",0.267431,-0.727301,4,False
+encoder.layers.encoder_layer_3.mlp.1,2771,0,"A black rubber O-ring with a central hole, scattered on a light surface or packaged in a clear plastic bag",0.957439,2.71722,0,True
+encoder.layers.encoder_layer_3.mlp.1,2771,1,a vertically striped architectural tower or animal body viewed from a low angle,0.0764233,-1.82567,1,False
+encoder.layers.encoder_layer_3.mlp.1,2771,2,"a dark glass beverage bottle with a printed label, framed as a vertical object within a group of similar bottles",0.495151,-0.0195512,2,False
+encoder.layers.encoder_layer_3.mlp.1,2771,3,"a tall, rectangular skyscraper with horizontal bands of windows and a flat roof, framed from a low angle against a cloudy sky",0.444425,0.425703,1,False
+encoder.layers.encoder_layer_3.mlp.1,2771,4,"A black-faced wall clock with white hands and tick marks, framed by a silver rim, viewed frontally",0.513202,0.0596391,3,True
+encoder.layers.encoder_layer_3.mlp.1,2859,0,"A white plastic printer with its paper tray open, revealing the internal rollers and dark print head mechanism",0.890625,1.25341,0,True
+encoder.layers.encoder_layer_3.mlp.1,2859,1,"A close-up of a flower with white petals and a dark blue center, or an orange flower with a textured red center, or a green leaf with water droplets, or",0.239614,-0.827173,1,False
+encoder.layers.encoder_layer_3.mlp.1,2859,2,a white ceramic toilet with an open lid and a chrome flush handle set against light blue square tiles,0.873763,1.15704,2,True
+encoder.layers.encoder_layer_3.mlp.1,2859,3,"A metallic French horn with a polished brass finish, curved tubing, and a flared bell, held by a person in profile",0.846021,1.1469,3,True
+encoder.layers.encoder_layer_3.mlp.1,2859,4,"a blue wooden pencil with a gold ferrule and eraser, sharpened to a point, resting on a white surface",0.766677,0.830802,4,True
+encoder.layers.encoder_layer_3.mlp.1,2872,0,"A small, brown, furry rodent swimming in clear water, viewed from above in a close-up shot",0.796569,1.16021,0,True
+encoder.layers.encoder_layer_3.mlp.1,2872,1,"A vibrant pink orchid bloom with ruffled petals and a yellow center, framed in a tight close-up against a blurred green background",0.453151,-0.268004,1,False
+encoder.layers.encoder_layer_3.mlp.1,2872,2,"a spotted, bell-shaped flower with drooping petals and yellow stamens, framed in a close-up against a blurred natural background",0.314283,-0.554304,1,False
+encoder.layers.encoder_layer_3.mlp.1,2872,3,"A tightly cropped, high-angle close-up of a repeating hexagonal grid pattern on a textured surface",0.59795,0.657437,2,True
+encoder.layers.encoder_layer_3.mlp.1,2872,4,"A close-up view of a textured surface featuring a repeating pattern of raised, wavy ridges in shades of yellow and brown",0.855169,2.88692,3,True
+encoder.layers.encoder_layer_3.mlp.1,2932,0,"A close-up of a yellow flower with five petals and a dark center, surrounded by green leaves and thin twigs",0.495354,-0.127154,0,False
+encoder.layers.encoder_layer_3.mlp.1,2932,1,"A dark plastic broom with a green handle and black bristles, shown in a close-up view",0.80983,0.528309,1,True
+encoder.layers.encoder_layer_3.mlp.1,2932,2,A close-up of a frosted glass containing a light-colored liquid with a splash frozen in mid-air against a black background,0.88097,1.05238,2,True
+encoder.layers.encoder_layer_3.mlp.1,2932,3,"A black butterfly with white spots resting on a rough, light-colored stone surface",0.594065,0.0530737,3,True
+encoder.layers.encoder_layer_3.mlp.1,2932,4,"a close-up of a circular aperture with a metallic rim and a reflective, bluish interior surface",0.659551,0.130146,4,True
+encoder.layers.encoder_layer_3.mlp.1,3016,0,A black and white digital anemometer with a small fan blade and a keypad display,0.474592,0.514223,0,False
+encoder.layers.encoder_layer_3.mlp.1,3016,1,a polished mahogany cabinet door with a recessed rectangular panel and raised molding details,0.995255,7.35778,1,True
+encoder.layers.encoder_layer_3.mlp.1,3016,2,"a tall, clear glass bottle with a faceted, diamond-cut surface and a silver cap",0.689301,0.953812,2,True
+encoder.layers.encoder_layer_3.mlp.1,3016,3,"a vertically striped pattern featuring alternating bands of light and dark colors, often with a subtle texture or sheen",0.394498,4.95837,3,False
+encoder.layers.encoder_layer_3.mlp.1,3016,4,"A vertically ribbed, cylindrical column or pillar, often white or painted, shown in a tightly cropped close-up",0.999829,18.3996,3,True
+encoder.layers.encoder_layer_3.mlp.1,3033,0,a glossy red car with silver alloy wheels parked on an asphalt surface,0.788194,1.15644,0,True
+encoder.layers.encoder_layer_3.mlp.1,3033,1,A close-up of a red flower with yellow stamens and white center details,0.572775,0.340487,1,True
+encoder.layers.encoder_layer_3.mlp.1,3033,2,A polished brass telegraph key with a wooden base and a long lever arm,0.330617,-0.426428,2,False
+encoder.layers.encoder_layer_3.mlp.1,3033,3,"a glossy red fruit or berry with a smooth, wet surface texture and a deep crimson color",0.661059,1.33411,3,True
+encoder.layers.encoder_layer_3.mlp.1,3033,4,"a glowing orange pumpkin with a carved face and a lit candle inside, framed as a close-up against a dark background",0.482357,0.0489352,4,False
+encoder.layers.encoder_layer_3.mlp.1,3037,0,"A tightly cropped, high-contrast close-up of a smooth, metallic surface reflecting a bright, vertical light source",0.675818,1.10956,0,True
+encoder.layers.encoder_layer_3.mlp.1,3037,1,A beige plastic computer terminal with a built-in keyboard and a top-loading paper tape reader,0.685263,0.920713,1,True
+encoder.layers.encoder_layer_3.mlp.1,3037,2,a cream-colored paper label with black serif typography on a dark glass bottle,0.067186,-1.82394,2,False
+encoder.layers.encoder_layer_3.mlp.1,3037,3,a horizontally striped surface with alternating light and dark bands filling the frame,0.851261,2.41945,0,True
+encoder.layers.encoder_layer_3.mlp.1,3037,4,"A soft, tan-colored fabric sofa with tufted back cushions and a smooth, slightly worn texture, filling the frame",0.894232,1.67961,3,True

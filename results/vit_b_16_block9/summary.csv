@@ -1,0 +1,8 @@
+metric,mean,ci95_low,ci95_high,median
+best_auroc,0.98339,0.971243,0.991693,0.996219
+best_mad,6.33252,4.20301,9.41349,3.1376
+mean_auroc,0.822769,0.78929,0.854646,0.838389
+mean_mad,2.60653,1.9786,3.47104,1.99809
+polysemanticity_score,0.662811,0.636731,0.686368,0.679911
+concepts,4.62,4.42,4.8,5
+verified_concepts,4.14,3.88,4.38,4
