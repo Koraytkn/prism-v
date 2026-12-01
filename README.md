@@ -114,6 +114,11 @@ python scripts/joint_sampling.py --config configs/default.yaml --pairs layer3:65
 `coactivation.py` writes the top-25 upstream neurons per concept and their overlaps. A good partner for
 joint sampling ranks high for one concept and low for the others.
 
+## License
+
+The code and results in this repository are released under the [MIT License](LICENSE). Models and datasets
+downloaded by the pipeline are subject to their own licenses and terms of use.
+
 ## Citation
 
 ```bibtex
