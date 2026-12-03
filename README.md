@@ -1,6 +1,7 @@
 # PRISM-V: Multi-Concept Feature Descriptions for Vision Models
 
-Code for the paper **Polysemanticity Persists Across Layers: Multi-Concept Feature Descriptions for Vision Models**.
+Code for the paper **Polysemanticity Persists Across Layers: Multi-Concept Feature Descriptions for Vision Models**
+([arXiv:2612.02560](https://arxiv.org/abs/2612.02560)).
 
 <p align="center">
   <img width="900" src="assets/teaser.png">
@@ -126,8 +127,10 @@ downloaded by the pipeline are subject to their own licenses and terms of use.
   title         = {Polysemanticity Persists Across Layers: Multi-Concept Feature Descriptions for Vision Models},
   author        = {Tekin, Koray and Eberle, Oliver and Kopf, Laura},
   year          = {2026},
+  eprint        = {2612.02560},
   archivePrefix = {arXiv},
-  primaryClass  = {cs.CV}
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.02560}
 }
 ```
 
